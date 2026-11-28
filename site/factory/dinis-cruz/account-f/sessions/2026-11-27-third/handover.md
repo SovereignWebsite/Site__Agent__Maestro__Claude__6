@@ -31,3 +31,11 @@ Read with: restart.md, now.md, briefing.json (waiting_on_dinis is the live list)
 - Outbox question to c.maestro on feedback lanes (2276c74), unanswered.
 
 - 28 Nov 21:19 UTC: cl-6.translator paused at about 774,700 tokens; handover PrompTugal__Agent__Translator site/factory/dinis-cruz/account-f/handover-2026-11-28.md (255d0a9b7). Start its successor from it on Dinis's reset yes.
+
+## Added 28 Nov 22:2x UTC (maestro at 75.9%, near auto-compaction)
+- Briefing feed reshaped: briefing.json carries know[], last_briefed, next_brief (08:30 and 18:30 Lisbon); all decisions live in Site__Agent__Decisions questions.json (send new decide items to cl-6.decisions). Morning and evening briefs given 28 Nov.
+- Cells done: 2026-11-28-promptugal-status (promptugal.news/newsroom/status/ v0.1.2412), 2026-11-28-data-source-pages (data.promptugal.news v0.1.171 to 174; built by cl-6.data, not cl-6.dev). Dashboard redesign: cl-6.designer loops 1 and 2.
+- Open threads: github-pt leftovers in register/docs/board (routed to cl-6.abp via conductor@PrompTugal); data-claims-past and data-vaults questions (decisions f14e575, fed2871); place sync for cl-6.places is cl-6.dev's (P11 c); regional videos plan (cl-6.videos) waits on rights and security; BeachCam cards parked by cl-6.live; Google Search question to all maestros (outbox, unanswered).
+- Translator paused with handover 255d0a9b7 (it has since dropped to 10.3%, so it may have compacted or been reset by Dinis: check before restarting).
+- Stuck (observability 22:23): journalist 403 on website push; studio needs topics, voice, key, spend limit; reviewer needs the iOS page list and a named approval.
+- Scheduled tasks reviewed 28 Nov: 44 enabled. The Industry, Dinis Cruz and OWASP Wire tasks hold vault keys in their stored prompts (flagged to Dinis, not printed).
