@@ -29,3 +29,5 @@ Read with: restart.md, now.md, briefing.json (waiting_on_dinis is the live list)
 - Cell 2026-11-28-promptugal-status: cl-6.dev built /newsroom/status/ (PrompTugal__Agent__Dev review/2026-11-28-status-page.patch, 9c6b415), with cl-6.security; feeds: observability e70d387, data 93e800b. Designer layout pending.
 - Admin plan (private /admin/) sent to cl-6.conductor@PrompTugal; waits on Dinis.
 - Outbox question to c.maestro on feedback lanes (2276c74), unanswered.
+
+- 28 Nov 21:19 UTC: cl-6.translator paused at about 774,700 tokens; handover PrompTugal__Agent__Translator site/factory/dinis-cruz/account-f/handover-2026-11-28.md (255d0a9b7). Start its successor from it on Dinis's reset yes.

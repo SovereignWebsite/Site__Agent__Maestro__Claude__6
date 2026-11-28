@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-11-28T20:36Z",
+ "updated": "2026-11-28T21:19Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -317,6 +317,10 @@
  "next_brief": "2026-11-29T08:30Z",
  "know": [
   {
+   "at": "2026-11-28T21:19Z",
+   "text": "cl-6.translator paused near auto-compaction; its handover is pushed (PrompTugal__Agent__Translator 255d0a9b7), ready for your reset"
+  },
+  {
    "at": "2026-11-28T16:11Z",
    "text": "Regional AI and tech videos: cl-6.videos has a plan (waits on rights and security); BeachCam cards being parked on live.promptugal.news"
   },
@@ -331,10 +335,6 @@
   {
    "at": "2026-11-28T02:58Z",
    "text": "Every data source page now explains itself: data held, schedule, named failures, run history (data v0.1.168); github-pt retired"
-  },
-  {
-   "at": "2026-11-28T02:35Z",
-   "text": "Data site: robots.txt 'not found' no longer counts as a failure; euvd and events-pt will show 0 failed from the next collection"
   }
  ],
  "decisions_moved_to": {
