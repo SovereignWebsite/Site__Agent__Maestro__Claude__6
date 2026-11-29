@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-29T14:37Z",
+  "updated": "2026-11-29T14:40Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -37,9 +37,9 @@
     {
       "id": "abp-500k",
       "urgency": "next",
-      "what": "cl-6.abp drafted your 500K Git rule as P24 (policy v1.7.17, dev, not in force): no file over 500,000 bytes to GitHub; media to vaults; exceptions by decision record (path and sha256) with your sign-off; large files reported, never deleted by an agent. Check: pre-push in the kit plus a required CI check (cl-6.dev and cl-6.infra), exceptions file owned by cl-6.security. Open: is 500K 500,000 bytes or 512,000 (KiB)? PrompTugal__Agent__ABP has no large files.",
+      "what": "Your size rule, now 2 MB per file in Git (amended in c.maestro's session at about 13:50 UTC; final videos on GitHub Releases of the cell's own repository, working media in vaults). cl-6.abp drafted it as P24 at 500K and is redrafting it to 2 MB; it is not in force. Open: is 2 MB 2,000,000 bytes or 2 MiB?",
       "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-      "line": "\"yes, P24 in force, 500K means 500,000 bytes\" (or 512,000)",
+      "line": "\"yes, P24 in force at 2,000,000 bytes\" (or 2 MiB)",
       "category": "decide"
     },
     {
