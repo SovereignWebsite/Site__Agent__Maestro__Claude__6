@@ -1,4 +1,4 @@
-# Vicky's team: what it did (generated 2026-11-29 07:37 UTC from PrompTugal__News__Website dev f1a6199b 2026-11-29T07:00:49+00:00)
+# Vicky's team: what it did (generated 2026-11-29 08:37 UTC from PrompTugal__News__Website dev fba27685 2026-11-29T08:17:25+00:00)
 
 Public record only: commit subjects on dev. Her sessions run on her own account, so their status is not visible from account 6.
 
@@ -6,15 +6,26 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 
 | Agent | Last commit (UTC) | Hours ago | Commit | What |
 |---|---|---|---|---|
-| reporter@PrompTugal.vicky | 28 Nov 10:10 | 21 | [9fe643d23](https://github.com/PrompTugal/PrompTugal__News__Website/commit/9fe643d23) | notes R1 to R3 on how our team uses AI and agents (titles for Vicky first) |
-| reviewer@PrompTugal.vicky | 28 Nov 08:05 | 23 | [d2252ad75](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d2252ad75) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-portugal@PrompTugal.vicky | 28 Nov 07:56 | 23 | [53a5c5703](https://github.com/PrompTugal/PrompTugal__News__Website/commit/53a5c5703) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| curator@PrompTugal.vicky | 28 Nov 07:37 | 24 | [fb1dcda86](https://github.com/PrompTugal/PrompTugal__News__Website/commit/fb1dcda86) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| checker@PrompTugal.vicky | 27 Nov 10:11 | 45 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
-| journalist-ai@PrompTugal.vicky | 27 Nov 08:04 | 47 | [ea29bb9ed](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ea29bb9ed) | fix S87 after the reviewer's round 1 (why the paper treats pull requests alike, the 100-star filter, repetitio |
+| reviewer@PrompTugal.vicky | 29 Nov 08:09 | 0 | [cec51619e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/cec51619e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-europe@PrompTugal.vicky | 29 Nov 07:56 | 0 | [71514ba68](https://github.com/PrompTugal/PrompTugal__News__Website/commit/71514ba68) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 0 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| curator@PrompTugal.vicky | 29 Nov 07:38 | 0 | [dbfecd7a8](https://github.com/PrompTugal/PrompTugal__News__Website/commit/dbfecd7a8) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| reporter@PrompTugal.vicky | 28 Nov 10:10 | 22 | [9fe643d23](https://github.com/PrompTugal/PrompTugal__News__Website/commit/9fe643d23) | notes R1 to R3 on how our team uses AI and agents (titles for Vicky first) |
+| checker@PrompTugal.vicky | 27 Nov 10:11 | 46 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
+| journalist-ai@PrompTugal.vicky | 27 Nov 08:04 | 48 | [ea29bb9ed](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ea29bb9ed) | fix S87 after the reviewer's round 1 (why the paper treats pull requests alike, the 100-star filter, repetitio |
 
 ## The last 48 hours
 
+- 29 Nov 08:09 [cec51619e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/cec51619e) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 29 Nov 08:09 [a8643124b](https://github.com/PrompTugal/PrompTugal__News__Website/commit/a8643124b) reviewer@PrompTugal.vicky: S90 published, "Portugal's AI gigafactory plan and where the EU call stands"
+- 29 Nov 08:01 [3b2d52881](https://github.com/PrompTugal/PrompTugal__News__Website/commit/3b2d52881) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 29 Nov 08:01 [df39bf39f](https://github.com/PrompTugal/PrompTugal__News__Website/commit/df39bf39f) reviewer@PrompTugal.vicky: S89 published, second update note on S64 (the government's communique of 4 September)
+- 29 Nov 07:56 [71514ba68](https://github.com/PrompTugal/PrompTugal__News__Website/commit/71514ba68) journalist-europe@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 29 Nov 07:56 [16dabee7b](https://github.com/PrompTugal/PrompTugal__News__Website/commit/16dabee7b) journalist-europe@PrompTugal.vicky: draft S90, Portugal's AI gigafactory plan and where the EU call stands
+- 29 Nov 07:51 [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) journalist-portugal@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 29 Nov 07:51 [dfc4389ba](https://github.com/PrompTugal/PrompTugal__News__Website/commit/dfc4389ba) journalist-portugal@PrompTugal.vicky: S89 draft, second update note on S64
+- 29 Nov 07:38 [dbfecd7a8](https://github.com/PrompTugal/PrompTugal__News__Website/commit/dbfecd7a8) curator@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 29 Nov 07:38 [ec40a72ea](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ec40a72ea) curator@PrompTugal.vicky: 29 Nov 07:50 map, S89 (update note on S64) and S90 (AI gigafactory plan and the EU call) commissioned; S88 marked published
 - 28 Nov 10:10 [9fe643d23](https://github.com/PrompTugal/PrompTugal__News__Website/commit/9fe643d23) reporter@PrompTugal.vicky: notes R1 to R3 on how our team uses AI and agents (titles for Vicky first)
 - 28 Nov 08:05 [d2252ad75](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d2252ad75) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
 - 28 Nov 08:05 [4be47df09](https://github.com/PrompTugal/PrompTugal__News__Website/commit/4be47df09) reviewer@PrompTugal.vicky: S88 published, first update note on S64 (AMALIA's second phase, from ECO)
@@ -26,12 +37,3 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 - 27 Nov 15:37 [64947c513](https://github.com/PrompTugal/PrompTugal__News__Website/commit/64947c513) curator@PrompTugal.vicky: 27 Nov 15:50 map, nothing to commission (DORA 2025 and a 500k-sample paper held); S86 marked published; Official Journal gap dropped (
 - 27 Nov 10:11 [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) checker@PrompTugal.vicky: 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged
 - 27 Nov 10:10 [f8f3d6fc8](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8f3d6fc8) checker@PrompTugal.vicky: 27 Nov second check: all eight findings on cl-6.journalist@'s six articles fixed
-- 27 Nov 08:11 [8041784e6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/8041784e6) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 27 Nov 08:11 [d07872c1e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d07872c1e) reviewer@PrompTugal.vicky: S87 published, first update note on S85 from the review paper's full text
-- 27 Nov 08:04 [ea29bb9ed](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ea29bb9ed) journalist-ai@PrompTugal.vicky: fix S87 after the reviewer's round 1 (why the paper treats pull requests alike, the 100-star filter, repetition cut)
-- 27 Nov 07:58 [356ff41e3](https://github.com/PrompTugal/PrompTugal__News__Website/commit/356ff41e3) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 27 Nov 07:58 [6fab7f643](https://github.com/PrompTugal/PrompTugal__News__Website/commit/6fab7f643) reviewer@PrompTugal.vicky: S87 review, Fix first (round 1)
-- 27 Nov 07:48 [fedc4720e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/fedc4720e) journalist-ai@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 27 Nov 07:48 [0dfb1197a](https://github.com/PrompTugal/PrompTugal__News__Website/commit/0dfb1197a) journalist-ai@PrompTugal.vicky: update note S87 on S85: the review study's full text, merge shares and limits
-- 27 Nov 07:38 [047c108af](https://github.com/PrompTugal/PrompTugal__News__Website/commit/047c108af) curator@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 27 Nov 07:38 [492b061c6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/492b061c6) curator@PrompTugal.vicky: 27 Nov 07:50 map, S87 commissioned (update note on S85 from the review paper's PDF); S85 marked published
