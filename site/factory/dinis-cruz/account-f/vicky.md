@@ -1,4 +1,4 @@
-# Vicky's team: what it did (generated 2026-11-29 06:37 UTC from PrompTugal__News__Website dev aec4e276 2026-11-29T04:14:10+00:00)
+# Vicky's team: what it did (generated 2026-11-29 07:37 UTC from PrompTugal__News__Website dev f1a6199b 2026-11-29T07:00:49+00:00)
 
 Public record only: commit subjects on dev. Her sessions run on her own account, so their status is not visible from account 6.
 
@@ -6,12 +6,12 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 
 | Agent | Last commit (UTC) | Hours ago | Commit | What |
 |---|---|---|---|---|
-| reporter@PrompTugal.vicky | 28 Nov 10:10 | 20 | [9fe643d23](https://github.com/PrompTugal/PrompTugal__News__Website/commit/9fe643d23) | notes R1 to R3 on how our team uses AI and agents (titles for Vicky first) |
-| reviewer@PrompTugal.vicky | 28 Nov 08:05 | 22 | [d2252ad75](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d2252ad75) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-portugal@PrompTugal.vicky | 28 Nov 07:56 | 22 | [53a5c5703](https://github.com/PrompTugal/PrompTugal__News__Website/commit/53a5c5703) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| curator@PrompTugal.vicky | 28 Nov 07:37 | 23 | [fb1dcda86](https://github.com/PrompTugal/PrompTugal__News__Website/commit/fb1dcda86) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| checker@PrompTugal.vicky | 27 Nov 10:11 | 44 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
-| journalist-ai@PrompTugal.vicky | 27 Nov 08:04 | 46 | [ea29bb9ed](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ea29bb9ed) | fix S87 after the reviewer's round 1 (why the paper treats pull requests alike, the 100-star filter, repetitio |
+| reporter@PrompTugal.vicky | 28 Nov 10:10 | 21 | [9fe643d23](https://github.com/PrompTugal/PrompTugal__News__Website/commit/9fe643d23) | notes R1 to R3 on how our team uses AI and agents (titles for Vicky first) |
+| reviewer@PrompTugal.vicky | 28 Nov 08:05 | 23 | [d2252ad75](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d2252ad75) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-portugal@PrompTugal.vicky | 28 Nov 07:56 | 23 | [53a5c5703](https://github.com/PrompTugal/PrompTugal__News__Website/commit/53a5c5703) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| curator@PrompTugal.vicky | 28 Nov 07:37 | 24 | [fb1dcda86](https://github.com/PrompTugal/PrompTugal__News__Website/commit/fb1dcda86) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| checker@PrompTugal.vicky | 27 Nov 10:11 | 45 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
+| journalist-ai@PrompTugal.vicky | 27 Nov 08:04 | 47 | [ea29bb9ed](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ea29bb9ed) | fix S87 after the reviewer's round 1 (why the paper treats pull requests alike, the 100-star filter, repetitio |
 
 ## The last 48 hours
 
