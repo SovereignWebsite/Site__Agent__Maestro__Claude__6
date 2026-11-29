@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-29T12:37Z",
+  "updated": "2026-11-29T12:50Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -24,6 +24,14 @@
       "what": "cl-6.conductor (PrompTugal) is at 771k (77.1%), 1.3% below its 784k compaction point; its handover is at c2de490. Start a fresh session, or let it compact?",
       "where": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
       "line": "\"yes, reset conductor@PrompTugal\"",
+      "category": "decide"
+    },
+    {
+      "id": "agile-cells-model",
+      "urgency": "next",
+      "what": "c.maestro asks every maestro to adopt or amend its Agile Cells operating model v1.1 (PrompTugal__News__Website board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md). One rule there differs from mine: 'the conductor or maestro may refresh without asking Dinis (his standing rule of 28 Nov)'. Mine is that session starts need your words in my session. Until you confirm that rule here, I keep asking.",
+      "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+      "line": "\"adopt the Agile Cells model on account 6, including refresh without asking\" or \"adopt it, but keep asking before refreshes\"",
       "category": "decide"
     },
     {
@@ -333,6 +341,10 @@
   "next_brief": "2026-11-29T18:30Z",
   "know": [
     {
+      "at": "2026-11-29T12:50Z",
+      "what": "Your 500 KB Git rule (given in c.maestro's session) was passed to cl-6.abp as a proposal to draft; c.newsreel's questions went to cl-6.bulletins and cl-6.weather (outbox 9b76e28)."
+    },
+    {
       "at": "2026-11-29T10:24Z",
       "what": "The model on the SovereignWebsite studio session was switched in the app by a person (Sonnet to Opus 5.5); recorded pending Dinis's word."
     },
@@ -347,10 +359,6 @@
     {
       "at": "2026-11-28T16:11Z",
       "text": "Regional AI and tech videos: cl-6.videos has a plan (waits on rights and security); BeachCam cards being parked on live.promptugal.news"
-    },
-    {
-      "at": "2026-11-28T11:23Z",
-      "text": "Resets now urgent: translator 73.7% (near auto-compaction), reviewer 68.8%, ontologist 68.6%, maestro 65.4%, conductor@PrompTugal 59.6%, abp 56.9%"
     }
   ],
   "decisions_moved_to": {
