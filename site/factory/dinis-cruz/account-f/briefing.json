@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-29T12:50Z",
+  "updated": "2026-11-29T12:40Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -32,6 +32,14 @@
       "what": "c.maestro asks every maestro to adopt or amend its Agile Cells operating model v1.1 (PrompTugal__News__Website board/team/maestro.c/guidance/2026-11-29-agile-cells-operating-model.md). One rule there differs from mine: 'the conductor or maestro may refresh without asking Dinis (his standing rule of 28 Nov)'. Mine is that session starts need your words in my session. Until you confirm that rule here, I keep asking.",
       "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
       "line": "\"adopt the Agile Cells model on account 6, including refresh without asking\" or \"adopt it, but keep asking before refreshes\"",
+      "category": "decide"
+    },
+    {
+      "id": "abp-500k",
+      "urgency": "next",
+      "what": "cl-6.abp drafted your 500K Git rule as P24 (policy v1.7.17, dev, not in force): no file over 500,000 bytes to GitHub; media to vaults; exceptions by decision record (path and sha256) with your sign-off; large files reported, never deleted by an agent. Check: pre-push in the kit plus a required CI check (cl-6.dev and cl-6.infra), exceptions file owned by cl-6.security. Open: is 500K 500,000 bytes or 512,000 (KiB)? PrompTugal__Agent__ABP has no large files.",
+      "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+      "line": "\"yes, P24 in force, 500K means 500,000 bytes\" (or 512,000)",
       "category": "decide"
     },
     {
