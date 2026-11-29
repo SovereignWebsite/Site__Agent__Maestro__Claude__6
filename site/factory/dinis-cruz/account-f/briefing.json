@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-29T09:37Z",
+  "updated": "2026-11-29T10:24Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,22 @@
     "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
   },
   "waiting_on_dinis": [
+    {
+      "id": "studio-model",
+      "urgency": "next",
+      "what": "cl-6.studio (SovereignWebsite) was set up for Sonnet but was switched in the app to Opus 5.5 by a person (user_switched_model; not a fallback). Cost so far USD 73.91, context 261k of 1M. Keep it on Opus or move it back to Sonnet? It also asks whether to hand over to a fresh session.",
+      "where": "https://claude.ai/code/session_016CrbJJe27HT4pDaUAkSFEi",
+      "line": "\"keep cl-6.studio on Opus\" or \"move cl-6.studio back to Sonnet\"",
+      "category": "decide"
+    },
+    {
+      "id": "conductor-pt-reset",
+      "urgency": "now",
+      "what": "cl-6.conductor (PrompTugal) is at 734k of its 784k compaction point and is writing its handover to restart.md. Start a fresh session, or let it compact?",
+      "where": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
+      "line": "\"yes, reset conductor@PrompTugal\"",
+      "category": "decide"
+    },
     {
       "id": "librarian-c",
       "urgency": "next",
@@ -317,6 +333,10 @@
   "next_brief": "2026-11-29T18:30Z",
   "know": [
     {
+      "at": "2026-11-29T10:24Z",
+      "what": "The model on the SovereignWebsite studio session was switched in the app by a person (Sonnet to Opus 5.5); recorded pending Dinis's word."
+    },
+    {
       "at": "2026-11-29T08:37Z",
       "what": "Vicky's team published S89 (a second update note on S64) and S90 (Portugal's AI gigafactory plan and where the EU call stands) this morning."
     },
@@ -331,10 +351,6 @@
     {
       "at": "2026-11-28T11:23Z",
       "text": "Resets now urgent: translator 73.7% (near auto-compaction), reviewer 68.8%, ontologist 68.6%, maestro 65.4%, conductor@PrompTugal 59.6%, abp 56.9%"
-    },
-    {
-      "at": "2026-11-28T07:12Z",
-      "text": "Data collected this morning (v0.1.172, 29 sources); one new question for you about keeping past events"
     }
   ],
   "decisions_moved_to": {
