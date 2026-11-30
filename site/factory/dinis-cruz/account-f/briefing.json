@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-30T06:37Z",
+  "updated": "2026-11-30T07:28Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -16,6 +16,14 @@
       "what": "cl-6.abp's five held records (a4-infra, p10, p11-h, p3, p5-p11a) lapse at 30 Nov 23:59 UTC unless you answer them in its session.",
       "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
       "line": "answer the five held records in cl-6.abp's session, or \"let them lapse\"",
+      "category": "decide"
+    },
+    {
+      "id": "place-london-expiry",
+      "urgency": "now",
+      "what": "cl-6.place.london's start record (2026-11-26__place-london-start) expires at 30 Nov 23:59 UTC; London's wakes and its grant stop unless cl-6.decisions renews it on your word. Records started on 26 Nov may share this expiry. Separately, the strikes page is ready in its home but the strikes repository has only CNAME and README.md, since no session was started for it.",
+      "where": "https://claude.ai/code/session_016CrbJKifSCoGBhUJDMMjpN",
+      "line": "\"renew cl-6.place.london's start record\" (to cl-6.decisions), or \"let it lapse\"",
       "category": "decide"
     },
     {
