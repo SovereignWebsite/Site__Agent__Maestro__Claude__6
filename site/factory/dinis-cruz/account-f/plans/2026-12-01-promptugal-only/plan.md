@@ -90,3 +90,16 @@ Archive the 44 other sessions, plus the shared ones marked for archive above. Ar
 - Router: "keep the router" or "archive the router"
 - London: "London stays" or "London goes"
 - The wake budget in phase 3: "yes, the PrompTugal budget"
+
+## Applied (1 Dec 00:19 UTC, Dinis: "yes, the PrompTugal budget")
+
+Wakes a day: about 90 before; about 56 now.
+
+| Kind | Agents | Wakes a day |
+|---|---|---|
+| Twice a day: the news line | researcher, curator, journalist, checker, reviewer, correspondent, weather, civic; dev, data, security | 22 |
+| Once a day: support | devops 08:07, abp 10:37, translator 20:03, programme 07:43, historian 20:23, synthetic 09:13, sherpa 09:27, investors 09:33, backup 21:03, rights 08:53, ontologist 08:33, analyst 07:53, telemetry 21:13, designer 08:23, customers 08:43, places 07:23, startups 07:13 (Lisbon); observability 11:23 UTC | 18 |
+| Unchanged until Dinis decides | data.london and place.london (twice a day), router (four times a day) | 8 |
+| The maestro | every 3 hours | 8 |
+
+The scheduled tasks' prompts still say "twice a day"; the schedule is what counts. Reverting is one schedule change per agent.
