@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T21:03Z",
+  "updated": "2026-12-01T21:12Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,14 @@
     "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
   },
   "waiting_on_dinis": [
+    {
+      "id": "video-cell-own",
+      "urgency": "next",
+      "what": "Own the PrompTugal video cell (recommended) or only borrow account C's newsreel cell.",
+      "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+      "line": "\"own the video cell\" or \"borrow c.newsreel only\"",
+      "category": "decide"
+    },
     {
       "id": "iac-key-bootstrap",
       "urgency": "now",
@@ -381,6 +389,10 @@
   "next_brief": "2026-12-02T08:30Z",
   "know": [
     {
+      "at": "2026-12-01T21:12Z",
+      "what": "Dinis: \"yes, the built-in Studio player on the homepage\". Newsreel No. 1 goes on the homepage in the Studio's player (no YouTube); cl-6.homepage leads, with infra, security, rights, dev and cl-6.video."
+    },
+    {
       "at": "2026-12-01T21:00Z",
       "what": "The homepage cell and the PrompTugal video cell are started: leads cl-6.homepage and cl-6.video, plus cl-6.higgsfield; grants with cl-6.decisions, repositories to be opened through PrompTugal__IaC."
     },
@@ -395,10 +407,6 @@
     {
       "at": "2026-11-29T22:25Z",
       "what": "cl-6.conductor (PrompTugal) compacted on its own and is back to 34.6%; no reset needed."
-    },
-    {
-      "at": "2026-11-29T18:37Z",
-      "what": "cl-6.weather refreshed and released at 18:13 UTC (ce1dfeb): 35 forecasts and 30 readings; the 22 to 25 Nov forecasts cannot be recovered."
     }
   ],
   "decisions_moved_to": {
