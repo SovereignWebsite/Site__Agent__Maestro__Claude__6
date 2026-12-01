@@ -39,7 +39,11 @@ We copy c.maestro's Agile Cells operating model v1.2 (PrompTugal__News__Website 
 
 - **First sprint:** Newsreel No. 1 on the homepage. The steps:
   - add a `<!-- front:newsreel -->` slot fed by `data/newsreel.json`
-  - embed it from YouTube no-cookie (bmbcb2HEB2k), click to play
+  - play it in **the Studio's own built-in player**, not YouTube. Dinis (record a697e17): "you should be playing the video from the built-in player that we create ... So we shouldn't be playing from a video". The player for this video is https://studio.agents.sovereignweb.site/productions/newsreel/v1.1/. Using it on promptugal.news needs three things:
+    - **Hosting:** the player and its media served from a PrompTugal host, or an iframe to the Studio page, with cl-6.infra hosting the media file as a GitHub Release asset or from a vault, never in Git.
+    - **CSP:** a frame-src or media-src entry for that host, set by cl-6.security. The homepage sets no CSP today, but the entry should still be written down.
+    - **Rights:** cl-6.rights' conditional ruling (c0d58e3) needs the Newsreel No. 1 credits from c.newsreel. Those are the music and footage licences, the synthetic voice and presenter disclosure, consent, and the master files.
+  - YouTube no-cookie (bmbcb2HEB2k), click to play, as an interim option only, until the built-in player is hosted
   - use the cover frame as the poster
   - show this disclosure: "Synthetic presenter; voice made by AI. Sources: PrompTugal.news, IPMA."
   
@@ -81,5 +85,5 @@ The data comes from the cells' cell.json and board.json, as Studio's pipeline.js
 ## Lines for Dinis
 
 - **Both cells:** "yes, start the homepage cell and the video cell" starts the cl-6.homepage and cl-6.video sessions. It also asks factory and IaC for the two repositories and asks cl-6.decisions for the grants.
-- **The embed:** "yes, embed the newsreel from YouTube now". Otherwise we wait for a GitHub Release.
+- **The player:** "yes, the built-in Studio player on the homepage". If he also wants it showing sooner, "and YouTube in the meantime".
 - **Owning or borrowing:** "own the video cell" is what I recommend. "borrow c.newsreel only" is the alternative.
