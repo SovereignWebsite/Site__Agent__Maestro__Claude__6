@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-30T23:58Z",
+  "updated": "2026-12-01T00:37Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -16,14 +16,6 @@
       "what": "cl-6.abp's five held records (a4-infra, p10, p11-h, p3, p5-p11a) lapse at 30 Nov 23:59 UTC unless you answer them in its session.",
       "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
       "line": "answer the five held records in cl-6.abp's session, or \"let them lapse\"",
-      "category": "decide"
-    },
-    {
-      "id": "place-london-expiry",
-      "urgency": "now",
-      "what": "cl-6.place.london's start record (2026-11-26__place-london-start) expires at 30 Nov 23:59 UTC; London's wakes and its grant stop unless cl-6.decisions renews it on your word. Records started on 26 Nov may share this expiry. Separately, the strikes page is ready in its home but the strikes repository has only CNAME and README.md, since no session was started for it.",
-      "where": "https://claude.ai/code/session_016CrbJKifSCoGBhUJDMMjpN",
-      "line": "\"renew cl-6.place.london's start record\" (to cl-6.decisions), or \"let it lapse\"",
       "category": "decide"
     },
     {
@@ -357,6 +349,10 @@
   "next_brief": "2026-11-30T18:30Z",
   "know": [
     {
+      "at": "2026-12-01T00:37Z",
+      "what": "Account 6 is now PrompTugal only: 11 non-PrompTugal scheduled tasks paused, 42 sessions archived (3 held for Dinis), router archived, London renewed (2026-12-01__place-london-continue) and to expand with a data section, wakes cut from about 90 to about 56 a day, cl-6.social@PrompTugal.dinis started. Plan: plans/2026-12-01-promptugal-only/."
+    },
+    {
       "at": "2026-11-30T23:58Z",
       "what": "This session's hourly wakes from 10:36 to 23:36 UTC on 30 Nov were not run (the worker kept restarting); the evening brief was missed. Vicky withdrew R1 and R2 at 13:08 UTC; S91 (update note on S90) published at 15:55."
     },
@@ -371,10 +367,6 @@
     {
       "at": "2026-11-29T12:50Z",
       "what": "Your 500 KB Git rule (given in c.maestro's session) was passed to cl-6.abp as a proposal to draft; c.newsreel's questions went to cl-6.bulletins and cl-6.weather (outbox 9b76e28)."
-    },
-    {
-      "at": "2026-11-29T10:24Z",
-      "what": "The model on the SovereignWebsite studio session was switched in the app by a person (Sonnet to Opus 5.5); recorded pending Dinis's word."
     }
   ],
   "decisions_moved_to": {
