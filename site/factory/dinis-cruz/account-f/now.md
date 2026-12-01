@@ -6,14 +6,15 @@
 - **Key:** signing sha256:dead4758deee9edb, encryption sha256:b95f926c053984fb (site/keys/cl-6.maestro.json, d89934d); the old key sha256:e4d19ee9e1180130 is superseded.
 - **Wakes:** trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2) and the 3 Dec 07:05Z reminder trig_017xB1pS46WyBmQ2xBbyBoAU (back to every 3 hours). The old session disabled trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8 at 23:43 UTC (checked with get_trigger).
 - **Vaults:** resealed to the new key by the old session (1c604f2); checked here that it opens and the old key's signature is valid. Old session retitled and archived 23:45 UTC.
-- **Open from the handover:** the 14 multi-repository sessions past 50% (ask cl-6.abp how); nudge cl-6.security@dinis's successor (its key waits on security.b or Dinis's override); check the five old wire tasks against the sealed file before asking Dinis to delete them; the admin feed at each wake.
+- **Open from the handover:** the 14 multi-repository sessions past 50% (abp's answer: Dinis's words needed); nudge cl-6.security@dinis's successor (its key waits on security.b or Dinis's override); check the five old wire tasks against the sealed file before asking Dinis to delete them; the admin feed at each wake.
 
 ## Waits on Dinis (exact lines on the briefing page)
 
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).
 - "london-wake: yes, three times a day" (cl-6.london's wake is paused).
 - Owner override for cl-6.security@dinis's new key, unless security.b retires the old file.
-- The rest: briefing.json (waiting_on_dinis).
+- In cl-6.abp's session (session_016CrbJLnbr219cU3eVRGxBW), its answer of 23:43 UTC: "sha256:8ac043fc229e731c is cl-6.decisions' key" (abp applies nothing signed by the new key until then); and, if wanted, "yes, draft the grant for rotating the multi-repository sessions" (abp keeps add_repo as a one-way door, on fresh successors too).
+- The rest: briefing.json (waiting_on_dinis); its lines that pointed at the archived maestro session now point here.
 
 ## Earlier
 
