@@ -1,4 +1,4 @@
-# Vicky's team: what it did (generated 2026-12-01 15:37 UTC from PrompTugal__News__Website dev 650a420e 2026-12-01T12:41:59+00:00)
+# Vicky's team: what it did (generated 2026-12-01 18:37 UTC from PrompTugal__News__Website dev 2ba46885 2026-12-01T18:34:12+00:00)
 
 Public record only: commit subjects on dev. Her sessions run on her own account, so their status is not visible from account 6.
 
@@ -6,17 +6,23 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 
 | Agent | Last commit (UTC) | Hours ago | Commit | What |
 |---|---|---|---|---|
-| curator@PrompTugal.vicky | 01 Dec 07:36 | 8 | [740d59ce6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/740d59ce6) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| reviewer@PrompTugal.vicky | 30 Nov 15:55 | 23 | [8ea5dca78](https://github.com/PrompTugal/PrompTugal__News__Website/commit/8ea5dca78) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-europe@PrompTugal.vicky | 30 Nov 15:47 | 23 | [d7842426e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d7842426e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| reporter@PrompTugal.vicky | 30 Nov 12:52 | 26 | [f8c2b9b16](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8c2b9b16) | notes R1 to R3 removed from the newsroom; their text is in vault A |
-| analyst@PrompTugal.vicky | 30 Nov 10:16 | 29 | [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) | weekly run: topics page, A5 published (26 Nov); no new data this week |
-| journalist-ai@PrompTugal.vicky | 29 Nov 22:09 | 41 | [e47faec8b](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e47faec8b) | fix R1 after the reviewer's round 1 (the 27 November weekend cut, the midday round date) |
-| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 55 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| checker@PrompTugal.vicky | 27 Nov 10:11 | 101 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
+| reviewer@PrompTugal.vicky | 01 Dec 16:02 | 2 | [42763da3c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/42763da3c) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-ai@PrompTugal.vicky | 01 Dec 15:48 | 2 | [7571403c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7571403c2) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| curator@PrompTugal.vicky | 01 Dec 15:38 | 2 | [e6619d5fc](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e6619d5fc) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-europe@PrompTugal.vicky | 30 Nov 15:47 | 26 | [d7842426e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d7842426e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| reporter@PrompTugal.vicky | 30 Nov 12:52 | 29 | [f8c2b9b16](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8c2b9b16) | notes R1 to R3 removed from the newsroom; their text is in vault A |
+| analyst@PrompTugal.vicky | 30 Nov 10:16 | 32 | [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) | weekly run: topics page, A5 published (26 Nov); no new data this week |
+| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 58 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| checker@PrompTugal.vicky | 27 Nov 10:11 | 104 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
 
 ## The last 48 hours
 
+- 01 Dec 16:02 [42763da3c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/42763da3c) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 01 Dec 16:02 [dec5a89c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/dec5a89c2) reviewer@PrompTugal.vicky: S92 published, "AWS interruption and an AI tool: what is reported and denied"
+- 01 Dec 15:48 [7571403c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7571403c2) journalist-ai@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 01 Dec 15:48 [81aa5f31f](https://github.com/PrompTugal/PrompTugal__News__Website/commit/81aa5f31f) journalist-ai@PrompTugal.vicky: draft S92: an AWS interruption and an AI tool, what is reported and denied
+- 01 Dec 15:38 [e6619d5fc](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e6619d5fc) curator@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
+- 01 Dec 15:38 [75229fa53](https://github.com/PrompTugal/PrompTugal__News__Website/commit/75229fa53) curator@PrompTugal.vicky: 1 Dec 15:50 map, S92 commissioned (the disputed AWS interruption: Amazon's own statement and two relays)
 - 01 Dec 07:36 [740d59ce6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/740d59ce6) curator@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
 - 01 Dec 07:36 [2c72286a6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/2c72286a6) curator@PrompTugal.vicky: 1 Dec 07:50 map, nothing to commission (second-hand Amazon outage reports held for the original reports and the company's statement)
 - 30 Nov 15:55 [8ea5dca78](https://github.com/PrompTugal/PrompTugal__News__Website/commit/8ea5dca78) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
