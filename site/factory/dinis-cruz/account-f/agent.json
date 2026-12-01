@@ -43,13 +43,13 @@
       "since": "2026-12-01T23:43Z"
     },
     {
-      "what": "rotation of the 14 multi-repository sessions: abp needs Dinis's words in its session for any add_repo; it offers to draft one grant",
-      "who": "Dinis",
+      "what": "the draft grant for rotating the 14 multi-repository sessions (Dinis asked for it at 23:48:27Z, event 46d88f8c)",
+      "who": "cl-6.abp, then Dinis's yes in abp's session",
       "since": "2026-12-01T23:43Z"
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-01T23:47Z",
+  "updated": "2026-12-01T23:50Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",

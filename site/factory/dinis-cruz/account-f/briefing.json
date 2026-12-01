@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-01T23:47Z",
+ "updated": "2026-12-01T23:50Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -20,11 +20,11 @@
   },
   {
    "id": "multi-repo-rotation",
-   "urgency": "soon",
-   "category": "decide",
-   "what": "14 sessions past 50% have more than one repository. cl-6.abp keeps add_repo as a one-way door needing your words, on a fresh successor as on a running one. Routes with no word: public clone to read, one writable repository per session, or splitting a role across sessions. abp offers to draft one grant (roles, repositories each grant already names, push at start only, before the first turn) for your yes.",
+   "urgency": "later",
+   "category": "wait",
+   "what": "Asked at 23:48:27Z in the maestro's session (event 46d88f8c): cl-6.abp is drafting one grant for rotating the 14 multi-repository sessions. Its exact line for your yes in abp's session comes next.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"yes, draft the grant for rotating the multi-repository sessions\""
+   "line": "(abp's line to follow)"
   },
   {
    "id": "london-restart",

@@ -13,7 +13,7 @@
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).
 - "london-wake: yes, three times a day" (cl-6.london's wake is paused).
 - Owner override for cl-6.security@dinis's new key, unless security.b retires the old file.
-- In cl-6.abp's session (session_016CrbJLnbr219cU3eVRGxBW), its answer of 23:43 UTC: "sha256:8ac043fc229e731c is cl-6.decisions' key" (abp applies nothing signed by the new key until then); and, if wanted, "yes, draft the grant for rotating the multi-repository sessions" (abp keeps add_repo as a one-way door, on fresh successors too).
+- In cl-6.abp's session (session_016CrbJLnbr219cU3eVRGxBW), its answer of 23:43 UTC: "sha256:8ac043fc229e731c is cl-6.decisions' key" (abp applies nothing signed by the new key until then); Dinis asked for the multi-repository rotation grant at 23:48:27Z (this session, event 46d88f8c); relayed to abp, which drafts it; his yes then goes in abp's session.
 - The rest: briefing.json (waiting_on_dinis); its lines that pointed at the archived maestro session now point here.
 
 ## Earlier
