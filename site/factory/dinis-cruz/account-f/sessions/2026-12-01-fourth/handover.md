@@ -17,3 +17,10 @@ Read first: restart.md, then plans/2026-12-01-promptugal-only/ (plan.md, invento
 
 ## Asked of others, answers pending
 - c.maestro: Newsreel No. 1 credits for cl-6.rights (outbox 2026-12-01__to-c-maestro__newsreel-no1-credits.md); account D: data.d's unpublished key (S20).
+
+## Update 1 Dec 23:10 UTC (session at 76.5%: reset now)
+- New since 06:40: three cells started (cl-6.homepage, cl-6.video, cl-6.higgsfield; grant f78e579), cl-6.london (London data cell lead, record fde5c8e), three place sessions (loule, faro, lisboa; record c1d0fb2). IaC #34 to #44 merged by cl-6.infra at Dinis's ask; #45 (six places cells) and #46 (admin site) passed security, wait for Dinis's merge; then start the five region leads (Norte, Centro, Lisboa e Vale do Tejo, Alentejo, Algarve) as Sonnet sessions with their repositories attached (abp: never add_repo on a running session).
+- London: place.london and data.london need restarting with their new repositories (News__London, News__Data__London); the line is on the briefing. P11c (place sync) waits on Dinis in cl-6.abp's session. cl-6.london shows 0% and was waiting on an add_repo approval in its own session.
+- admin-feed.json (status-only) is refreshed at each wake by a subagent with scratchpad build_feed.py (rebuild it if the scratchpad is gone; spec in the subagent brief: list_triggers, list_sessions, get_session context only). 19 sessions are past 50% context (see the feed).
+- Wakes: maestro every 2 hours until 3 Dec 07:05 UTC (send_later trig_01FVyUX5Fwp7eTkKvbDeWER8 reverts it to every 3 hours).
+- Learning: quote Dinis exactly (learnings.md, 9474b72).
