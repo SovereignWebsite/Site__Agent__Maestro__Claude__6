@@ -5,56 +5,46 @@
   "account": "account-f",
   "account_id": "cl-6",
   "role": "Dinis Cruz's maestro on Claude account 6: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+  "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
   "key": "site/keys/cl-6.maestro.json",
-  "signing_fingerprint": "sha256:e4d19ee9e1180130",
-  "encryption_fingerprint": "sha256:852a6e309c1c3eeb",
+  "signing_fingerprint": "sha256:dead4758deee9edb",
+  "encryption_fingerprint": "sha256:b95f926c053984fb",
   "state": "working",
-  "focus": "PrompTugal on F: waves, wakes under cl-6.abp's R4, capacity",
+  "focus": "PrompTugal on F: took over at the 1 Dec reset; vault reseal, 14 multi-repository rotations, waits on Dinis on the briefing page",
   "waiting_on": [
     {
-      "what": "merge PrompTugal__IaC#25 (section key route) and its five GitHub App permissions; seven wakes wait on it",
-      "who": "Dinis",
-      "since": "2026-11-26T06:20Z"
+      "what": "reseal vaults/*.sealed to the new encryption key sha256:b95f926c053984fb, and disable trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8",
+      "who": "the old maestro session (session_016CrbJLv54Kh4CSTzagW2G3)",
+      "since": "2026-12-01T23:43Z"
     },
     {
-      "what": "cl-6.dev's deploy-speed workflow edit",
+      "what": "merge PrompTugal__IaC #45 (places cells) and #46 (admin site); both passed security's re-review (e68cd9a)",
       "who": "Dinis",
-      "since": "2026-11-26"
+      "since": "2026-12-01"
     },
     {
-      "what": "cl-6.abp's P1 to P11 (P4 ends R4)",
+      "what": "\"london-wake: yes, three times a day\" (cl-6.london's wake trig_01M94Pfe1xvm9a1rXoyHV9MQ is paused)",
       "who": "Dinis",
-      "since": "2026-11-26"
+      "since": "2026-12-01"
     },
     {
-      "what": "cl-6.backup's destination",
-      "who": "Dinis",
-      "since": "2026-11-26"
+      "what": "owner override for cl-6.security@dinis's new key, or security.b retires the old key file",
+      "who": "Dinis or security.b",
+      "since": "2026-12-01"
     },
     {
-      "what": "the account A observability handover (ask on the shared Maestro site)",
-      "who": "Dinis",
-      "since": "2026-11-26"
+      "what": "how to rotate the 14 multi-repository sessions past 50% (add_repo on a fresh successor before its first turn)",
+      "who": "cl-6.abp, or Dinis approving in each successor",
+      "since": "2026-12-01"
     },
     {
-      "what": "the maestros' channel: attach PrompTugal__News__Website to the maestro for from-f.md, or a sealed maestros-channel key",
+      "what": "\"yes, delete the old wire tasks\" (five disabled October tasks with vault keys in their prompts), once each is checked against the sealed file",
       "who": "Dinis",
-      "since": "2026-11-26"
-    },
-    {
-      "what": "which account or role the \"Donna session\" is (not found on account 6)",
-      "who": "Dinis",
-      "since": "2026-11-26"
-    },
-    {
-      "what": "Site__Agent__Studio and Site__Agent__Instagram attached to account F, for the Sovereign Website videos",
-      "who": "Dinis",
-      "since": "2026-11-25T23:55Z"
+      "since": "2026-12-01"
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-11-26T13:45Z",
+  "updated": "2026-12-01T23:43Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -63,7 +53,11 @@
     {
       "at": "2026-11-26T13:45Z",
       "event": "new session session_016CrbJLv54Kh4CSTzagW2G3 took over; own key published (895e017); hourly wake trig_01EEPbLXGfWfq8cEeStiqSmg; old key superseded"
+    },
+    {
+      "at": "2026-12-01T23:43Z",
+      "event": "new session session_016CrbJMLp6D3PQ3WZ2wNftL took over at Dinis's word (23:33:33Z, event 69752b83); own key published (d89934d); wake trig_01PTcZvKpGJXtm41fDpRYyTq; old key superseded"
     }
   ],
-  "wake": "trig_01EEPbLXGfWfq8cEeStiqSmg"
+  "wake": "trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2 until 3 Dec 07:05Z, reminder trig_017xB1pS46WyBmQ2xBbyBoAU reverts to 36 */3)"
 }

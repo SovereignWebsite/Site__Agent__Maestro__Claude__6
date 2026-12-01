@@ -1,4 +1,21 @@
-# cl-6.maestro, now (26 Nov 2026, 13:45 UTC)
+# cl-6.maestro, now (1 Dec 2026, 23:43 UTC)
+
+## Session (new since 23:41 UTC)
+
+- **Session:** https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL, taking over from session_016CrbJLv54Kh4CSTzagW2G3 at Dinis's word there, 23:33:33Z (event 69752b83): "yes, reset the maestro and the other sessions that need rotating". Handover: [sessions/2026-12-01-fourth/handover.md](sessions/2026-12-01-fourth/handover.md); rotation log: [sessions/2026-12-01-rotation.md](sessions/2026-12-01-rotation.md).
+- **Key:** signing sha256:dead4758deee9edb, encryption sha256:b95f926c053984fb (site/keys/cl-6.maestro.json, d89934d); the old key sha256:e4d19ee9e1180130 is superseded.
+- **Wakes:** trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2) and the 3 Dec 07:05Z reminder trig_017xB1pS46WyBmQ2xBbyBoAU (back to every 3 hours). The old session is asked to disable trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8.
+- **Open from the handover:** the old session reseals vaults/*.sealed to the new key, then it is archived; the 14 multi-repository sessions past 50% (ask cl-6.abp how); nudge cl-6.security@dinis's successor (its key waits on security.b or Dinis's override); check the five old wire tasks against the sealed file before asking Dinis to delete them; the admin feed at each wake.
+
+## Waits on Dinis (exact lines on the briefing page)
+
+- Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a).
+- "london-wake: yes, three times a day" (cl-6.london's wake is paused).
+- Owner override for cl-6.security@dinis's new key, unless security.b retires the old file.
+- The rest: briefing.json (waiting_on_dinis).
+
+## Earlier
+
 
 This home is current from now on; the shared site area keeps the history: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/
 

@@ -1,665 +1,677 @@
 {
-  "owner": "dinis-cruz",
-  "account": "account-f",
-  "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-11-27T01:37Z",
-  "note": "Sessions cl-6.maestro started, newest first.",
-  "sessions": [
-    {
-      "name": "cl-6.website@sgit.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJBxxMtZtCXzFBB9Nf",
-      "does": "keeper of the sgit.ai website (SGit-AI/SGit-AI__Website); map, then Dinis's changes",
-      "started": "2026-11-27T01:36Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"create one for this one too. we need to make some changes.\")",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.conductor@SGSend.dinis",
-      "session": "https://claude.ai/code/session_016CrbJL9HXMutDbCSwhPb6o",
-      "does": "project on SG/Send's API used by the vaults; the-cyber-boardroom/SGraph-AI__App__Send; first task a map and plan",
-      "started": "2026-11-27T01:33Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-27-sgsend-vault-api.md)",
-      "model": "opus",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.conductor@SovereignWebsite.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMEoSe4amZo797Zpta",
-      "does": "Sovereign Website conductor under its plain name, recycled from cl-6.conductor-sw (session_016CrbJJDDrc1h8iMR8TwXKq); wake trig_014R2LQTMRT45UGo1dkSk6sm",
-      "started": "2026-11-26T16:59Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word in the old session (recycle with the correct name), after cl-6.security agreed signers.mjs 86991bf",
-      "model": "opus",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.accountant@dinis",
-      "session": "https://claude.ai/code/session_016CrbJKYfRDvxNCKWagJ9Sc",
-      "does": "new session replacing session_016CrbJJ7NP5eaJypGAHgdGi; wake none",
-      "started": "2026-11-26T16:56Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.devops@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJK7qgEKhvrRXNs9wCo",
-      "does": "new session replacing session_016CrbJLNFt4cFTXMVgkqcCY; wake trig_01JkWz1fjbLfzWDfNwoh3CxH (old trig_01ABYHjvXT9THELBSgM2PaSg disabled)",
-      "started": "2026-11-26T16:56Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.journalist@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJNYGCQ9RLyq8e7aVU7",
-      "does": "new session replacing session_016CrbJLhtarwbcbxJnrF3bP; wake trig_01ViGgyUxAJcR6QuyyjVreh4 (old trig_01HHZRxLqWpzNpKi7oURHNfF disabled)",
-      "started": "2026-11-26T16:56Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
-      "model": "sonnet",
-      "environment": "Default (Full Network access): it sources from the web; to move with the network design"
-    },
-    {
-      "name": "cl-6.abp@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-      "does": "ABP keeper, new session replacing session_016CrbJK3xXBhUMA6rucuPPd; PrompTugal__Agent__ABP only; wake trig_01MzAd3PsDG8FtCVSxpCyCHT",
-      "started": "2026-11-26T16:54Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.onboarding@SovereignWebsite.dinis",
-      "session": "https://claude.ai/code/session_016CrbJL9nXnBiLGoiXLGM2N",
-      "does": "the web CMS for owners (prototype with a fictional demo owner, proposals for b.onboarding and b.security); Site__Agent__Onboarding",
-      "started": "2026-11-26T16:53Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start the CMS agent\")",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.design@dinis",
-      "session": "https://claude.ai/code/session_016CrbJN8TyFQTFEyKbVKSXf",
-      "does": "design rounds on the selling sites as proposals; Site__Agent__Design",
-      "started": "2026-11-26T16:49Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word in cl-6.conductor-sw's session (16:48:03 UTC, event 143a0863, read with get_event)",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.librarian@dinis",
-      "session": "https://claude.ai/code/session_016CrbJL9iaXQ1KjPkESLpRK",
-      "does": "librarian's first run; Site__Agent__Library",
-      "started": "2026-11-26T16:49Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word in cl-6.conductor-sw's session (16:48:03 UTC, event 143a0863, read with get_event)",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.studio@dinis",
-      "session": "https://claude.ai/code/session_016CrbJJe27HT4pDaUAkSFEi",
-      "does": "Sovereign Website videos; Site__Agent__Studio",
-      "started": "2026-11-26T16:49Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word in cl-6.conductor-sw's session (16:48:03 UTC, event 143a0863, read with get_event)",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.observability@dinis",
-      "session": "https://claude.ai/code/session_016CrbJMgtqM8V2iwvg4M8BZ",
-      "does": "top-level observability of account 6's agents (status, grants, context, cost, wakes); shared Site__Agent__Observability, area account-f/",
-      "started": "2026-11-26T16:47Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.observability-sw@SovereignWebsite.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLxxCM4FYbD8NdRvQV",
-      "does": "Sovereign Website traffic observability, twin of observability.b; area account-f/sovereignwebsite/; first task plan.md",
-      "started": "2026-11-26T16:47Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.data.london@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMrN6VztFm2YVXmp3b",
-      "does": "London's data agent: the only agent making London's network requests (six official hosts), logs each one; PrompTugal__Agent__Data area london/; cl-6.place.london reads its data",
-      "started": "2026-11-26T16:46Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-network-capture.md)",
-      "model": "sonnet",
-      "environment": "PrompTugal data (London), env_014fJkugLPBiSUBfBqSeK1G7"
-    },
-    {
-      "name": "cl-6.conductor-sw@SovereignWebsite.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJDDrc1h8iMR8TwXKq",
-      "does": "conductor of the Sovereign Website work on account 6; twin of conductor.b in Site__Agent__Conductor, area account-f/sovereignwebsite/; first task map.md",
-      "started": "2026-11-26T16:39Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
-      "model": "opus",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.place.london@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKifSCoGBhUJDMMjpN",
-      "does": "the London place, the only agent that edits it; PrompTugal__Agent__Place__London only; wake trig_01VWwNuhgsJs23ehwqaaq1HT (25 7,18 Lisbon)",
-      "started": "2026-11-26T16:38Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start them\", 26 Nov); signed record 2026-11-26__place-london-start",
-      "model": "sonnet",
-      "environment": "Default (limited)"
-    },
-    {
-      "name": "cl-6.conductor@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
-      "does": "conductor of PrompTugal.news, new session with PrompTugal__Agent__Conductor only; replaces session_016CrbJKttr9TiHHDsuGnmF1 (archived once it confirms)",
-      "started": "2026-11-26T16:38Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start them\", 26 Nov); signed record 2026-11-26__conductor-reset rev 2",
-      "model": "opus",
-      "environment": "Default (limited)",
-      "signing_fingerprint": "sha256:93d6e3a51260713f"
-    },
-    {
-      "name": "cl-6.social@dinis",
-      "session": "https://claude.ai/code/session_016CrbJMyN2aLFYQ5HJR3HqP",
-      "does": "social media twin of b.social in Site__Agent__Social; drafts for PrompTugal, sgit, CBR and the Sovereign Website videos; never posts, never holds a token",
-      "started": "2026-11-26T16:33Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
-      "model": "sonnet",
-      "environment": "Default (limited)",
-      "status": "archived 2026-12-01 (successor cl-6.social@PrompTugal.dinis)"
-    },
-    {
-      "name": "cl-6.conductor@sgit.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJApzXjpoWrGMpA4u9",
-      "does": "conductor of sgit (retrofit); twin in Site__Agent__Conductor, area site/factory/dinis-cruz/account-f/sgit/; first task a map of its repositories",
-      "started": "2026-11-26T13:54Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"can you create a conductor for that\"; decisions/2026-11-26-conductors-sgit-and-cbr.md)",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.conductor-cbr@CBR.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMcK18EPwejc2vhzB5",
-      "does": "conductor of The Cyber Boardroom (retrofit); twin in Site__Agent__Conductor, area site/factory/dinis-cruz/account-f/cbr/; first task a map of its repositories",
-      "started": "2026-11-26T13:54Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"can you create a conductor for that\"; decisions/2026-11-26-conductors-sgit-and-cbr.md)",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.infra@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
-      "does": "keeps PrompTugal__IaC (GitHub and AWS as code); home PrompTugal__Agent__Infrastructure",
-      "started": "2026-11-25T22:48Z",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.designer@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKnk1brEbFLeWGxmxT",
-      "does": "wave 4: designer",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.accountant@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLU6NN6yvcGyy3HEg3",
-      "does": "wave 4: accountant",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.ontologist@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKcMRN3j2H1qSP6eGy",
-      "does": "wave 4: ontologist",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.observability@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJK6qQvXVy64vKPgEe1",
-      "does": "wave 4: observability",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.devops@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLNFt4cFTXMVgkqcCY",
-      "does": "wave 4: devops",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.sherpa@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMWWVdEEuaqxoSn7QC",
-      "does": "wave 4: sherpa",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.synthetic@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMS4781bAVGCP7qfap",
-      "does": "wave 4: synthetic",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.rights@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJ4rKxNqiEKKhAaWAT",
-      "does": "wave 4: rights",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.translator@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJHy25niw9qrWwrVc9S",
-      "does": "wave 4: translator",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.telemetry@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKQ8xgNBKsWaaetm7x",
-      "does": "wave 4: telemetry",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.historian@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLLxVYAM8QwqHBV7aM",
-      "does": "wave 4: historian",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.researcher@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMo1RxSSek8dG1KAgr",
-      "does": "wave 4: researcher",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.outreach@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKSAFT2v7Mkhpc4uJd",
-      "does": "wave 4: outreach",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.backup@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLUcdAqJPbap3cW4nW",
-      "does": "wave 4: backup",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.investors@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJDSkkAQSxQ7VDxwzv",
-      "does": "wave 4: investors",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.customers@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKeq1CbrSckUAYEf2f",
-      "does": "wave 4: customers",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.reviewer@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMGozMvJhLHPUTvy9j",
-      "does": "wave 4: reviewer (twin of Vicky's)",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.curator@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLsMrLvFQSaXufU7Xs",
-      "does": "wave 4: curator (twin of Vicky's)",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.checker@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKoRCCouKXS7AP8XFe",
-      "does": "wave 4: checker (twin of Vicky's)",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.programme@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLwnkTq2kxfioHp6py",
-      "does": "wave 4: programme (twin of Vicky's)",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.analyst@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKUGGAH6r8MhbuAxyV",
-      "does": "wave 4: analyst (twin of Vicky's)",
-      "started": "2026-11-26T02:23Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.places@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
-      "does": "wave 3: one session over the 36 place homes, each place a sub-agent; started in Place__Algarve",
-      "started": "2026-11-26T02:16Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 3\")",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.journalist@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLhtarwbcbxJnrF3bP",
-      "does": "wave 1: journalist; home PrompTugal__Agent__Journalist",
-      "started": "2026-11-26T01:43Z",
-      "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.dev@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKEPqF3pNfbncgHqvy",
-      "does": "wave 1: dev; home PrompTugal__Agent__Dev",
-      "started": "2026-11-26T01:43Z",
-      "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.security@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKgXxEmneR8fKwoPhS",
-      "does": "wave 1: security; home PrompTugal__Agent__Security",
-      "started": "2026-11-26T01:43Z",
-      "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.correspondent@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKBK3KAiWXzESjt3zH",
-      "does": "wave 1: correspondent; home PrompTugal__Agent__Correspondent",
-      "started": "2026-11-26T01:43Z",
-      "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.data@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
-      "does": "wave 2: the data section; home PrompTugal__Agent__Data",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.weather@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMaWr7p8W8MaDmhsYG",
-      "does": "wave 2: the weather section; home PrompTugal__Agent__Weather",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.travel@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMxEaAKd9efCfrsom6",
-      "does": "wave 2: the travel section; home PrompTugal__Agent__Travel",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.civic@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMSWe1qtqBQrSeeHQf",
-      "does": "wave 2: the civic section; home PrompTugal__Agent__Civic",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.startups@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJHzEkmE5jEdT2WpVzC",
-      "does": "wave 2: the startups section; home PrompTugal__Agent__Startups",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.library@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJNfPpkijB4Czf4L2DD",
-      "does": "wave 2: the library section; home PrompTugal__Agent__Library",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.signals@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLzfdz51sDBekg8v8X",
-      "does": "wave 2: the signals section; home PrompTugal__Agent__Signals",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.cyber@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJLwU9iQ41Xv3q2VZwk",
-      "does": "wave 2: the cyber section; home PrompTugal__Agent__Cyber",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.events@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJNMHQRQmkvWGwFt7BL",
-      "does": "wave 2: the events section; home PrompTugal__Agent__Events",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.live@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMc7qc59eSmeqUAW6q",
-      "does": "wave 2: the live section; home PrompTugal__Agent__Live",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.videos@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMuWrQhMqNFVLoX3dS",
-      "does": "wave 2: the videos section; home PrompTugal__Agent__Videos",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.bulletins@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJN84epGHrjZ5CT51bY",
-      "does": "wave 2: the bulletins section; home PrompTugal__Agent__Bulletins",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.fringe@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKaYmvvH9W9jBkyyHE",
-      "does": "wave 2: the fringe section; home PrompTugal__Agent__Fringe",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet",
-      "state": "archived 2026-11-26T02:12Z after its history moved (Dinis: \"yes, stop it after the history\")",
-      "cost_usd": 3.07
-    },
-    {
-      "name": "cl-6.swarm@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJNB2WPgCAvU2KSmRmY",
-      "does": "wave 2: the swarm section; home PrompTugal__Agent__Swarm",
-      "started": "2026-11-26T01:41Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-      "model": "sonnet",
-      "state": "archived 2026-11-26T02:16Z after its history moved (Dinis: \"yes, stop swarm after the history too\")"
-    },
-    {
-      "name": "cl-6.abp@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJK3xXBhUMA6rucuPPd",
-      "does": "wave 0: the Agent Behaviour Policy for every cl-6 PrompTugal agent; home PrompTugal__Agent__ABP",
-      "started": "2026-11-26T01:30Z",
-      "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
-      "model": "sonnet",
-      "state": "archived 2026-11-26T16:57Z"
-    },
-    {
-      "name": "cl-6.decisions@dinis",
-      "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
-      "does": "decisions twin: account 6's blocks and records, endorsed by decisions.2; shared Site__Agent__Decisions",
-      "started": "2026-11-25T23:15Z",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.security@dinis",
-      "session": "https://claude.ai/code/session_016CrbJJS2JEBgcWYnXZQGrE",
-      "does": "security twin: underwrites every decision; shared Site__Agent__Security",
-      "started": "2026-11-25T23:15Z",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.strategy@dinis",
-      "session": "https://claude.ai/code/session_016CrbJKwZL7zgYhVwDosQsT",
-      "does": "strategy twin: fit with the plan; shared Site__Agent__Strategy",
-      "started": "2026-11-25T23:15Z",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.accountant@dinis",
-      "session": "https://claude.ai/code/session_016CrbJJ7NP5eaJypGAHgdGi",
-      "does": "accountant twin: cost of every decision and the account's ledger; shared Site__Agent__Accountant",
-      "started": "2026-11-25T23:15Z",
-      "model": "sonnet"
-    },
-    {
-      "name": "cl-6.helm@dinis",
-      "session": "https://claude.ai/code/session_016CrbJMrS4XKpxUPGCj2Yhf",
-      "does": "the helm twin: top-level dev and design advice; first job append lanes v2 tests and guide; in the shared Site__Agent__Helm",
-      "started": "2026-11-25T23:08Z",
-      "model": "opus"
-    },
-    {
-      "name": "cl-6.router@dinis",
-      "session": "https://claude.ai/code/session_016CrbJJ742C2CdXXkrRs1Zq",
-      "does": "router of account F: cross-account synchronisation; home Site__Agent__Router__Claude__6",
-      "started": "2026-11-25T22:49Z",
-      "model": "opus",
-      "note": "started as f.router@account-f.dinis; renamed at Dinis's word (\"sorry I used the wrong name\")"
-    },
-    {
-      "name": "cl-6.conductor@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKttr9TiHHDsuGnmF1",
-      "does": "conductor of PrompTugal.news, restarted on PrompTugal__News__Website",
-      "started": "2026-11-25T22:48Z",
-      "model": "opus",
-      "state": "archived 2026-11-26T16:41Z; replaced by session_016CrbJMiN8eUtML9vvvGCVt"
-    },
-    {
-      "name": "cl-6.social@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
-      "does": "PrompTugal.news social drafts (never posts); home PrompTugal/promptugal__agent__social",
-      "started": "2026-12-01T00:33Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's word in the maestro's session",
-      "wake": "trig_01QDQyGEyf5JJBFgYWNWJw73 (47 8 * * 1,3,4,5)",
-      "debrief": "plans/2026-12-01-promptugal-only/social-debrief.md"
-    },
-    {
-      "name": "cl-6.homepage@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMXdDTctjEP1uK8BNj",
-      "does": "lead, homepage cell (AgileCell__Sites__PrompTugal-Homepage)",
-      "started": "2026-12-01T20:58Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
-      "wake": "trig_01ECUikCbUxbsMXX7cjXDczq"
-    },
-    {
-      "name": "cl-6.video@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJoEF5W5sDcpX4tMWj",
-      "does": "lead, video cell (AgileCell__Video__PrompTugal-News)",
-      "started": "2026-12-01T20:58Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
-      "wake": "trig_014pK49vn6kabE173BsW7qmg"
-    },
-    {
-      "name": "cl-6.higgsfield@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJfRgyAeteFYZzUnwC",
-      "does": "Higgsfield desk, video cell",
-      "started": "2026-12-01T20:58Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
-      "wake": "trig_01FNWjGgdweqSK7KSWwTquuu"
-    },
-    {
-      "name": "cl-6.london@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJMNFfcsmVDwZ6aRHjv",
-      "does": "lead, London data cell (AgileCell__Data__London, london.live.promptugal.news)",
-      "started": "2026-12-01T22:15Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"start cl-6.london, and place.london leads News__London\"",
-      "wake": "trig_01M94Pfe1xvm9a1rXoyHV9MQ"
-    },
-    {
-      "name": "cl-6.place.loule@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJJWHXbX15VWQrNLGtu",
-      "does": "place agent, own session (Sonnet)",
-      "started": "2026-12-01T22:22Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
-      "wake": "trig_018USHWY7C8NyN4aeqqjC8tm"
-    },
-    {
-      "name": "cl-6.place.faro@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJL47y97pABEuT8LvN8",
-      "does": "place agent, own session (Sonnet)",
-      "started": "2026-12-01T22:22Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
-      "wake": "trig_01NErNHpfbGgFSYPQUXYDTes"
-    },
-    {
-      "name": "cl-6.place.lisboa@PrompTugal.dinis",
-      "session": "https://claude.ai/code/session_016CrbJKoZ7vUiankknn223D",
-      "does": "place agent, own session (Sonnet)",
-      "started": "2026-12-01T22:22Z",
-      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
-      "wake": "trig_01YMCjEivXcsPYrnQF51YPZC"
-    }
-  ],
-  "maestro_sessions": [
-    {
-      "name": "cl-6.maestro@dinis",
-      "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
-      "started": "2026-11-26T13:43Z",
-      "state": "current",
-      "signing_fingerprint": "sha256:e4d19ee9e1180130",
-      "encryption_fingerprint": "sha256:852a6e309c1c3eeb",
-      "wake": "trig_01EEPbLXGfWfq8cEeStiqSmg (36 * * * *)",
-      "note": "took over under the handover protocol at Dinis's word in the old session: \"yes, can you reset this session\""
-    },
-    {
-      "name": "cl-6.maestro@dinis",
-      "session": "https://claude.ai/code/session_016CrbJJo93LZ9avM8raocz4",
-      "started": "2026-11-24",
-      "state": "handed over 2026-11-26T13:45Z; trig_012aRpKUEt11SbM3c3brYYK1 disabled; archiving itself",
-      "signing_fingerprint": "sha256:0f5422eb5ca8dcd6",
-      "key_status": "superseded",
-      "handover": "sessions/2026-11-26-first/handover.md"
-    }
-  ]
+ "owner": "dinis-cruz",
+ "account": "account-f",
+ "kept_by": "cl-6.maestro@dinis",
+ "updated": "2026-12-01T23:43Z",
+ "note": "Sessions cl-6.maestro started, newest first.",
+ "sessions": [
+  {
+   "name": "cl-6.website@sgit.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJBxxMtZtCXzFBB9Nf",
+   "does": "keeper of the sgit.ai website (SGit-AI/SGit-AI__Website); map, then Dinis's changes",
+   "started": "2026-11-27T01:36Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"create one for this one too. we need to make some changes.\")",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.conductor@SGSend.dinis",
+   "session": "https://claude.ai/code/session_016CrbJL9HXMutDbCSwhPb6o",
+   "does": "project on SG/Send's API used by the vaults; the-cyber-boardroom/SGraph-AI__App__Send; first task a map and plan",
+   "started": "2026-11-27T01:33Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-27-sgsend-vault-api.md)",
+   "model": "opus",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.conductor@SovereignWebsite.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMEoSe4amZo797Zpta",
+   "does": "Sovereign Website conductor under its plain name, recycled from cl-6.conductor-sw (session_016CrbJJDDrc1h8iMR8TwXKq); wake trig_014R2LQTMRT45UGo1dkSk6sm",
+   "started": "2026-11-26T16:59Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word in the old session (recycle with the correct name), after cl-6.security agreed signers.mjs 86991bf",
+   "model": "opus",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.accountant@dinis",
+   "session": "https://claude.ai/code/session_016CrbJKYfRDvxNCKWagJ9Sc",
+   "does": "new session replacing session_016CrbJJ7NP5eaJypGAHgdGi; wake none",
+   "started": "2026-11-26T16:56Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.devops@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJK7qgEKhvrRXNs9wCo",
+   "does": "new session replacing session_016CrbJLNFt4cFTXMVgkqcCY; wake trig_01JkWz1fjbLfzWDfNwoh3CxH (old trig_01ABYHjvXT9THELBSgM2PaSg disabled)",
+   "started": "2026-11-26T16:56Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.journalist@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNYGCQ9RLyq8e7aVU7",
+   "does": "new session replacing session_016CrbJLhtarwbcbxJnrF3bP; wake trig_01ViGgyUxAJcR6QuyyjVreh4 (old trig_01HHZRxLqWpzNpKi7oURHNfF disabled)",
+   "started": "2026-11-26T16:56Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
+   "model": "sonnet",
+   "environment": "Default (Full Network access): it sources from the web; to move with the network design"
+  },
+  {
+   "name": "cl-6.abp@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "does": "ABP keeper, new session replacing session_016CrbJK3xXBhUMA6rucuPPd; PrompTugal__Agent__ABP only; wake trig_01MzAd3PsDG8FtCVSxpCyCHT",
+   "started": "2026-11-26T16:54Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"reset them\")",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.onboarding@SovereignWebsite.dinis",
+   "session": "https://claude.ai/code/session_016CrbJL9nXnBiLGoiXLGM2N",
+   "does": "the web CMS for owners (prototype with a fictional demo owner, proposals for b.onboarding and b.security); Site__Agent__Onboarding",
+   "started": "2026-11-26T16:53Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start the CMS agent\")",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.design@dinis",
+   "session": "https://claude.ai/code/session_016CrbJN8TyFQTFEyKbVKSXf",
+   "does": "design rounds on the selling sites as proposals; Site__Agent__Design",
+   "started": "2026-11-26T16:49Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word in cl-6.conductor-sw's session (16:48:03 UTC, event 143a0863, read with get_event)",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.librarian@dinis",
+   "session": "https://claude.ai/code/session_016CrbJL9iaXQ1KjPkESLpRK",
+   "does": "librarian's first run; Site__Agent__Library",
+   "started": "2026-11-26T16:49Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word in cl-6.conductor-sw's session (16:48:03 UTC, event 143a0863, read with get_event)",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.studio@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJe27HT4pDaUAkSFEi",
+   "does": "Sovereign Website videos; Site__Agent__Studio",
+   "started": "2026-11-26T16:49Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word in cl-6.conductor-sw's session (16:48:03 UTC, event 143a0863, read with get_event)",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.observability@dinis",
+   "session": "https://claude.ai/code/session_016CrbJMgtqM8V2iwvg4M8BZ",
+   "does": "top-level observability of account 6's agents (status, grants, context, cost, wakes); shared Site__Agent__Observability, area account-f/",
+   "started": "2026-11-26T16:47Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.observability-sw@SovereignWebsite.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLxxCM4FYbD8NdRvQV",
+   "does": "Sovereign Website traffic observability, twin of observability.b; area account-f/sovereignwebsite/; first task plan.md",
+   "started": "2026-11-26T16:47Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.data.london@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMrN6VztFm2YVXmp3b",
+   "does": "London's data agent: the only agent making London's network requests (six official hosts), logs each one; PrompTugal__Agent__Data area london/; cl-6.place.london reads its data",
+   "started": "2026-11-26T16:46Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-network-capture.md)",
+   "model": "sonnet",
+   "environment": "PrompTugal data (London), env_014fJkugLPBiSUBfBqSeK1G7"
+  },
+  {
+   "name": "cl-6.conductor-sw@SovereignWebsite.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJDDrc1h8iMR8TwXKq",
+   "does": "conductor of the Sovereign Website work on account 6; twin of conductor.b in Site__Agent__Conductor, area account-f/sovereignwebsite/; first task map.md",
+   "started": "2026-11-26T16:39Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
+   "model": "opus",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.place.london@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKifSCoGBhUJDMMjpN",
+   "does": "the London place, the only agent that edits it; PrompTugal__Agent__Place__London only; wake trig_01VWwNuhgsJs23ehwqaaq1HT (25 7,18 Lisbon)",
+   "started": "2026-11-26T16:38Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start them\", 26 Nov); signed record 2026-11-26__place-london-start",
+   "model": "sonnet",
+   "environment": "Default (limited)"
+  },
+  {
+   "name": "cl-6.conductor@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMiN8eUtML9vvvGCVt",
+   "does": "conductor of PrompTugal.news, new session with PrompTugal__Agent__Conductor only; replaces session_016CrbJKttr9TiHHDsuGnmF1 (archived once it confirms)",
+   "started": "2026-11-26T16:38Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start them\", 26 Nov); signed record 2026-11-26__conductor-reset rev 2",
+   "model": "opus",
+   "environment": "Default (limited)",
+   "signing_fingerprint": "sha256:93d6e3a51260713f"
+  },
+  {
+   "name": "cl-6.social@dinis",
+   "session": "https://claude.ai/code/session_016CrbJMyN2aLFYQ5HJR3HqP",
+   "does": "social media twin of b.social in Site__Agent__Social; drafts for PrompTugal, sgit, CBR and the Sovereign Website videos; never posts, never holds a token",
+   "started": "2026-11-26T16:33Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (decisions/2026-11-26-create-missing-agents.md)",
+   "model": "sonnet",
+   "environment": "Default (limited)",
+   "status": "archived 2026-12-01 (successor cl-6.social@PrompTugal.dinis)"
+  },
+  {
+   "name": "cl-6.conductor@sgit.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJApzXjpoWrGMpA4u9",
+   "does": "conductor of sgit (retrofit); twin in Site__Agent__Conductor, area site/factory/dinis-cruz/account-f/sgit/; first task a map of its repositories",
+   "started": "2026-11-26T13:54Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"can you create a conductor for that\"; decisions/2026-11-26-conductors-sgit-and-cbr.md)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.conductor-cbr@CBR.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMcK18EPwejc2vhzB5",
+   "does": "conductor of The Cyber Boardroom (retrofit); twin in Site__Agent__Conductor, area site/factory/dinis-cruz/account-f/cbr/; first task a map of its repositories",
+   "started": "2026-11-26T13:54Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"can you create a conductor for that\"; decisions/2026-11-26-conductors-sgit-and-cbr.md)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.infra@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "does": "keeps PrompTugal__IaC (GitHub and AWS as code); home PrompTugal__Agent__Infrastructure",
+   "started": "2026-11-25T22:48Z",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.designer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKnk1brEbFLeWGxmxT",
+   "does": "wave 4: designer",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.accountant@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLU6NN6yvcGyy3HEg3",
+   "does": "wave 4: accountant",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.ontologist@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKcMRN3j2H1qSP6eGy",
+   "does": "wave 4: ontologist",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.observability@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJK6qQvXVy64vKPgEe1",
+   "does": "wave 4: observability",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.devops@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLNFt4cFTXMVgkqcCY",
+   "does": "wave 4: devops",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.sherpa@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMWWVdEEuaqxoSn7QC",
+   "does": "wave 4: sherpa",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.synthetic@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMS4781bAVGCP7qfap",
+   "does": "wave 4: synthetic",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.rights@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJ4rKxNqiEKKhAaWAT",
+   "does": "wave 4: rights",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.translator@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJHy25niw9qrWwrVc9S",
+   "does": "wave 4: translator",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.telemetry@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKQ8xgNBKsWaaetm7x",
+   "does": "wave 4: telemetry",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.historian@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLLxVYAM8QwqHBV7aM",
+   "does": "wave 4: historian",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.researcher@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMo1RxSSek8dG1KAgr",
+   "does": "wave 4: researcher",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.outreach@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKSAFT2v7Mkhpc4uJd",
+   "does": "wave 4: outreach",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.backup@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLUcdAqJPbap3cW4nW",
+   "does": "wave 4: backup",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.investors@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJDSkkAQSxQ7VDxwzv",
+   "does": "wave 4: investors",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.customers@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKeq1CbrSckUAYEf2f",
+   "does": "wave 4: customers",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.reviewer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMGozMvJhLHPUTvy9j",
+   "does": "wave 4: reviewer (twin of Vicky's)",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.curator@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLsMrLvFQSaXufU7Xs",
+   "does": "wave 4: curator (twin of Vicky's)",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.checker@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKoRCCouKXS7AP8XFe",
+   "does": "wave 4: checker (twin of Vicky's)",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.programme@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLwnkTq2kxfioHp6py",
+   "does": "wave 4: programme (twin of Vicky's)",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.analyst@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKUGGAH6r8MhbuAxyV",
+   "does": "wave 4: analyst (twin of Vicky's)",
+   "started": "2026-11-26T02:23Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.places@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
+   "does": "wave 3: one session over the 36 place homes, each place a sub-agent; started in Place__Algarve",
+   "started": "2026-11-26T02:16Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 3\")",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.journalist@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLhtarwbcbxJnrF3bP",
+   "does": "wave 1: journalist; home PrompTugal__Agent__Journalist",
+   "started": "2026-11-26T01:43Z",
+   "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.dev@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKEPqF3pNfbncgHqvy",
+   "does": "wave 1: dev; home PrompTugal__Agent__Dev",
+   "started": "2026-11-26T01:43Z",
+   "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.security@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKgXxEmneR8fKwoPhS",
+   "does": "wave 1: security; home PrompTugal__Agent__Security",
+   "started": "2026-11-26T01:43Z",
+   "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.correspondent@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKBK3KAiWXzESjt3zH",
+   "does": "wave 1: correspondent; home PrompTugal__Agent__Correspondent",
+   "started": "2026-11-26T01:43Z",
+   "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.data@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJKUtCUXi5dhrb3Ahs",
+   "does": "wave 2: the data section; home PrompTugal__Agent__Data",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.weather@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMaWr7p8W8MaDmhsYG",
+   "does": "wave 2: the weather section; home PrompTugal__Agent__Weather",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.travel@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMxEaAKd9efCfrsom6",
+   "does": "wave 2: the travel section; home PrompTugal__Agent__Travel",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.civic@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMSWe1qtqBQrSeeHQf",
+   "does": "wave 2: the civic section; home PrompTugal__Agent__Civic",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.startups@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJHzEkmE5jEdT2WpVzC",
+   "does": "wave 2: the startups section; home PrompTugal__Agent__Startups",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.library@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNfPpkijB4Czf4L2DD",
+   "does": "wave 2: the library section; home PrompTugal__Agent__Library",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.signals@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLzfdz51sDBekg8v8X",
+   "does": "wave 2: the signals section; home PrompTugal__Agent__Signals",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.cyber@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLwU9iQ41Xv3q2VZwk",
+   "does": "wave 2: the cyber section; home PrompTugal__Agent__Cyber",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.events@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNMHQRQmkvWGwFt7BL",
+   "does": "wave 2: the events section; home PrompTugal__Agent__Events",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.live@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMc7qc59eSmeqUAW6q",
+   "does": "wave 2: the live section; home PrompTugal__Agent__Live",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.videos@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMuWrQhMqNFVLoX3dS",
+   "does": "wave 2: the videos section; home PrompTugal__Agent__Videos",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.bulletins@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJN84epGHrjZ5CT51bY",
+   "does": "wave 2: the bulletins section; home PrompTugal__Agent__Bulletins",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.fringe@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKaYmvvH9W9jBkyyHE",
+   "does": "wave 2: the fringe section; home PrompTugal__Agent__Fringe",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet",
+   "state": "archived 2026-11-26T02:12Z after its history moved (Dinis: \"yes, stop it after the history\")",
+   "cost_usd": 3.07
+  },
+  {
+   "name": "cl-6.swarm@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNB2WPgCAvU2KSmRmY",
+   "does": "wave 2: the swarm section; home PrompTugal__Agent__Swarm",
+   "started": "2026-11-26T01:41Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
+   "model": "sonnet",
+   "state": "archived 2026-11-26T02:16Z after its history moved (Dinis: \"yes, stop swarm after the history too\")"
+  },
+  {
+   "name": "cl-6.abp@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJK3xXBhUMA6rucuPPd",
+   "does": "wave 0: the Agent Behaviour Policy for every cl-6 PrompTugal agent; home PrompTugal__Agent__ABP",
+   "started": "2026-11-26T01:30Z",
+   "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
+   "model": "sonnet",
+   "state": "archived 2026-11-26T16:57Z"
+  },
+  {
+   "name": "cl-6.decisions@dinis",
+   "session": "https://claude.ai/code/session_016CrbJMwTgwKXwaYUTEopQk",
+   "does": "decisions twin: account 6's blocks and records, endorsed by decisions.2; shared Site__Agent__Decisions",
+   "started": "2026-11-25T23:15Z",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.security@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJS2JEBgcWYnXZQGrE",
+   "does": "security twin: underwrites every decision; shared Site__Agent__Security",
+   "started": "2026-11-25T23:15Z",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.strategy@dinis",
+   "session": "https://claude.ai/code/session_016CrbJKwZL7zgYhVwDosQsT",
+   "does": "strategy twin: fit with the plan; shared Site__Agent__Strategy",
+   "started": "2026-11-25T23:15Z",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.accountant@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJ7NP5eaJypGAHgdGi",
+   "does": "accountant twin: cost of every decision and the account's ledger; shared Site__Agent__Accountant",
+   "started": "2026-11-25T23:15Z",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.helm@dinis",
+   "session": "https://claude.ai/code/session_016CrbJMrS4XKpxUPGCj2Yhf",
+   "does": "the helm twin: top-level dev and design advice; first job append lanes v2 tests and guide; in the shared Site__Agent__Helm",
+   "started": "2026-11-25T23:08Z",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.router@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJ742C2CdXXkrRs1Zq",
+   "does": "router of account F: cross-account synchronisation; home Site__Agent__Router__Claude__6",
+   "started": "2026-11-25T22:49Z",
+   "model": "opus",
+   "note": "started as f.router@account-f.dinis; renamed at Dinis's word (\"sorry I used the wrong name\")"
+  },
+  {
+   "name": "cl-6.conductor@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKttr9TiHHDsuGnmF1",
+   "does": "conductor of PrompTugal.news, restarted on PrompTugal__News__Website",
+   "started": "2026-11-25T22:48Z",
+   "model": "opus",
+   "state": "archived 2026-11-26T16:41Z; replaced by session_016CrbJMiN8eUtML9vvvGCVt"
+  },
+  {
+   "name": "cl-6.social@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
+   "does": "PrompTugal.news social drafts (never posts); home PrompTugal/promptugal__agent__social",
+   "started": "2026-12-01T00:33Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word in the maestro's session",
+   "wake": "trig_01QDQyGEyf5JJBFgYWNWJw73 (47 8 * * 1,3,4,5)",
+   "debrief": "plans/2026-12-01-promptugal-only/social-debrief.md"
+  },
+  {
+   "name": "cl-6.homepage@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMXdDTctjEP1uK8BNj",
+   "does": "lead, homepage cell (AgileCell__Sites__PrompTugal-Homepage)",
+   "started": "2026-12-01T20:58Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
+   "wake": "trig_01ECUikCbUxbsMXX7cjXDczq"
+  },
+  {
+   "name": "cl-6.video@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJoEF5W5sDcpX4tMWj",
+   "does": "lead, video cell (AgileCell__Video__PrompTugal-News)",
+   "started": "2026-12-01T20:58Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
+   "wake": "trig_014pK49vn6kabE173BsW7qmg"
+  },
+  {
+   "name": "cl-6.higgsfield@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJfRgyAeteFYZzUnwC",
+   "does": "Higgsfield desk, video cell",
+   "started": "2026-12-01T20:58Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
+   "wake": "trig_01FNWjGgdweqSK7KSWwTquuu"
+  },
+  {
+   "name": "cl-6.london@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMNFfcsmVDwZ6aRHjv",
+   "does": "lead, London data cell (AgileCell__Data__London, london.live.promptugal.news)",
+   "started": "2026-12-01T22:15Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"start cl-6.london, and place.london leads News__London\"",
+   "wake": "trig_01M94Pfe1xvm9a1rXoyHV9MQ"
+  },
+  {
+   "name": "cl-6.place.loule@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJWHXbX15VWQrNLGtu",
+   "does": "place agent, own session (Sonnet)",
+   "started": "2026-12-01T22:22Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
+   "wake": "trig_018USHWY7C8NyN4aeqqjC8tm"
+  },
+  {
+   "name": "cl-6.place.faro@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJL47y97pABEuT8LvN8",
+   "does": "place agent, own session (Sonnet)",
+   "started": "2026-12-01T22:22Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
+   "wake": "trig_01NErNHpfbGgFSYPQUXYDTes"
+  },
+  {
+   "name": "cl-6.place.lisboa@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKoZ7vUiankknn223D",
+   "does": "place agent, own session (Sonnet)",
+   "started": "2026-12-01T22:22Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
+   "wake": "trig_01YMCjEivXcsPYrnQF51YPZC"
+  }
+ ],
+ "maestro_sessions": [
+  {
+   "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+   "started": "2026-12-01T23:41Z",
+   "state": "current",
+   "signing_fingerprint": "sha256:dead4758deee9edb",
+   "encryption_fingerprint": "sha256:b95f926c053984fb",
+   "wake": "trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2 * * *); reminder trig_017xB1pS46WyBmQ2xBbyBoAU at 2026-12-03T07:05Z",
+   "note": "took over at Dinis's word in the old session, 23:33:33Z (event 69752b83): \"yes, reset the maestro and the other sessions that need rotating\""
+  },
+  {
+   "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+   "started": "2026-11-26T13:43Z",
+   "state": "handing over 2026-12-01T23:43Z: reseal of vaults and disabling its two wakes asked; archived after it confirms",
+   "signing_fingerprint": "sha256:e4d19ee9e1180130",
+   "encryption_fingerprint": "sha256:852a6e309c1c3eeb",
+   "wake": "trig_01EEPbLXGfWfq8cEeStiqSmg (36 * * * *)",
+   "note": "took over under the handover protocol at Dinis's word in the old session: \"yes, can you reset this session\"",
+   "key_status": "superseded",
+   "handover": "sessions/2026-12-01-fourth/handover.md"
+  },
+  {
+   "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJo93LZ9avM8raocz4",
+   "started": "2026-11-24",
+   "state": "handed over 2026-11-26T13:45Z; trig_012aRpKUEt11SbM3c3brYYK1 disabled; archiving itself",
+   "signing_fingerprint": "sha256:0f5422eb5ca8dcd6",
+   "key_status": "superseded",
+   "handover": "sessions/2026-11-26-first/handover.md"
+  }
+ ]
 }
