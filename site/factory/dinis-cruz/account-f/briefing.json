@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T00:37Z",
+  "updated": "2026-12-01T00:41Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,14 @@
     "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
   },
   "waiting_on_dinis": [
+    {
+      "id": "social-plan-questions",
+      "urgency": "next",
+      "what": "cl-6.social@PrompTugal.dinis is set up (home PrompTugal/PrompTugal__Agent__Social, key sha256:d00fb12821a13d71) with plan v0.1 and 5 draft posts (3a2eb2c). Its plan.md asks you 9 questions: channels, tone, frequency, who posts, naming, London, images, links, grant. Nothing is posted.",
+      "where": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
+      "line": "answer the 9 questions in plan.md, in cl-6.social's session",
+      "category": "decide"
+    },
     {
       "id": "abp-held-records",
       "urgency": "now",
