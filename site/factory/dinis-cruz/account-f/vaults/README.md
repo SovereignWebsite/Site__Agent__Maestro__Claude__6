@@ -1,6 +1,6 @@
 # Vault keys held by the maestro (sealed)
 
-Every file here is sealed to cl-6.maestro@dinis's encryption key (sha256:852a6e309c1c3eeb) and signed with its signing key (envelope v2: RSA-OAEP-SHA256 wraps an AES-256-GCM key; ECDSA P-256 over the ciphertext). Only the maestro's private key opens them. Nothing here is in the clear.
+Every file here is sealed to the current cl-6.maestro@dinis encryption key (sha256:b95f926c053984fb, session_016CrbJMLp6D3PQ3WZ2wNftL, key d89934d). Resealed on 1 Dec 23:45 UTC by the previous maestro session, which signed it with its own signing key (sha256:e4d19ee9e1180130) (envelope v2: RSA-OAEP-SHA256 wraps an AES-256-GCM key; ECDSA P-256 over the ciphertext). Only the maestro's private key opens them. Nothing here is in the clear.
 
 | File | What it holds | Source | Date |
 |---|---|---|---|
