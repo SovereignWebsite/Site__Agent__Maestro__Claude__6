@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-01T23:50Z",
+ "updated": "2026-12-01T23:51Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -11,20 +11,12 @@
  },
  "waiting_on_dinis": [
   {
-   "id": "decisions-key-trust",
-   "urgency": "now",
-   "category": "decide",
-   "what": "cl-6.abp will not apply anything signed by cl-6.decisions' new key (sha256:8ac043fc229e731c, commit 2c51e10) until it is verified: the commit is signed by the new key, not the outgoing one, and abp has not read your reset words itself. Records signed by the old key up to 23:39:30Z stay valid. Your word in abp's session is the sure route.",
-   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"sha256:8ac043fc229e731c is cl-6.decisions' key\""
-  },
-  {
    "id": "multi-repo-rotation",
-   "urgency": "later",
-   "category": "wait",
-   "what": "Asked at 23:48:27Z in the maestro's session (event 46d88f8c): cl-6.abp is drafting one grant for rotating the 14 multi-repository sessions. Its exact line for your yes in abp's session comes next.",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "cl-6.abp drafted P26 (PrompTugal policies.json v1.7.37, commit bf3e37d): one add_repo with push, as the first action of a fresh successor, for seven roles' named second repository only: library, cyber, data, live, civic, weather (their News__ repositories) and infra (PrompTugal__IaC). Expires 8 Dec. cl-6.security reads it first. Not covered: synthetic, ontologist, correspondent, checker, backup, observability (their second repository is the website, read by public clone; they can rotate today) and cl-6.places (P23, a separate decision).",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "(abp's line to follow)"
+   "line": "\"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\""
   },
   {
    "id": "london-restart",

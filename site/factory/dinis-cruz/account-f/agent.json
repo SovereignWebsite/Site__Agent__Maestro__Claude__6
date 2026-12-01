@@ -38,18 +38,13 @@
       "since": "2026-12-01"
     },
     {
-      "what": "verify cl-6.decisions' new key sha256:8ac043fc229e731c in cl-6.abp's session (abp applies nothing signed by it until then)",
-      "who": "Dinis",
-      "since": "2026-12-01T23:43Z"
-    },
-    {
-      "what": "the draft grant for rotating the 14 multi-repository sessions (Dinis asked for it at 23:48:27Z, event 46d88f8c)",
-      "who": "cl-6.abp, then Dinis's yes in abp's session",
+      "what": "P26 (abp commit bf3e37d): add_repo push at start for seven roles' successors; security reads it first",
+      "who": "Dinis's yes in cl-6.abp's session",
       "since": "2026-12-01T23:43Z"
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-01T23:50Z",
+  "updated": "2026-12-01T23:51Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -66,6 +61,10 @@
     {
       "at": "2026-12-01T23:45Z",
       "event": "old session confirmed the reseal (1c604f2; checked here: opens with the new key, signature by the old key valid) and disabled trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8; retitled and archived"
+    },
+    {
+      "at": "2026-12-01T23:49Z",
+      "event": "cl-6.abp trusts cl-6.decisions' new key sha256:8ac043fc229e731c from 23:39:30Z, on Dinis's word in its session; P26 drafted (bf3e37d)"
     }
   ],
   "wake": "trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2 until 3 Dec 07:05Z, reminder trig_017xB1pS46WyBmQ2xBbyBoAU reverts to 36 */3)"
