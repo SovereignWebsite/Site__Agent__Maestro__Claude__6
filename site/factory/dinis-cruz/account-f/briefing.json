@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T18:37Z",
+  "updated": "2026-12-01T21:00Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,14 +10,6 @@
     "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
   },
   "waiting_on_dinis": [
-    {
-      "id": "cells-start",
-      "urgency": "next",
-      "what": "Agile cells for PrompTugal (plans/2026-12-01-promptugal-only/cells-proposal.md): a homepage cell (lead cl-6.homepage; correspondent, designer, customers, sherpa, reviewer, synthetic borrowed) and a PrompTugal video cell (lead cl-6.video; journalist, weather, data, bulletins, designer, rights, videos, social borrowed, plus c.newsreel). First sprint: Newsreel No. 1 on the homepage in the Studio's built-in player.",
-      "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
-      "line": "\"yes, start the homepage cell and the video cell\"; \"yes, the built-in Studio player on the homepage\"; \"own the video cell\"",
-      "category": "decide"
-    },
     {
       "id": "iac-key-bootstrap",
       "urgency": "now",
@@ -56,14 +48,6 @@
       "what": "cl-6.social@PrompTugal.dinis is set up (home PrompTugal/PrompTugal__Agent__Social, key sha256:d00fb12821a13d71) with plan v0.1 and 5 draft posts (3a2eb2c). Its plan.md asks you 9 questions: channels, tone, frequency, who posts, naming, London, images, links, grant. Nothing is posted.",
       "where": "https://claude.ai/code/session_016CrbJKedr1BCfqRXVjqNjh",
       "line": "answer the 9 questions in plan.md, in cl-6.social's session",
-      "category": "decide"
-    },
-    {
-      "id": "abp-held-records",
-      "urgency": "now",
-      "what": "cl-6.abp's five held records (a4-infra, p10, p11-h, p3, p5-p11a) lapse at 30 Nov 23:59 UTC unless you answer them in its session.",
-      "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-      "line": "answer the five held records in cl-6.abp's session, or \"let them lapse\"",
       "category": "decide"
     },
     {
@@ -397,6 +381,10 @@
   "next_brief": "2026-12-02T08:30Z",
   "know": [
     {
+      "at": "2026-12-01T21:00Z",
+      "what": "The homepage cell and the PrompTugal video cell are started: leads cl-6.homepage and cl-6.video, plus cl-6.higgsfield; grants with cl-6.decisions, repositories to be opened through PrompTugal__IaC."
+    },
+    {
       "at": "2026-12-01T00:37Z",
       "what": "Account 6 is now PrompTugal only: 11 non-PrompTugal scheduled tasks paused, 42 sessions archived (3 held for Dinis), router archived, London renewed (2026-12-01__place-london-continue) and to expand with a data section, wakes cut from about 90 to about 56 a day, cl-6.social@PrompTugal.dinis started. Plan: plans/2026-12-01-promptugal-only/."
     },
@@ -411,10 +399,6 @@
     {
       "at": "2026-11-29T18:37Z",
       "what": "cl-6.weather refreshed and released at 18:13 UTC (ce1dfeb): 35 forecasts and 30 readings; the 22 to 25 Nov forecasts cannot be recovered."
-    },
-    {
-      "at": "2026-11-29T12:50Z",
-      "what": "Your 500 KB Git rule (given in c.maestro's session) was passed to cl-6.abp as a proposal to draft; c.newsreel's questions went to cl-6.bulletins and cl-6.weather (outbox 9b76e28)."
     }
   ],
   "decisions_moved_to": {
