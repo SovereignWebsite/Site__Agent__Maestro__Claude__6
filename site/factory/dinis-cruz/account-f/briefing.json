@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T21:39Z",
+  "updated": "2026-12-01T22:17Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -13,9 +13,9 @@
     {
       "id": "london-tonight",
       "urgency": "now",
-      "what": "IaC #34 to #43 merged (repos created: the three cells, PrompTugal__News__London, the editor's home, Media__Videos). London sites stay off until each repo holds the passed seed and security post-reviews. Needed now: start the London data cell's lead (cl-6.london) and name a lead for PrompTugal__News__London (proposed: cl-6.place.london, which already has the London and strikes pages); the strikes session; P11c.",
+      "what": "cl-6.london started (lead, London data cell); place.london leads PrompTugal__News__London. Still open: the strikes session; P11c for the place pages; IaC #44 (London data repository) to merge.",
       "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
-      "line": "\"yes, start the London cell, and place.london leads News__London\"; \"yes, start the strikes session\"; in cl-6.abp's session \"P11c: reinstate sync-places for tonight's London sprint\"",
+      "line": "\"yes, start the strikes session\"; in cl-6.abp's session \"P11c: reinstate sync-places for tonight's London sprint\"; merge IaC #44",
       "category": "decide"
     },
     {

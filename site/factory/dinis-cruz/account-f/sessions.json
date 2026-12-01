@@ -607,6 +607,14 @@
       "started": "2026-12-01T20:58Z",
       "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"yes, start the homepage cell and the video cell\"",
       "wake": "trig_01FNWjGgdweqSK7KSWwTquuu"
+    },
+    {
+      "name": "cl-6.london@PrompTugal.dinis",
+      "session": "https://claude.ai/code/session_016CrbJMNFfcsmVDwZ6aRHjv",
+      "does": "lead, London data cell (AgileCell__Data__London, london.live.promptugal.news)",
+      "started": "2026-12-01T22:15Z",
+      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"start cl-6.london, and place.london leads News__London\"",
+      "wake": "trig_01M94Pfe1xvm9a1rXoyHV9MQ"
     }
   ],
   "maestro_sessions": [
