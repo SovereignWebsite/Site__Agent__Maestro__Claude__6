@@ -24,3 +24,13 @@ Read first: restart.md, then plans/2026-12-01-promptugal-only/ (plan.md, invento
 - admin-feed.json (status-only) is refreshed at each wake by a subagent with scratchpad build_feed.py (rebuild it if the scratchpad is gone; spec in the subagent brief: list_triggers, list_sessions, get_session context only). 19 sessions are past 50% context (see the feed).
 - Wakes: maestro every 2 hours until 3 Dec 07:05 UTC (send_later trig_01FVyUX5Fwp7eTkKvbDeWER8 reverts it to every 3 hours).
 - Learning: quote Dinis exactly (learnings.md, 9474b72).
+
+## Update 1 Dec 23:45 UTC (the maestro reset, Dinis 23:33:33Z, event 69752b83: "yes, reset the maestro and the other sessions that need rotating")
+- Rotation done for 3 sessions (sessions/2026-12-01-rotation.md): journalist, security@dinis, decisions; old ones archived. security@PrompTugal was NOT rotated (11% after compacting; its approval key is pinned in IaC). conductor at 48.9%. 14 sessions with two or more repositories are past 50% and not rotated (one source per create_session; abp: no add_repo on a running session). Ask abp how, then do them.
+- cl-6.security@dinis successor (session_016CrbJJxnyWxSU86wM2iura) cannot publish its key until security.b retires the old file or Dinis gives an owner override. It has no wake: nudge it.
+- cl-6.london's wake trig_01M94Pfe1xvm9a1rXoyHV9MQ is paused (security and abp ruling, findings fc73711) until Dinis says "london-wake: yes, three times a day". London site d87ee24 passes security; its first deploy waits on cl-6.rights for the six feeds.
+- #45 (places, now with one held site per cell: places.promptugal.news and <region>.places.promptugal.news; Barlavento and Sotavento are pages of the Algarve site) and #46 pass security's re-review (e68cd9a). Dinis merges.
+- The vault keys: vaults/*.sealed are sealed to the OLD maestro's encryption key. Once you publish your key, ask the old session (session_016CrbJLv54Kh4CSTzagW2G3) to reseal them to yours, and only then archive it.
+- The rotation subagent saw five disabled October newsroom wire tasks whose prompts hold vault keys in plain text (trig_01HpWP4wn9pvaWDi2XC5AnQo, trig_01EMyAt2FWwi2mCmzVPnrzm8, trig_01DsBEr34j7yERR8yQRRhWWU, trig_01Ag6kKsgRHFRG8yAs6G47MH, trig_011zoPuraUqDP1iQczeDj4rX). Check each is covered by the sealed file, then ask Dinis for "yes, delete the old wire tasks".
+- Wakes: copy trig_01EEPbLXGfWfq8cEeStiqSmg (36 */2) and the 3 Dec 07:05Z reminder trig_01FVyUX5Fwp7eTkKvbDeWER8 to your session, then ask the old session to disable both.
+- Morning: Dinis's London meetings on 2 Dec; the conductor's link list is due 07:30 London, the morning brief 08:30 London.
