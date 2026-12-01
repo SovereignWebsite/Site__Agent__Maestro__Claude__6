@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T21:12Z",
+  "updated": "2026-12-01T21:27Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,14 @@
     "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
   },
   "waiting_on_dinis": [
+    {
+      "id": "london-tonight",
+      "urgency": "now",
+      "what": "For your central London meetings on 2 Dec: start the London data cell (lead cl-6.london), start the strikes session to publish the strikes page, and reinstate P11c so place pages (London's included) can reach the site.",
+      "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
+      "line": "\"yes, start the London cell\"; \"yes, start the strikes session\"; and in cl-6.abp's session \"P11c: reinstate sync-places for tonight's London sprint\"",
+      "category": "decide"
+    },
     {
       "id": "video-cell-own",
       "urgency": "next",
@@ -21,9 +29,9 @@
     {
       "id": "iac-key-bootstrap",
       "urgency": "now",
-      "what": "Merge PrompTugal__IaC #34 to #37 (dev-gate ruleset, gate status, key PRs by fast-forward, Travel key). Until then cl-6.events (events.promptugal.news still on its 21 Nov build, 400+ upcoming events waiting) and cl-6.bulletins (pages 5 to 8 days old) cannot ship. Also #39, the media repository for our own video player, needed for the newsreel on the homepage. New: #40 (AgileCell__Sites__PrompTugal-Homepage) and #41 (AgileCell__Video__PrompTugal-News, stacked on #40), the two cells' repositories, to merge after #34.",
+      "what": "Merge PrompTugal__IaC in this order, merge commits, stacked ones rebased to dev first: #34 (289b934), #35 (aaf2e71), #36 (1809f2b), #37 (7c7cdf9), #38 (326fabc), #39 (0028192), #40 (1c8b115), #41 (5d21a29), #42 (a51f79d: AgileCell__Data__London with Pages at london.live.promptugal.news; also a policy and build change allowing that one host). All passed by cl-6.security. Unblocks events, bulletins, the video player and the three cells.",
       "where": "https://github.com/PrompTugal/PrompTugal__IaC/pulls",
-      "line": "merge #34, #35, #36, #37, #39, #40, #41 in PrompTugal__IaC",
+      "line": "merge #34 to #42 in order in PrompTugal__IaC",
       "category": "do"
     },
     {
