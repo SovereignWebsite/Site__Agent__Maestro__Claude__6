@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T03:37Z",
+  "updated": "2026-12-01T04:41Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -17,6 +17,14 @@
       "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
       "line": "\"yes, start the homepage cell and the video cell\"; \"yes, the built-in Studio player on the homepage\"; \"own the video cell\"",
       "category": "decide"
+    },
+    {
+      "id": "iac-key-bootstrap",
+      "urgency": "now",
+      "what": "Merge PrompTugal__IaC #34 to #37 (dev-gate ruleset, gate status, key PRs by fast-forward, Travel key). Until then cl-6.events (events.promptugal.news still on its 21 Nov build, 400+ upcoming events waiting) and cl-6.bulletins (pages 5 to 8 days old) cannot ship. Also #39, the media repository for our own video player, needed for the newsreel on the homepage.",
+      "where": "https://github.com/PrompTugal/PrompTugal__IaC/pulls",
+      "line": "merge #34, #35, #36, #37 (and #39) in PrompTugal__IaC",
+      "category": "do"
     },
     {
       "id": "observability-two-sessions",
