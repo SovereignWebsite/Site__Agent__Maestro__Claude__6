@@ -13,9 +13,9 @@
   "focus": "PrompTugal on F: took over at the 1 Dec reset; vault reseal, 14 multi-repository rotations, waits on Dinis on the briefing page",
   "waiting_on": [
     {
-      "what": "reseal vaults/*.sealed to the new encryption key sha256:b95f926c053984fb, and disable trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8",
-      "who": "the old maestro session (session_016CrbJLv54Kh4CSTzagW2G3)",
-      "since": "2026-12-01T23:43Z"
+      "what": "merge PrompTugal__IaC #47 (named by the old session in its last message; not yet checked by this session)",
+      "who": "Dinis",
+      "since": "2026-12-01"
     },
     {
       "what": "merge PrompTugal__IaC #45 (places cells) and #46 (admin site); both passed security's re-review (e68cd9a)",
@@ -44,7 +44,7 @@
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-01T23:43Z",
+  "updated": "2026-12-01T23:45Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -57,6 +57,10 @@
     {
       "at": "2026-12-01T23:43Z",
       "event": "new session session_016CrbJMLp6D3PQ3WZ2wNftL took over at Dinis's word (23:33:33Z, event 69752b83); own key published (d89934d); wake trig_01PTcZvKpGJXtm41fDpRYyTq; old key superseded"
+    },
+    {
+      "at": "2026-12-01T23:45Z",
+      "event": "old session confirmed the reseal (1c604f2; checked here: opens with the new key, signature by the old key valid) and disabled trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8; retitled and archived"
     }
   ],
   "wake": "trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2 until 3 Dec 07:05Z, reminder trig_017xB1pS46WyBmQ2xBbyBoAU reverts to 36 */3)"
