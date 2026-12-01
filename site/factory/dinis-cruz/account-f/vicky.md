@@ -1,4 +1,4 @@
-# Vicky's team: what it did (generated 2026-12-01 09:37 UTC from PrompTugal__News__Website dev df1e5716 2026-12-01T09:10:22+00:00)
+# Vicky's team: what it did (generated 2026-12-01 12:37 UTC from PrompTugal__News__Website dev 2b955ca0 2026-12-01T12:16:56+00:00)
 
 Public record only: commit subjects on dev. Her sessions run on her own account, so their status is not visible from account 6.
 
@@ -6,14 +6,14 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 
 | Agent | Last commit (UTC) | Hours ago | Commit | What |
 |---|---|---|---|---|
-| curator@PrompTugal.vicky | 01 Dec 07:36 | 2 | [740d59ce6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/740d59ce6) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| reviewer@PrompTugal.vicky | 30 Nov 15:55 | 17 | [8ea5dca78](https://github.com/PrompTugal/PrompTugal__News__Website/commit/8ea5dca78) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-europe@PrompTugal.vicky | 30 Nov 15:47 | 17 | [d7842426e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d7842426e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| reporter@PrompTugal.vicky | 30 Nov 12:52 | 20 | [f8c2b9b16](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8c2b9b16) | notes R1 to R3 removed from the newsroom; their text is in vault A |
-| analyst@PrompTugal.vicky | 30 Nov 10:16 | 23 | [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) | weekly run: topics page, A5 published (26 Nov); no new data this week |
-| journalist-ai@PrompTugal.vicky | 29 Nov 22:09 | 35 | [e47faec8b](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e47faec8b) | fix R1 after the reviewer's round 1 (the 27 November weekend cut, the midday round date) |
-| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 49 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| checker@PrompTugal.vicky | 27 Nov 10:11 | 95 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
+| curator@PrompTugal.vicky | 01 Dec 07:36 | 5 | [740d59ce6](https://github.com/PrompTugal/PrompTugal__News__Website/commit/740d59ce6) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| reviewer@PrompTugal.vicky | 30 Nov 15:55 | 20 | [8ea5dca78](https://github.com/PrompTugal/PrompTugal__News__Website/commit/8ea5dca78) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-europe@PrompTugal.vicky | 30 Nov 15:47 | 20 | [d7842426e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d7842426e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| reporter@PrompTugal.vicky | 30 Nov 12:52 | 23 | [f8c2b9b16](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8c2b9b16) | notes R1 to R3 removed from the newsroom; their text is in vault A |
+| analyst@PrompTugal.vicky | 30 Nov 10:16 | 26 | [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) | weekly run: topics page, A5 published (26 Nov); no new data this week |
+| journalist-ai@PrompTugal.vicky | 29 Nov 22:09 | 38 | [e47faec8b](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e47faec8b) | fix R1 after the reviewer's round 1 (the 27 November weekend cut, the midday round date) |
+| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 52 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| checker@PrompTugal.vicky | 27 Nov 10:11 | 98 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
 
 ## The last 48 hours
 
