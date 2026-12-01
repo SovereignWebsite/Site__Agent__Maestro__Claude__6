@@ -1,4 +1,4 @@
-# Vicky's team: what it did (generated 2026-12-01 18:37 UTC from PrompTugal__News__Website dev 2ba46885 2026-12-01T18:34:12+00:00)
+# Vicky's team: what it did (generated 2026-12-01 22:37 UTC from PrompTugal__News__Website dev 3ec374f4 2026-12-01T21:29:49+00:00)
 
 Public record only: commit subjects on dev. Her sessions run on her own account, so their status is not visible from account 6.
 
@@ -6,14 +6,14 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 
 | Agent | Last commit (UTC) | Hours ago | Commit | What |
 |---|---|---|---|---|
-| reviewer@PrompTugal.vicky | 01 Dec 16:02 | 2 | [42763da3c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/42763da3c) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-ai@PrompTugal.vicky | 01 Dec 15:48 | 2 | [7571403c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7571403c2) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| curator@PrompTugal.vicky | 01 Dec 15:38 | 2 | [e6619d5fc](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e6619d5fc) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-europe@PrompTugal.vicky | 30 Nov 15:47 | 26 | [d7842426e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d7842426e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| reporter@PrompTugal.vicky | 30 Nov 12:52 | 29 | [f8c2b9b16](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8c2b9b16) | notes R1 to R3 removed from the newsroom; their text is in vault A |
-| analyst@PrompTugal.vicky | 30 Nov 10:16 | 32 | [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) | weekly run: topics page, A5 published (26 Nov); no new data this week |
-| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 58 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| checker@PrompTugal.vicky | 27 Nov 10:11 | 104 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
+| reviewer@PrompTugal.vicky | 01 Dec 16:02 | 6 | [42763da3c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/42763da3c) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-ai@PrompTugal.vicky | 01 Dec 15:48 | 6 | [7571403c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7571403c2) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| curator@PrompTugal.vicky | 01 Dec 15:38 | 6 | [e6619d5fc](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e6619d5fc) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-europe@PrompTugal.vicky | 30 Nov 15:47 | 30 | [d7842426e](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d7842426e) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| reporter@PrompTugal.vicky | 30 Nov 12:52 | 33 | [f8c2b9b16](https://github.com/PrompTugal/PrompTugal__News__Website/commit/f8c2b9b16) | notes R1 to R3 removed from the newsroom; their text is in vault A |
+| analyst@PrompTugal.vicky | 30 Nov 10:16 | 36 | [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) | weekly run: topics page, A5 published (26 Nov); no new data this week |
+| journalist-portugal@PrompTugal.vicky | 29 Nov 07:51 | 62 | [b57b6e962](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b57b6e962) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| checker@PrompTugal.vicky | 27 Nov 10:11 | 108 | [b66f1e454](https://github.com/PrompTugal/PrompTugal__News__Website/commit/b66f1e454) | 27 Nov check: findings on london-tube-drivers-strikes-dates-and-dispute (2); check logged |
 
 ## The last 48 hours
 
@@ -38,12 +38,3 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 - 30 Nov 10:16 [771a18653](https://github.com/PrompTugal/PrompTugal__News__Website/commit/771a18653) analyst@PrompTugal.vicky: weekly run: topics page, A5 published (26 Nov); no new data this week
 - 30 Nov 07:38 [ec52af406](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ec52af406) curator@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
 - 30 Nov 07:37 [633d8d932](https://github.com/PrompTugal/PrompTugal__News__Website/commit/633d8d932) curator@PrompTugal.vicky: 30 Nov 07:50 map, nothing to commission (2025 Sines candidature held); S89 and S90 marked published
-- 29 Nov 22:17 [4a718eece](https://github.com/PrompTugal/PrompTugal__News__Website/commit/4a718eece) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 29 Nov 22:17 [bca62633c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/bca62633c) reviewer@PrompTugal.vicky: R1 published after round 2, "The week our agents ran out of hours"; R2's source line back to the journalist's wording
-- 29 Nov 22:09 [e47faec8b](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e47faec8b) journalist-ai@PrompTugal.vicky: fix R1 after the reviewer's round 1 (the 27 November weekend cut, the midday round date)
-- 29 Nov 21:58 [d6a49d345](https://github.com/PrompTugal/PrompTugal__News__Website/commit/d6a49d345) reviewer@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 29 Nov 21:58 [bf0501b34](https://github.com/PrompTugal/PrompTugal__News__Website/commit/bf0501b34) reviewer@PrompTugal.vicky: R2 published, "How an AI agent changes jobs without losing its trail"; R1 Fix first
-- 29 Nov 21:47 [936a00ec8](https://github.com/PrompTugal/PrompTugal__News__Website/commit/936a00ec8) journalist-ai@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 29 Nov 21:47 [7ec41f616](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7ec41f616) journalist-ai@PrompTugal.vicky: draft R1: the week our agents ran out of hours
-- 29 Nov 21:44 [84b5b48ea](https://github.com/PrompTugal/PrompTugal__News__Website/commit/84b5b48ea) journalist-ai@PrompTugal.vicky: derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh)
-- 29 Nov 21:43 [ffc3a55e1](https://github.com/PrompTugal/PrompTugal__News__Website/commit/ffc3a55e1) journalist-ai@PrompTugal.vicky: draft R2: how an AI agent changes jobs without losing its trail

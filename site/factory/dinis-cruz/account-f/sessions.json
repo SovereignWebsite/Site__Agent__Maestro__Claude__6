@@ -615,6 +615,30 @@
       "started": "2026-12-01T22:15Z",
       "started_by": "cl-6.maestro@dinis, at Dinis's words in its session: \"start cl-6.london, and place.london leads News__London\"",
       "wake": "trig_01M94Pfe1xvm9a1rXoyHV9MQ"
+    },
+    {
+      "name": "cl-6.place.loule@PrompTugal.dinis",
+      "session": "https://claude.ai/code/session_016CrbJJWHXbX15VWQrNLGtu",
+      "does": "place agent, own session (Sonnet)",
+      "started": "2026-12-01T22:22Z",
+      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
+      "wake": "trig_018USHWY7C8NyN4aeqqjC8tm"
+    },
+    {
+      "name": "cl-6.place.faro@PrompTugal.dinis",
+      "session": "https://claude.ai/code/session_016CrbJL47y97pABEuT8LvN8",
+      "does": "place agent, own session (Sonnet)",
+      "started": "2026-12-01T22:22Z",
+      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
+      "wake": "trig_01NErNHpfbGgFSYPQUXYDTes"
+    },
+    {
+      "name": "cl-6.place.lisboa@PrompTugal.dinis",
+      "session": "https://claude.ai/code/session_016CrbJKoZ7vUiankknn223D",
+      "does": "place agent, own session (Sonnet)",
+      "started": "2026-12-01T22:22Z",
+      "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
+      "wake": "trig_01YMCjEivXcsPYrnQF51YPZC"
     }
   ],
   "maestro_sessions": [
