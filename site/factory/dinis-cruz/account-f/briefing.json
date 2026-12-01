@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T21:27Z",
+  "updated": "2026-12-01T21:39Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -13,9 +13,9 @@
     {
       "id": "london-tonight",
       "urgency": "now",
-      "what": "For your central London meetings on 2 Dec: start the London data cell (lead cl-6.london), start the strikes session to publish the strikes page, and reinstate P11c so place pages (London's included) can reach the site.",
+      "what": "IaC #34 to #43 merged (repos created: the three cells, PrompTugal__News__London, the editor's home, Media__Videos). London sites stay off until each repo holds the passed seed and security post-reviews. Needed now: start the London data cell's lead (cl-6.london) and name a lead for PrompTugal__News__London (proposed: cl-6.place.london, which already has the London and strikes pages); the strikes session; P11c.",
       "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
-      "line": "\"yes, start the London cell\"; \"yes, start the strikes session\"; and in cl-6.abp's session \"P11c: reinstate sync-places for tonight's London sprint\"",
+      "line": "\"yes, start the London cell, and place.london leads News__London\"; \"yes, start the strikes session\"; in cl-6.abp's session \"P11c: reinstate sync-places for tonight's London sprint\"",
       "category": "decide"
     },
     {
@@ -25,14 +25,6 @@
       "where": "https://claude.ai/code/session_016CrbJLv54Kh4CSTzagW2G3",
       "line": "\"own the video cell\" or \"borrow c.newsreel only\"",
       "category": "decide"
-    },
-    {
-      "id": "iac-key-bootstrap",
-      "urgency": "now",
-      "what": "Merge PrompTugal__IaC in this order, merge commits, stacked ones rebased to dev first: #34 (289b934), #35 (aaf2e71), #36 (1809f2b), #37 (7c7cdf9), #38 (326fabc), #39 (0028192), #40 (1c8b115), #41 (5d21a29), #42 (a51f79d: AgileCell__Data__London with Pages at london.live.promptugal.news; also a policy and build change allowing that one host). All passed by cl-6.security. Unblocks events, bulletins, the video player and the three cells.",
-      "where": "https://github.com/PrompTugal/PrompTugal__IaC/pulls",
-      "line": "merge #34 to #42 in order in PrompTugal__IaC",
-      "category": "do"
     },
     {
       "id": "tfl-host",
@@ -397,6 +389,10 @@
   "next_brief": "2026-12-02T08:30Z",
   "know": [
     {
+      "at": "2026-12-01T21:39Z",
+      "what": "Dinis had cl-6.infra merge PrompTugal__IaC #34 to #43: the cell repositories, PrompTugal__News__London, PrompTugal__Agent__Editor and PrompTugal__Media__Videos now exist; the cell leads are seeding their homes."
+    },
+    {
       "at": "2026-12-01T21:12Z",
       "what": "Dinis: \"yes, the built-in Studio player on the homepage\". Newsreel No. 1 goes on the homepage in the Studio's player (no YouTube); cl-6.homepage leads, with infra, security, rights, dev and cl-6.video."
     },
@@ -411,10 +407,6 @@
     {
       "at": "2026-11-30T23:58Z",
       "what": "This session's hourly wakes from 10:36 to 23:36 UTC on 30 Nov were not run (the worker kept restarting); the evening brief was missed. Vicky withdrew R1 and R2 at 13:08 UTC; S91 (update note on S90) published at 15:55."
-    },
-    {
-      "at": "2026-11-29T22:25Z",
-      "what": "cl-6.conductor (PrompTugal) compacted on its own and is back to 34.6%; no reset needed."
     }
   ],
   "decisions_moved_to": {
