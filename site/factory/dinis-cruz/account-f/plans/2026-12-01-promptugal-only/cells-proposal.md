@@ -87,3 +87,28 @@ The data comes from the cells' cell.json and board.json, as Studio's pipeline.js
 - **Both cells:** "yes, start the homepage cell and the video cell" starts the cl-6.homepage and cl-6.video sessions. It also asks factory and IaC for the two repositories and asks cl-6.decisions for the grants.
 - **The player:** "yes, the built-in Studio player on the homepage". If he also wants it showing sooner, "and YouTube in the meantime".
 - **Owning or borrowing:** "own the video cell" is what I recommend. "borrow c.newsreel only" is the alternative.
+
+## Cell 3: the London data cell (Dinis, 1 Dec about 21:30 UTC, in cl-6.data.london's session)
+
+His words, as relayed by cl-6.data.london: "we need a london repository and link since this https://live.promptugal.news/ should be https://london.live.promptugal.news/ ... ask the maestro to create an AC (Agile Cell) just for the data collection, parsing and visualisation of london and that site".
+
+- **Repository:** `PrompTugal/AgileCell__Data__London`, with its site at london.live.promptugal.news. cl-6.infra opens the PR from its secured cell seed, and Dinis merges it.
+- **Seats:**
+
+| Seat | Who | Status |
+|---|---|---|
+| Owner | Dinis | |
+| Lead | **cl-6.london** | new session, which starts on Dinis's yes in the maestro's session |
+| London public data | cl-6.data.london | borrowed |
+| Pages and strikes | cl-6.place.london | borrowed |
+| API feeds and collectors | cl-6.data | borrowed |
+| Camera links | cl-6.live | borrowed |
+| Visualisation | cl-6.designer | borrowed |
+| Checks | cl-6.rights, cl-6.security, cl-6.dev | borrowed |
+
+- **First sprint:**
+  - london.live.promptugal.news shows the London feeds already on data.promptugal.news. These are TfL status, bike points, road disruptions, Thames tide, carbon intensity and weather.
+  - It also shows the GLA and ONS borough data, each with its source and date read.
+  - Then the strikes page.
+- **Network:** API hosts beyond data.london's six get their own reviewed grant, from abp, security and rights.
+- **Line for Dinis:** "yes, start the London cell".
