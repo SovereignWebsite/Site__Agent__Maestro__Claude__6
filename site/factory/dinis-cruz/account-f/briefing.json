@@ -1,7 +1,7 @@
 {
   "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-01T00:44Z",
+  "updated": "2026-12-01T00:47Z",
   "sources": {
     "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
     "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -13,9 +13,9 @@
     {
       "id": "observability-two-sessions",
       "urgency": "next",
-      "what": "Security finding S8: three PrompTugal website commits on dev (53d236c95, 1247446ad, bbb72fdec, 30 Nov) were signed as observability@PrompTugal.dinis with an unpublished shared key, by session_018yvwtNX1LDpfgHYSUMvVnv, which is not on account 6. Account 6's cl-6.observability (session_016CrbJK6qQvXVy64vKPgEe1) has its own published key and is waiting to take the role. Find and stop that other session on its account, and confirm account 6's holds the role.",
+      "what": "Decided by Dinis (1 Dec): cl-6.observability on account 6 holds observability for all PrompTugal sites. Still to do: stop session_018yvwtNX1LDpfgHYSUMvVnv on the account that runs it (it still commits to the website as observability@PrompTugal with a shared unpublished key).",
       "where": "https://claude.ai/code/session_018yvwtNX1LDpfgHYSUMvVnv",
-      "line": "\"cl-6.observability holds the observability@PrompTugal role\" (and stop session_018yvwtNX1LDpfgHYSUMvVnv on its account)",
+      "line": "stop session_018yvwtNX1LDpfgHYSUMvVnv on its account",
       "category": "decide"
     },
     {
