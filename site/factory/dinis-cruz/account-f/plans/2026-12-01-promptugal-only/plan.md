@@ -103,3 +103,10 @@ Wakes a day: about 90 before; about 56 now.
 | The maestro | every 3 hours | 8 |
 
 The scheduled tasks' prompts still say "twice a day"; the schedule is what counts. Reverting is one schedule change per agent.
+
+## Dinis's decisions (1 Dec about 00:25 UTC)
+
+- Router: "I think we can archive the router." Its wake is paused and its session archived (it held no unpushed work).
+- London: "The London stays. In fact, we need to expand the London, right? Because that is very important." cl-6.decisions is asked to renew the start record; cl-6.place.london and cl-6.data.london are asked for plans/london-expansion.md after the limit resets.
+- cl-6.social: "If so, yes, we should be doing that." Unarchived; wake re-enabled; told its scope is now PrompTugal only (promptugal__agent__social). Its stored wake prompt still names Site__Agent__Social and "this repository only": the platform only lets that prompt be changed from social's own conversation, and its grant for the PrompTugal repository needs a cl-6.decisions record.
+- The QR image of the three wire keys is deleted (shred).
