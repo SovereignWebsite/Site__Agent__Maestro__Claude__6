@@ -32,6 +32,8 @@ The inventory behind this plan is in inventory.md, next to this file. It was rea
    - the 2 already disabled
    
    Their state lives in their vaults, not in the scheduled tasks. Deleting them removes the keys from the account's stored prompts.
+
+   **Held (Dinis, 1 Dec):** the maestro should always hold a copy of every vault key, and it does not hold these six. They exist only in the plain text of the scheduled-task prompts. Nothing is deleted until each key is sealed to the maestro's encryption key and committed as a sealed file under vaults/. That requires reading each key once, so it waits for Dinis's "yes, seal the wire vault keys".
 3. **Move my own wake from hourly to every 3 hours** until the limit resets.
 
 ## Phase 1: capture (before anything is archived)
