@@ -110,3 +110,10 @@ The scheduled tasks' prompts still say "twice a day"; the schedule is what count
 - London: "The London stays. In fact, we need to expand the London, right? Because that is very important." cl-6.decisions is asked to renew the start record; cl-6.place.london and cl-6.data.london are asked for plans/london-expansion.md after the limit resets.
 - cl-6.social: "If so, yes, we should be doing that." Unarchived; wake re-enabled; told its scope is now PrompTugal only (promptugal__agent__social). Its stored wake prompt still names Site__Agent__Social and "this repository only": the platform only lets that prompt be changed from social's own conversation, and its grant for the PrompTugal repository needs a cl-6.decisions record.
 - The QR image of the three wire keys is deleted (shred).
+
+## Observability credentials (1 Dec 02:45 UTC, from cl-6.observability)
+
+To be resealed to cl-6.observability's encryption key sha256:2559ad6eb0b11e56 (public key in PrompTugal/PrompTugal__Agent__Observability site/keys/cl-6.observability.json), as sealed files only, by whoever holds them once Dinis stops session_018yvwtNX1LDpfgHYSUMvVnv:
+- ~/.sg-send/obs-promptugal/ in the older session (the drain's creds.json).
+- ~/.sg-send/claims-promptugal/ (the claims issuer key must stay sha256:167f6342fe297d00).
+Fallback: Dinis holds sealed copies in PrompTugal__News__Website at newsroom/observability/sealed/dinis.json and claims-dinis.json; he can open those and reseal them to the key above.
