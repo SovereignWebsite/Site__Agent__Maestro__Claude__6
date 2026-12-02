@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T16:05Z",
+ "updated": "2026-12-02T16:25Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -45,23 +45,6 @@
    "where": "https://claude.ai/code/session_016CrbJLiX2ghArnoFcxXyc1",
    "line": "(1) in cl-6.observability's session: approve its add_repo, or \"yes, add_repo for the website\"; (2) reseal the drain credentials to cl-6.observability (you hold the sealed copies), and stop account A's drain session_018yvwtNX1LDpfgHYSUMvVnv so only one session drains",
    "since": "2026-12-02T13:02Z"
-  },
-  {
-   "id": "home-design",
-   "urgency": "now",
-   "category": "decide",
-   "what": "The aggregator homepage design round 5.3 (cl-6.designer's variant-5-dots-and-swarm.html: the dot-matrix map at the centre, week selector, fresh this week, the showreel slot) is checked by cl-6.homepage (now.md 87e6a25). It asks whether to build it for promptugal.news as it stands.",
-   "where": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
-   "line": "\"yes, build round 5.3\" or your changes (in cl-6.homepage's session)"
-  },
-  {
-   "id": "showreel-path",
-   "urgency": "today",
-   "category": "decide",
-   "what": "The showreel draft on the homepage: cl-6.security passes the video slot only for a fixed path, not the moving drafts/live, unless you accept live in your own words. Account B's b.showreel is asked (maestro outbox) to fix the weather file and freeze the cut at a fixed path; until then, your word can take live as it is.",
-   "where": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
-   "line": "\"yes, use drafts/live as it is\" (in cl-6.homepage's session), or wait for the fixed path",
-   "since": "2026-12-02T09:21Z"
   },
   {
    "id": "rights-wake",
@@ -536,6 +519,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-02T16:25Z",
+   "kind": "released",
+   "text": "New aggregator home live on promptugal.news as v0.1.2597 (cl-6.homepage checked at 390 and 1280 px; nav Now/News/About; App gone; no cookies)"
+  },
   {
    "at": "2026-12-02T16:03Z",
    "kind": "maestro",
