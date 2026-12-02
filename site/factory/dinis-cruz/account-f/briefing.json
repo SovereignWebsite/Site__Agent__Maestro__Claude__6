@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:11Z",
+ "updated": "2026-12-02T03:16Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -22,9 +22,9 @@
    "id": "new-mode-restart",
    "urgency": "now",
    "category": "decide",
-   "what": "The new mode (record 2026-12-02__sourced-local-news-mode, cl-6.decisions 1773562). cl-6.abp: each restart of a paused wake, each new town session, each town repository and each host batch needs your word. First batch: Braga, Porto, Aveiro, Coimbra, Évora (homes PrompTugal__Agent__Place__<Town> via cl-6.infra; one Sonnet agent each; hosts in one P-number from their sources.json once cl-6.rights rules). The maestro brings you the exact lines as each is ready.",
-   "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
-   "line": "none yet: the lines come per batch"
+   "what": "Town batch 1 (Braga, Porto, Aveiro, Coimbra, Évora) is ready: hosts as P32 (cl-6.abp dde02e4, from the Editor's a5bc921 and cl-6.rights' c91d80b; cl-6.security passed with three conditions, all in the grant). The five homes already exist. One line in cl-6.abp's session covers the hosts and the five starts (cl-6.decisions then records the start). The 36 paused wakes still need your word, role by role, later.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765; and start cl-6.place.braga, cl-6.place.porto, cl-6.place.aveiro, cl-6.place.coimbra and cl-6.place.evora, each one explorer run on Sonnet into weeks/2026-W49/ in its own home, no standing wake, archived after\""
   },
   {
    "id": "london-publish",
