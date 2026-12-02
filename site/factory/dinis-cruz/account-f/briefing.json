@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T12:48Z",
+ "updated": "2026-12-02T12:58Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -26,15 +26,6 @@
    "where": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
    "line": "\"yes, use drafts/live as it is\" (in cl-6.homepage's session), or wait for the fixed path",
    "since": "2026-12-02T09:21Z"
-  },
-  {
-   "id": "batch-a-wakes",
-   "urgency": "today",
-   "category": "decide",
-   "what": "Refresh batch A: six agents are refreshed and keyed (cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent, cl-6.video, cl-6.dev) but their wakes are among the 36 paused, bound to the archived sessions. cl-6.abp's ruling: a paused wake moves only on your line naming it. The maestro would make one new wake per agent on its successor, same cron and prompt.",
-   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
-   "line": "\"yes, move and turn on the wakes of cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent, cl-6.video and cl-6.dev, same cron and prompt\" (in the maestro's session); name fewer if you prefer",
-   "since": "2026-12-02T11:49Z"
   },
   {
    "id": "rights-wake",
@@ -500,6 +491,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-02T12:58Z",
+   "kind": "maestro",
+   "text": "Batch A wakes moved and on (algarve, place.lisboa, place.loule, correspondent, video, dev), same cron and prompt"
+  },
   {
    "at": "2026-12-02T12:46Z",
    "kind": "maestro",
