@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T13:05Z",
+ "updated": "2026-12-02T13:09Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,24 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
+  {
+   "id": "panel-delegation",
+   "urgency": "now",
+   "category": "decide",
+   "what": "The decision panel needs your own words in cl-6.decisions' session (it widens its powers: a one-way door). It also asks whether your \"exactly that setup is perfect\" (13:06:28Z) answered the tree or the panel; by the server's clock it reached it just before the panel proposal. cl-6.abp will apply panel records only with all five signed opinions, and keeps add_repo, key trust and website writes for your own line until you say otherwise in its session.",
+   "where": "https://claude.ai/code/session_016CrbJLZR6mP6QgFcCjnV5a",
+   "line": "in cl-6.decisions' session: \"cl-6.decisions decides account 6's routine asks itself (ABP grants, agent starts, refreshes and wakes in existing roles, IaC homes and add_repo for named roles) when the panel of five agrees, one-way doors and new roles excepted; any disagreement comes to me\"; and in the maestro's session: \"yes to the tree as proposed\" if you meant the tree",
+   "since": "2026-12-02T13:09Z"
+  },
+  {
+   "id": "abp-lines",
+   "urgency": "today",
+   "category": "decide",
+   "what": "cl-6.abp's lines ready for you: P42 (About and privacy page one-off for cl-6.dev; after you write the contact line), P43 (Overpass robots.txt for cl-6.reader; security passed), P44 (reader tools/rd.py; security passed). The reader is blocked on these plus a CORDIS route (robots.txt bars /data/: a person drops the two files, or a data.europa.eu route).",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "your contact line for the About page (role address), then \"yes to P42 as written in policies.json at commit 6a6e28d7a59da98665d7d399ffa4c68d0756b62d\"; \"yes to P43 as written\" and \"yes to P44 as written in policies.json at commit e44b82cdc82de5fb0e8c0e994a110db725959edb\" (in cl-6.abp's session)",
+   "since": "2026-12-02T13:09Z"
+  },
   {
    "id": "realtime-two-wakes",
    "urgency": "today",
