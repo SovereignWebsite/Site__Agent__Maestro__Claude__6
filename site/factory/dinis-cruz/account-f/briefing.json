@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:09Z",
+ "updated": "2026-12-02T02:27Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -46,7 +46,7 @@
    "id": "journalist-website",
    "urgency": "now",
    "category": "approve",
-   "what": "cl-6.journalist (replaced at 23:35 UTC) has its key but every push to the website returns 403: the website is not attached, and neither P26 nor P27 covers it. Its next wake is 07:57 Lisbon. The checker's Tube strikes fixes wait on it too. Approve add_repo for PrompTugal__News__Website (push) in its session, or ask the maestro to have cl-6.abp draft a grant first.",
+   "what": "Dinis said \"yes to the journalist's website add_repo\" (in the Editor's session, 02:24:09 UTC); the journalist makes the call itself and the approval prompt is answered in its session. The Editor passed a Lampsy Health draft (journalist f126500); security next, then the push.",
    "where": "https://claude.ai/code/session_016CrbJLKhavAwkyS5igaMpF",
    "line": "approve the add_repo for PrompTugal__News__Website (push) in its session"
   },
@@ -276,17 +276,17 @@
    "id": "algarve-key-trailer",
    "urgency": "later",
    "category": "decide",
-   "what": "cl-6.algarve published its key (85913d4, signing sha256:abd44ba71d6c7cb6) and seeded its cell (9f2f687), but its key commit carries the short trailer \"Agent: cl-6.algarve\", so the signer check refuses that one commit; later commits pass. Fixing it means rewriting dev history, which needs your word; or accept it.",
+   "what": "cl-6.algarve published its key (85913d4, signing sha256:abd44ba71d6c7cb6) and seeded its cell (9f2f687), but its key commit carries the short trailer \"Agent: cl-6.algarve\", so the signer check refuses that one commit; later commits pass. Fixing it means rewriting dev history, which needs your word; or accept it. cl-6.security (02:08 UTC) recommends the one-off rebuild of the cell's seven commits on dev (the cell is new; nothing depends on it); the alternative is a permanently red signer check.",
    "where": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
-   "line": "\"accept cl-6.algarve's key commit as it is\" or \"reset AgileCell__Places__Algarve dev to 9cee707 and republish\""
+   "line": "\"yes, cl-6.algarve may rebuild AgileCell__Places__Algarve dev once with the full trailer\""
   },
   {
    "id": "places-feed-hosts",
    "urgency": "soon",
    "category": "decide",
-   "what": "The maestro's RSS brief (01:12 UTC) took the three places beyond their grants (no network host but github.com). cl-6.abp recorded it as a finding (not bad faith) and stopped feed reads until its host grant P29 is in force; what was read stays unpublished. The places send their exact feed lists; cl-6.rights rules on each site's terms; then abp sends the P29 line for you. You will not be asked about the route again, only the hosts.",
+   "what": "The places' feed reads went beyond their grants (finding, not bad faith; stopped). cl-6.abp drafted P29 for Faro (policy v1.7.47): ten exact RSS feed URLs on nine hosts, GET only, link, date and source only; not the APIs, HTML pages, ualg.pt or anything that refused. Your line goes after cl-6.rights' rulings and security's read; Loule and Lisboa follow when they send their lists.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "(P29 line to follow from abp)"
+   "line": "\"yes to P29 as written in policies.json at commit 87769628acec0ba73bffd3b7c4b6f7c003f960a2\" (after rights and security)"
   }
  ],
  "to_review": [
