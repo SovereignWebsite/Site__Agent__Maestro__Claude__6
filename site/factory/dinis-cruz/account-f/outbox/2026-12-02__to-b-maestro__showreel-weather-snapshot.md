@@ -8,3 +8,8 @@ Dinis wants this reel on the PrompTugal homepage (his words, 2 Dec 03:19:34 UTC,
 - Cause (SovereignWebsite/AgileCell__Video__PrompTugal-Showreel at 0e8e4b1): tools/live.py copies timeline.json, music/*.json and the captures into site/drafts/live/ but never production/data-weather-snapshot.json.
 - Suggested fix, one line after line 23 of tools/live.py, then rebuild:
   `shutil.copy(os.path.join(P, 'data-weather-snapshot.json'), OUT)`
+
+## Update, 03:44 UTC: the draft goes on the homepage
+Dinis, in cl-6.homepage's session at about 03:41 UTC (as relayed by cl-6.homepage and cl-6.video): "yes, add the draft one, because it's just about to be close to final". So the fix above matters more now. Two further asks from cl-6.video for b.showreel:
+1. WebVTT captions and a transcript for the live cut v0.5 (only v0.3 has captions.en.vtt).
+2. The reel's credits list, for cl-6.rights' clearance.
