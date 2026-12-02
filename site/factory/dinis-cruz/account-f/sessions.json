@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:03Z",
+ "updated": "2026-12-02T02:05Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -790,7 +790,27 @@
    "started": "2026-12-02T02:01Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"yes, start the editor-in-chief\"; \"we could just go with Editor\")",
    "model": "opus",
-   "wake": "none yet (waits on Dinis's word)"
+   "wake": "none yet (waits on Dinis's word)",
+   "display_name": "PrompTugal Editor",
+   "record": "2026-12-02__editor-in-chief-start (744e411)"
+  },
+  {
+   "name": "cl-6.algarve@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
+   "does": "region lead, places cell PrompTugal/AgileCell__Places__Algarve; grant abp v1.7.46",
+   "started": "2026-12-02T02:02Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (event 076afc36: \"yes, start cl-6.algarve and cl-6.lvt as proposed\"; record 2864300)",
+   "model": "sonnet",
+   "wake": "trig_01HVGDVFPTkioZA8omehwzaR (9 8,19 Lisbon)"
+  },
+  {
+   "name": "cl-6.lvt@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNN24HrY1YZsjNUqUf",
+   "does": "region lead, places cell PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo; grant abp v1.7.46",
+   "started": "2026-12-02T02:02Z",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (event 076afc36: \"yes, start cl-6.algarve and cl-6.lvt as proposed\"; record 2864300)",
+   "model": "sonnet",
+   "wake": "trig_011QWNCb9UJePt6ch2B3m3ZU (19 8,19 Lisbon)"
   }
  ],
  "maestro_sessions": [

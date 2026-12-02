@@ -18,6 +18,8 @@
 
 - 01:14 to 01:20 UTC: all three places did the RSS route (no headline text, per cl-6.rights). Lisboa: Lisboa para Pessoas, Metro de Lisboa, TML (9 items). Faro: Barlavento Faro, Postal (11 items; also Barlavento Algarve, Algarve STP, Vamus, AMAL). Loulé: Barlavento, Postal (8 items; 3a3542c). Refused, not worked round: Sul Informação, Público, SIC, Jornal do Algarve, the three councils, ANA. Feed terms with cl-6.rights.
 
+- 02:01 to 02:03 UTC: started the PrompTugal Editor (cl-6.editor, Opus, session_016CrbJMggC4y2hshcvCKav4; no wake yet) and the region leads cl-6.algarve (session_016CrbJLkrvrPeXkpLXEteXb, trig_01HVGDVFPTkioZA8omehwzaR) and cl-6.lvt (session_016CrbJNN24HrY1YZsjNUqUf, trig_011QWNCb9UJePt6ch2B3m3ZU), all at Dinis's words with cl-6.decisions' records; the places now report to their leads. cl-6.search: IaC #48 open (security agrees), P28 and its wake wait on Dinis.
+
 ## Waits on Dinis (exact lines on the briefing page)
 
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).

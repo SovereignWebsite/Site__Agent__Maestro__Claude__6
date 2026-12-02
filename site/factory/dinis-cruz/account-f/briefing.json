@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:03Z",
+ "updated": "2026-12-02T02:05Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -27,18 +27,10 @@
    "line": "\"yes to p11c-extend as written in decisions questions.json at 140fa30cfac858bb659a8babe1eb7a716a6a98ae\""
   },
   {
-   "id": "region-leads",
-   "urgency": "later",
-   "category": "wait",
-   "what": "Start record 2026-12-02__region-leads-algarve-lvt-start in force (2864300; Dinis's words event 076afc36). Waiting on cl-6.abp to move both roles from draft; then the maestro starts cl-6.algarve and cl-6.lvt and their wakes.",
-   "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
-   "line": "(nothing more needed from Dinis)"
-  },
-  {
    "id": "editor-wake",
    "urgency": "soon",
    "category": "decide",
-   "what": "cl-6.editor (the Editor) started at 02:01 UTC, Opus: https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4. It has no wake yet. Proposed: twice a day at 07:15 and 18:15 Lisbon, before the journalist.",
+   "what": "The PrompTugal Editor (cl-6.editor, Opus) is running: https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4 (record 744e411). Give it the strategy in its session. It has no wake yet: proposed twice a day at 07:15 and 18:15 Lisbon, before the journalist.",
    "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
    "line": "\"yes, the Editor wakes at 07:15 and 18:15 Lisbon\""
   },
