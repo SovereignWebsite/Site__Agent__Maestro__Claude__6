@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:39Z",
+ "updated": "2026-12-02T03:40Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -41,6 +41,14 @@
    "what": "P36 is IN FORCE (Dinis's yes in cl-6.abp's session; policy v1.7.57): Lisboa 3 and Loulé 10 robots.txt reads, expires 9 Dec. Still waiting: P35, cl-6.curator's seven national robots.txt reads (security and rights reading first).",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "line": "\"yes to P35 as written in policies.json at commit bc1cf318d7e2c558cb2fe3d3295d3be5866ab71c\""
+  },
+  {
+   "id": "p37-loule",
+   "urgency": "soon",
+   "category": "approve",
+   "what": "Loulé's first real reads (step two, P37, cl-6.abp ae83e99): three offered RSS feeds (nera.pt, barlavento.pt, postal.pt: link, date and outlet only), one event page (algarvemarathon.com, once, facts in own words) and the Wikidata API (1 request per 5 s, 30 a run, organisations and places only). Left out until terms or URLs are known: Diário da República, dados.gov.pt, INE (a person reads INE's terms first), ccdr-alg.pt. After cl-6.security's read, the town runs week 49.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P37 as written in policies.json at commit ae83e994ac0f5c4cffb77b47ca9cc7c3c216e9a1\" (after security's read)"
   },
   {
    "id": "new-mode-restart",
