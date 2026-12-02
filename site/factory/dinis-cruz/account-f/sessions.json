@@ -2,9 +2,90 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:28Z",
+ "updated": "2026-12-02T03:32Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
+  {
+   "name": "cl-6.designer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJxnxjLMxgz52ZDmde",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJKnk1brEbFLeWGxmxT (handover 32a63c1; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.place.faro@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJ2nYoqRUkZsbp7Gah",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJL47y97pABEuT8LvN8 (handover 570e3fd; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.journalist@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNeBPeshWJNe67sw86",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJLKhavAwkyS5igaMpF (handover fdc7abf; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.place.loule@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNNAEQnxX3Gn3NRzwA",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJJWHXbX15VWQrNLGtu (handover 422602f; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.curator@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJjXWM1qPZAH81ZrAz",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJLsMrLvFQSaXufU7Xs (handover 37b9ddf; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.place.lisboa@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMfms3e4cFafNcizbm",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJKoZ7vUiankknn223D (handover 657fd5d; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.lvt@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNTwFDxiWPyafiwrf4",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJNN24HrY1YZsjNUqUf (handover 0b368d1; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.algarve@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMVC8HRjxjq4eHdYZE",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJLkrvrPeXkpLXEteXb (handover 0155ad8; archived once the successor's key is in)"
+  },
+  {
+   "name": "cl-6.correspondent@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJK86JwAmYEPX9SDuqQ",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:32Z",
+   "started_by": "cl-6.maestro@dinis under record 2026-12-02__homepage-recycle-and-refresh (d39db37; Dinis 03:25:03Z)",
+   "model": "sonnet",
+   "replaces": "session_016CrbJNZdJWYa56WquGDySr (handover 1f4f934; archived once the successor's key is in)"
+  },
   {
    "name": "cl-6.homepage@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",

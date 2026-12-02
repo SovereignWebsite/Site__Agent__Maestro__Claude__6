@@ -18,3 +18,13 @@ Wakes (cl-6.abp's ruling, 03:27Z): a wake moves to the successor without a new l
 
 ## Log
 - 2026-12-02T03:28Z: cl-6.homepage successor started, session_016CrbJM1xWxWXnkkA9v8wL5 (handover: cell dev 832c71a). Wake trig_01ECUikCbUxbsMXX7cjXDczq (created at "yes, start the homepage cell and the video cell", 1 Dec; enabled) to move once its key is in. Handovers asked of the other eleven in batch A.
+- 2026-12-02T03:32Z: cl-6.correspondent successor session_016CrbJK86JwAmYEPX9SDuqQ (handover 1f4f934); predecessor session_016CrbJNZdJWYa56WquGDySr signs its key in.
+- 2026-12-02T03:32Z: cl-6.algarve successor session_016CrbJMVC8HRjxjq4eHdYZE (handover 0155ad8); predecessor session_016CrbJLkrvrPeXkpLXEteXb signs its key in.
+- 2026-12-02T03:32Z: cl-6.lvt successor session_016CrbJNTwFDxiWPyafiwrf4 (handover 0b368d1); predecessor session_016CrbJNN24HrY1YZsjNUqUf signs its key in.
+- 2026-12-02T03:32Z: cl-6.place.lisboa successor session_016CrbJMfms3e4cFafNcizbm (handover 657fd5d); predecessor session_016CrbJKoZ7vUiankknn223D signs its key in.
+- 2026-12-02T03:32Z: cl-6.curator successor session_016CrbJJjXWM1qPZAH81ZrAz (handover 37b9ddf); predecessor session_016CrbJLsMrLvFQSaXufU7Xs signs its key in.
+- 2026-12-02T03:32Z: cl-6.place.loule successor session_016CrbJNNAEQnxX3Gn3NRzwA (handover 422602f); predecessor session_016CrbJJWHXbX15VWQrNLGtu signs its key in.
+- 2026-12-02T03:32Z: cl-6.journalist successor session_016CrbJNeBPeshWJNe67sw86 (handover fdc7abf); predecessor session_016CrbJLKhavAwkyS5igaMpF signs its key in.
+- 2026-12-02T03:32Z: cl-6.place.faro successor session_016CrbJJ2nYoqRUkZsbp7Gah (handover 570e3fd); predecessor session_016CrbJL47y97pABEuT8LvN8 signs its key in.
+- 2026-12-02T03:32Z: cl-6.designer successor session_016CrbJJxnxjLMxgz52ZDmde (handover 32a63c1); predecessor session_016CrbJKnk1brEbFLeWGxmxT signs its key in.
+- Still to come in batch A: cl-6.video, cl-6.dev (handovers asked).
