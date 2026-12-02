@@ -1,4 +1,4 @@
-# cl-6.maestro, now (1 Dec 2026, 23:43 UTC)
+# cl-6.maestro, now (2 Dec 2026, 00:38 UTC)
 
 ## Session (new since 23:41 UTC)
 
@@ -7,6 +7,12 @@
 - **Wakes:** trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2) and the 3 Dec 07:05Z reminder trig_017xB1pS46WyBmQ2xBbyBoAU (back to every 3 hours). The old session disabled trig_01EEPbLXGfWfq8cEeStiqSmg and trig_01FVyUX5Fwp7eTkKvbDeWER8 at 23:43 UTC (checked with get_trigger).
 - **Vaults:** resealed to the new key by the old session (1c604f2); checked here that it opens and the old key's signature is valid. Old session retitled and archived 23:45 UTC.
 - **Open from the handover:** the 14 multi-repository sessions past 50% (abp's answer: Dinis's words needed); nudge cl-6.security@dinis's successor (its key waits on security.b or Dinis's override); check the five old wire tasks against the sealed file before asking Dinis to delete them; the admin feed at each wake.
+
+## Rotation of 1 to 2 Dec (sessions/2026-12-01-rotation.md)
+
+- Done: backup, correspondent, checker, ontologist, synthetic, observability (successors keyed, wakes moved, old sessions archived). Their website key entries: P27 in force; each add_repo waits on Dinis's approval in its session; backup not yet told (my message was refused by the permission check).
+- Waiting: the seven P26 successors (infra, data, weather, civic, library, cyber, live) stopped at their first add_repo; Dinis approves in each. Their old sessions stay live with their wakes until then; old cl-6.data's stash copy is pushed (1f59e82).
+- 00:36 UTC wake: waves unchanged (all with key and area); Vicky's team: no new work since 1 Dec 16:02.
 
 ## Waits on Dinis (exact lines on the briefing page)
 

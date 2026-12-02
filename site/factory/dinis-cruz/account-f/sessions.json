@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-01T23:45Z",
+ "updated": "2026-12-02T00:38Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -190,7 +190,8 @@
    "session": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
    "does": "keeps PrompTugal__IaC (GitHub and AWS as code); home PrompTugal__Agent__Infrastructure",
    "started": "2026-11-25T22:48Z",
-   "model": "opus"
+   "model": "opus",
+   "state": "held open: successor session_016CrbJHySdK4GpnWfqraRCs waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.designer@PrompTugal.dinis",
@@ -214,7 +215,8 @@
    "does": "wave 4: ontologist",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "archived 2026-12-01T23:59Z, replaced by session_016CrbJMXuLsMb1JSmCNukZg"
   },
   {
    "name": "cl-6.observability@PrompTugal.dinis",
@@ -222,7 +224,8 @@
    "does": "wave 4: observability",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "archived 2026-12-01T23:59Z, replaced by session_016CrbJLiX2ghArnoFcxXyc1"
   },
   {
    "name": "cl-6.devops@PrompTugal.dinis",
@@ -246,7 +249,8 @@
    "does": "wave 4: synthetic",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "archived 2026-12-01T23:59Z, replaced by session_016CrbJNHyDRTXXSTY3HSNZ4"
   },
   {
    "name": "cl-6.rights@PrompTugal.dinis",
@@ -302,7 +306,8 @@
    "does": "wave 4: backup",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "archived 2026-12-01T23:59Z, replaced by session_016CrbJNUYx6YHF2yed4teVT"
   },
   {
    "name": "cl-6.investors@PrompTugal.dinis",
@@ -342,7 +347,8 @@
    "does": "wave 4: checker (twin of Vicky's)",
    "started": "2026-11-26T02:23Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word (\"start wave 4\")",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "archived 2026-12-01T23:59Z, replaced by session_016CrbJLsPahH5toDcB2n9Q5"
   },
   {
    "name": "cl-6.programme@PrompTugal.dinis",
@@ -398,7 +404,8 @@
    "does": "wave 1: correspondent; home PrompTugal__Agent__Correspondent",
    "started": "2026-11-26T01:43Z",
    "started_by": "cl-6.conductor@PrompTugal.dinis, at Dinis's word",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "archived 2026-12-01T23:59Z, replaced by session_016CrbJNZdJWYa56WquGDySr"
   },
   {
    "name": "cl-6.data@PrompTugal.dinis",
@@ -406,7 +413,8 @@
    "does": "wave 2: the data section; home PrompTugal__Agent__Data",
    "started": "2026-11-26T01:41Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "held open: successor session_016CrbJKtrcMMUcudUmuT2Hf waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.weather@PrompTugal.dinis",
@@ -414,7 +422,8 @@
    "does": "wave 2: the weather section; home PrompTugal__Agent__Weather",
    "started": "2026-11-26T01:41Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "held open: successor session_016CrbJKsegVvrJZmjp8PZAo waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.travel@PrompTugal.dinis",
@@ -430,7 +439,8 @@
    "does": "wave 2: the civic section; home PrompTugal__Agent__Civic",
    "started": "2026-11-26T01:41Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "held open: successor session_016CrbJLFjyG9SFuN6iBkNm6 waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.startups@PrompTugal.dinis",
@@ -446,7 +456,8 @@
    "does": "wave 2: the library section; home PrompTugal__Agent__Library",
    "started": "2026-11-26T01:41Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "held open: successor session_016CrbJLchHc3pZTHYudmg4D waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.signals@PrompTugal.dinis",
@@ -462,7 +473,8 @@
    "does": "wave 2: the cyber section; home PrompTugal__Agent__Cyber",
    "started": "2026-11-26T01:41Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "held open: successor session_016CrbJKJWNfj1J68d46muMT waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.events@PrompTugal.dinis",
@@ -478,7 +490,8 @@
    "does": "wave 2: the live section; home PrompTugal__Agent__Live",
    "started": "2026-11-26T01:41Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's word, for the conductor",
-   "model": "sonnet"
+   "model": "sonnet",
+   "state": "held open: successor session_016CrbJLEL95wbzcGXGLSJos waits on Dinis's approval of its P26 add_repo"
   },
   {
    "name": "cl-6.videos@PrompTugal.dinis",
@@ -639,6 +652,136 @@
    "started": "2026-12-01T22:22Z",
    "started_by": "cl-6.maestro@dinis, at Dinis's words in its session",
    "wake": "trig_01YMCjEivXcsPYrnQF51YPZC"
+  },
+  {
+   "name": "cl-6.backup@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNUYx6YHF2yed4teVT",
+   "does": "successor of session_016CrbJLUcdAqJPbap3cW4nW (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_012GUdc2NWmrvxwzL8BH5EdE",
+   "state": "working, own key published"
+  },
+  {
+   "name": "cl-6.correspondent@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNZdJWYa56WquGDySr",
+   "does": "successor of session_016CrbJKBK3KAiWXzESjt3zH (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_012B6XT7Vkkpmqk9rrr9PPcQ",
+   "state": "working, own key published"
+  },
+  {
+   "name": "cl-6.checker@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLsPahH5toDcB2n9Q5",
+   "does": "successor of session_016CrbJKoRCCouKXS7AP8XFe (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_01TXJUPxHdcHWw1yBcGNQSxD",
+   "state": "working, own key published"
+  },
+  {
+   "name": "cl-6.ontologist@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMXuLsMb1JSmCNukZg",
+   "does": "successor of session_016CrbJKcMRN3j2H1qSP6eGy (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_01GgAmnVEMcxEFFJMRDEgCRk",
+   "state": "working, own key published"
+  },
+  {
+   "name": "cl-6.synthetic@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNHyDRTXXSTY3HSNZ4",
+   "does": "successor of session_016CrbJMS4781bAVGCP7qfap (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_01VTaakNA2yfbvYDL1D99gTv",
+   "state": "working, own key published"
+  },
+  {
+   "name": "cl-6.observability@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLiX2ghArnoFcxXyc1",
+   "does": "successor of session_016CrbJK6qQvXVy64vKPgEe1 (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_01E7vLmUeBJyAXDBiPYM6B1M",
+   "state": "working, own key published"
+  },
+  {
+   "name": "cl-6.infra@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJHySdK4GpnWfqraRCs",
+   "does": "successor of session_016CrbJMTBpiuD87CmNWcUd6 (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "opus",
+   "wake": null,
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
+  },
+  {
+   "name": "cl-6.data@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf",
+   "does": "successor of session_016CrbJJKUtCUXi5dhrb3Ahs (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "opus",
+   "wake": "trig_011suoS9idWhUVuJnSyymFKb (still on the old session)",
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
+  },
+  {
+   "name": "cl-6.weather@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKsegVvrJZmjp8PZAo",
+   "does": "successor of session_016CrbJMaWr7p8W8MaDmhsYG (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_01Kd394FywmXcuXD5yMTgzMi (still on the old session)",
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
+  },
+  {
+   "name": "cl-6.civic@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLFjyG9SFuN6iBkNm6",
+   "does": "successor of session_016CrbJMSWe1qtqBQrSeeHQf (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": "trig_012auZgn85HEyMaAPePWFMQh (still on the old session)",
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
+  },
+  {
+   "name": "cl-6.library@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLchHc3pZTHYudmg4D",
+   "does": "successor of session_016CrbJNfPpkijB4Czf4L2DD (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": null,
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
+  },
+  {
+   "name": "cl-6.cyber@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKJWNfj1J68d46muMT",
+   "does": "successor of session_016CrbJLwU9iQ41Xv3q2VZwk (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": null,
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
+  },
+  {
+   "name": "cl-6.live@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLEL95wbzcGXGLSJos",
+   "does": "successor of session_016CrbJMc7qc59eSmeqUAW6q (rotation of 1 Dec, sessions/2026-12-01-rotation.md)",
+   "started": "2026-12-01T23:5xZ",
+   "started_by": "cl-6.maestro@dinis, at Dinis's word (23:33:33Z, event 69752b83; and \"yes, rotate the six that need no word\")",
+   "model": "sonnet",
+   "wake": null,
+   "state": "stopped at its first step: the P26 add_repo waits on Dinis's approval in this session"
   }
  ],
  "maestro_sessions": [
