@@ -2,9 +2,25 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T11:49Z",
+ "updated": "2026-12-02T12:46Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
+  {
+   "name": "cl-6.site@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJL8crEdgst6Xp8UZuQ",
+   "does": "every page of promptugal.news except the home (briefs only, no website write)",
+   "started": "2026-12-02T12:45Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 12:04:51Z and 12:25:58Z \"start cl-6.site on Sonnet, its own home\"; records 9f43614, c171f39; home from IaC #49 (899729f)",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.reader@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+   "does": "batch-2 first full pass from reusable sources (lets/<town>/, licence per item); grant P40",
+   "started": "2026-12-02T12:45Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 12:04:15Z \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\"; record 9f43614; home from IaC #49 (899729f)",
+   "model": "sonnet"
+  },
   {
    "name": "cl-6.maestro@dinis",
    "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
