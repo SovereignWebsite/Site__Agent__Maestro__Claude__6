@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:16Z",
+ "updated": "2026-12-02T03:36Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -17,6 +17,22 @@
    "what": "cl-6.rights' wake trig_01JDRVAhQjG7FvLbaetH38UH was paused with the others at about 03:05 UTC; it is governance and rules every source in the new mode. Turning it back on was refused by the permission check in both maestro sessions.",
    "where": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
    "line": "\"yes, turn cl-6.rights' wake back on\""
+  },
+  {
+   "id": "p34-pins",
+   "urgency": "now",
+   "category": "approve",
+   "what": "Refresh: cl-6.lvt's and cl-6.algarve's cells pin their signers; rotating a pinned key to the refreshed successor is a widening only you grant. cl-6.abp drafted P34 (one same-name rotation each, signed by the outgoing key, security reads the exact diff, expires 9 Dec). The old cl-6.lvt session stays open until then.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P34 as written in policies.json at commit 21f8cf95865b08c3c0e5a0d28fabcca9e22b9c6b\""
+  },
+  {
+   "id": "faro-key",
+   "urgency": "today",
+   "category": "approve",
+   "what": "The refreshed cl-6.place.faro (session_016CrbJJ2nYoqRUkZsbp7Gah) cannot get its key to its predecessor: its send was refused by its permission check, and the maestro's relay was refused too. Either allow its send to its predecessor in its session, or say it may publish its own key in its own signed commit with cl-6.security verifying.",
+   "where": "https://claude.ai/code/session_016CrbJJ2nYoqRUkZsbp7Gah",
+   "line": "\"yes, send your key to your predecessor\" (in that session) or \"publish your own key, security verifies\""
   },
   {
    "id": "new-mode-restart",
