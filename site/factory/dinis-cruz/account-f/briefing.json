@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:37Z",
+ "updated": "2026-12-02T03:39Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -38,9 +38,9 @@
    "id": "robots-reads",
    "urgency": "soon",
    "category": "approve",
-   "what": "First reads in the new mode, robots.txt only (GET once each, notes of the disallow groups kept, expires 9 Dec), drafted by cl-6.abp; cl-6.security and cl-6.rights read them first, the maestro confirms when they have. P35: cl-6.curator, seven national hosts (INE, dados.gov.pt, Diário da República, ANI, Startup Portugal, IAPMEI, Portugal Global). P36: cl-6.place.lisboa three hosts and cl-6.place.loule ten.",
+   "what": "P36 is IN FORCE (Dinis's yes in cl-6.abp's session; policy v1.7.57): Lisboa 3 and Loulé 10 robots.txt reads, expires 9 Dec. Still waiting: P35, cl-6.curator's seven national robots.txt reads (security and rights reading first).",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"yes to P35 as written in policies.json at commit bc1cf318d7e2c558cb2fe3d3295d3be5866ab71c\" and \"yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d\" (after security's read)"
+   "line": "\"yes to P35 as written in policies.json at commit bc1cf318d7e2c558cb2fe3d3295d3be5866ab71c\""
   },
   {
    "id": "new-mode-restart",
