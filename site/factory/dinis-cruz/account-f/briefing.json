@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T12:27Z",
+ "updated": "2026-12-02T12:29Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -31,9 +31,9 @@
    "id": "batch-a-wakes",
    "urgency": "today",
    "category": "decide",
-   "what": "Refresh batch A: five agents are refreshed and keyed (cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent, cl-6.video) but their wakes are among the 36 paused, bound to the archived sessions. cl-6.abp's ruling: a paused wake moves only on your line naming it. The maestro would make one new wake per agent on its successor, same cron and prompt.",
+   "what": "Refresh batch A: six agents are refreshed and keyed (cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent, cl-6.video, cl-6.dev) but their wakes are among the 36 paused, bound to the archived sessions. cl-6.abp's ruling: a paused wake moves only on your line naming it. The maestro would make one new wake per agent on its successor, same cron and prompt.",
    "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
-   "line": "\"yes, move and turn on the wakes of cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent and cl-6.video, same cron and prompt\" (in the maestro's session); name fewer if you prefer",
+   "line": "\"yes, move and turn on the wakes of cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent, cl-6.video and cl-6.dev, same cron and prompt\" (in the maestro's session); name fewer if you prefer",
    "since": "2026-12-02T11:49Z"
   },
   {
@@ -65,7 +65,7 @@
    "id": "successor-keys",
    "urgency": "today",
    "category": "approve",
-   "what": "Five refreshed agents have made their new key but cannot get it published: their permission checks refused sending it to the old session, committing it, or publishing it themselves, and the maestro's relay was refused too. In each new session, a word from Dinis unblocks it. cl-6.designer session_016CrbJJxnxjLMxgz52ZDmde (old archived; publish own); cl-6.place.faro session_016CrbJJ2nYoqRUkZsbp7Gah (send to old session_016CrbJL47y97pABEuT8LvN8); cl-6.curator (old session_016CrbJLsMrLvFQSaXufU7Xs has the edits prepared; say yes there); cl-6.dev session_016CrbJHxpvZRpKHas8kKzqg (send to old session_016CrbJKEPqF3pNfbncgHqvy); cl-6.journalist session_016CrbJNeBPeshWJNe67sw86 (send to old session_016CrbJLKhavAwkyS5igaMpF). cl-6.security verifies each.",
+   "what": "Four refreshed agents have made their new key but cannot get it published: their permission checks refused sending it to the old session, committing it, or publishing it themselves, and the maestro's relay was refused too. In each new session, a word from Dinis unblocks it. cl-6.designer session_016CrbJJxnxjLMxgz52ZDmde (old archived; publish own); cl-6.place.faro session_016CrbJJ2nYoqRUkZsbp7Gah (send to old session_016CrbJL47y97pABEuT8LvN8); cl-6.curator (old session_016CrbJLsMrLvFQSaXufU7Xs has the edits prepared; say yes there); cl-6.journalist session_016CrbJNeBPeshWJNe67sw86 (send to old session_016CrbJLKhavAwkyS5igaMpF). cl-6.security verifies each. (cl-6.dev is done: 017c59f and d7b82a1; old session archived 12:29 UTC.)",
    "where": "https://claude.ai/code/session_016CrbJJxnxjLMxgz52ZDmde",
    "line": "In each new session: \"yes, send your key to your predecessor\" (faro, dev, journalist) or \"yes, publish your own key\" (designer); in the old curator session: \"yes, commit the successor's key\""
   },
