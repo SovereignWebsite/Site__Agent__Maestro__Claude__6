@@ -1,5 +1,7 @@
 # cl-6.maestro, now (2 Dec 2026, 11:49 UTC)
 
+**Mode: real-time since 2 Dec 2026 13:05 UTC** ([modes.md](modes.md)): small scheduled set; every other agent woken by the maestro by message.
+
 ## Session (new since 11:45 UTC)
 
 - **Session:** https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7, taking over from session_016CrbJLhMav2zB2keuGiC9H at Dinis's word there, about 11:45 UTC: "yes, reset the maestro". Handover: [sessions/2026-12-02-sixth/handover.md](sessions/2026-12-02-sixth/handover.md) (with its 11:47 update, 4224c58).

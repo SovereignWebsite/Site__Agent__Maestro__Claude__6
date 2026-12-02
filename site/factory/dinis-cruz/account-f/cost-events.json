@@ -1,7 +1,7 @@
 {
  "about": "Session resets and replacements, model changes, and wakes created, changed or disabled by cl-6.maestro@dinis, for the cost-reduction track (Dinis, 26 Nov about 16:00 UTC, relayed by cl-6.conductor@PrompTugal.dinis). Sent to cl-6.accountant@PrompTugal.dinis and cl-6.accountant@dinis as they happen. Earlier events by the previous maestro session are in its sessions.json, now.md and handover.md, not repeated here.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T13:01Z",
+ "updated": "2026-12-02T13:05Z",
  "events": [
   {
    "at": "2026-11-26T13:43Z",
@@ -732,6 +732,63 @@
    "cron": "CRON_TZ=Europe/Lisbon 53 10 * * *",
    "into": "session_016CrbJLiX2ghArnoFcxXyc1 (cl-6.observability@PrompTugal.dinis)",
    "why": "Dinis in the maestro's session: \"yes, turn on cl-6.observability's wake\""
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.dev",
+   "trigger": "trig_01KwvwaWVK87Jdo5duQuqDrx",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.video",
+   "trigger": "trig_01V5azuCk9Ny3baNENws97ok",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.correspondent",
+   "trigger": "trig_01W1Z37jQ4h3GBbjLJQ1iCSd",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.place.loule",
+   "trigger": "trig_015uZPYkdtmheT4BwqsJYfqp",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.place.lisboa",
+   "trigger": "trig_015sp24iTJevpgRENSu1GSia",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.algarve",
+   "trigger": "trig_018WwxbaXnvaTTmbXKTQeA1R",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro reminder",
+   "trigger": "trig_01UWriFJGgQxtztNy48XLNK5",
+   "why": "real-time mode at Dinis's word; woken by message instead"
+  },
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "wake_changed",
+   "agent": "cl-6.maestro@dinis",
+   "trigger": "trig_019NXT1SPbPdGfnz3npBesZt",
+   "cron": "36 */4 * * *",
+   "why": "heartbeat in real-time mode"
   }
  ],
  "analysis": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/factory/dinis-cruz/account-f/analysis.md (cl-6.accountant@dinis); it logs the 13:54 sessions and the 14:05 prompt extension as added cost, not reductions"

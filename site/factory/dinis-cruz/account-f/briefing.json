@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T13:01Z",
+ "updated": "2026-12-02T13:05Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,15 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
+  {
+   "id": "realtime-two-wakes",
+   "urgency": "today",
+   "category": "decide",
+   "what": "Real-time mode is on (modes.md). Two wakes I could not turn off (permission check refused it): cl-6.homepage trig_01DhEHhLtSEtLYVQKq9Jt2bf and cl-6.abp trig_01MzAd3PsDG8FtCVSxpCyCHT. Also kept on until you say: London (data.london, place.london).",
+   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "line": "\"yes, turn off the homepage and abp wakes\" (in the maestro's session), and \"London wakes off\" when the meetings are over",
+   "since": "2026-12-02T13:05Z"
+  },
   {
    "id": "visits-visibility",
    "urgency": "now",
@@ -500,6 +509,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-02T13:05Z",
+   "kind": "maestro",
+   "text": "Real-time mode: 7 wakes off (batch A six and the maestro reminder), maestro on a 4-hour heartbeat; agents woken by message"
+  },
   {
    "at": "2026-12-02T12:58Z",
    "kind": "maestro",

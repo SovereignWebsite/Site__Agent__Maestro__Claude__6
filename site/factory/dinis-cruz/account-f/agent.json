@@ -49,7 +49,7 @@
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-02T11:49Z",
+  "updated": "2026-12-02T13:05Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -84,5 +84,6 @@
       "event": "new session session_016CrbJMSzAa1985cd4uAnq7 took over at Dinis's word in the old session (about 11:45 UTC: \"yes, reset the maestro\"); own key published (34ea0b8); wakes copied as trig_019NXT1SPbPdGfnz3npBesZt and trig_01UWriFJGgQxtztNy48XLNK5; old session resealed the vault (a26fff7; checked here: opens with the new key, old key's signature valid), disabled trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f (checked with get_trigger); retitled and archived"
     }
   ],
-  "wake": "trig_019NXT1SPbPdGfnz3npBesZt (36 */2 until 3 Dec 07:05Z; reminder trig_01UWriFJGgQxtztNy48XLNK5 reverts to 36 */3)"
+  "wake": "trig_019NXT1SPbPdGfnz3npBesZt (heartbeat 36 */4; real-time mode, modes.md)",
+  "mode": "real-time since 2026-12-02T13:05Z"
 }
