@@ -19,3 +19,14 @@ Read first: restart.md, this file, now.md (top section), briefing.json waiting_o
 - P11c line (place sync), Editor wake, journalist publishing (Dinis said yes in the Editor's session at 02:24 UTC; the journalist makes the call), cl-6.security@dinis's key publication.
 - Morning: London read at 06:30 UTC (data: old session live), Dinis's London meetings.
 - Rights' session: session_016CrbJJ4rKxNqiEKKhAaWAT. Decisions: session_016CrbJLZR6mP6QgFcCjnV5a (its messages to abp are refused; relay). abp: session_016CrbJLnbr219cU3eVRGxBW. Security (PrompTugal): session_016CrbJKgXxEmneR8fKwoPhS.
+
+## Update 03:07 UTC: Dinis resets everything to the new mode
+Dinis in this session at about 03:00 UTC: "Yes, I think you should stop every other session that's doing any work, because we need to restart them all using this mode. And I think you need to restart yourself too." The new brief, from his words: plans/2026-12-02-sourced-local-news/brief.md (read it first). Paused wakes: plans/2026-12-02-sourced-local-news/paused-wakes.md (36 paused, disabled not deleted; kept: maestro, abp, security@PrompTugal, homepage, conductor's London read, old data, observability@dinis, and data.london and place.london turned back on for the London meetings; rights' could not be turned back on).
+
+What the next maestro does, in order:
+1. Take over (restart.md), reseal the vault to its key via this session, archive this one.
+2. Have cl-6.decisions record Dinis's words of 02:29 to 02:40 UTC in the Editor's session and of about 03:00 UTC in this session (the new mode, the stop, the restart), so cl-6.abp can grant from them.
+3. Send the brief to every agent that is kept, and to the Editor, homepage and designer: homepage work starts now (the aggregator, the map, the timeline, the area pages), from what the first pass found (the Editor's lets/<town>/).
+4. Restart the paused agents in the new mode in batches, each from a handover in its home, the old session archived after its successor reports its key. Ask cl-6.abp what each role's grant needs under the new mode (hosts per source, the week folders).
+5. Town agents: one repository per town (Braga, Porto, Aveiro, Coimbra, Évora first; then Covilhã, Funchal, Ponta Delgada), via an IaC pull request by cl-6.infra, a grant per agent by cl-6.abp, sources ruled by cl-6.rights; woken, run, archived; Sonnet. Loulé, Faro and Lisboa keep their homes and add week folders.
+6. Turn cl-6.rights' wake back on (it is governance) or ask Dinis to.
