@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:38Z",
+ "updated": "2026-12-02T02:40Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -292,9 +292,9 @@
    "id": "reader",
    "urgency": "soon",
    "category": "decide",
-   "what": "The region leads have stories chosen by the Editor (Algarve: CCDR water or Loule volunteering; Lisbon: the TML spatial data infrastructure, cleared by cl-6.rights to be written from its own facts) but no agent in the cells may read article pages. Asked cl-6.abp whether cl-6.researcher's grant already covers reading public pages (robots respected, refusals recorded); if not, abp drafts the narrowest grant for one named reader with a line for you. Alternative from cl-6.lvt: a person reads and writes plain notes with URL and date.",
+   "what": "cl-6.abp drafted P30 (policy v1.7.48, b7f7e69): cl-6.researcher as the one named reader, one GET each of three pages (the TML spatial data page; the Loule volunteering platform on barlavento.pt and postal.pt), facts only in its own words with link and date, refusals recorded, expires 9 Dec. Before your line: cl-6.rights' rulings for barlavento.pt and postal.pt and its record for tmlmobilidade.pt, and security's read.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "(abp's line to follow)"
+   "line": "\"yes to P30 as written in policies.json at commit b7f7e69e94e43cfc2eb1cc19b42b8ffd8d826d29\" (after rights and security)"
   }
  ],
  "to_review": [
