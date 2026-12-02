@@ -1,0 +1,13 @@
+# Refreshing the agents for the new mode (2 Dec 2026)
+
+Dinis, in the maestro's session (about 03:20 UTC): "I think most of the agents here need to be refreshed because they had the logic from before." In cl-6.homepage's session (03:19:34 UTC, event f2c7813a): "I think you should recycle yourself, should create a new session, just focus on a new strategy and the new content that's coming your way".
+
+## How each refresh runs
+1. The old session writes a handover in its own home: what it holds that still matters under the new mode, and what is dropped as old logic.
+2. The maestro starts the successor (same name, same home, its role's model) with: its handover, the brief (brief.md, with the Editor's strategy f8fbf59 and corrections 6981c10 winning where they differ), cl-6.rights' method (933f2ac) and, for anything readers see, notes/2026-12-02-video-techniques.md.
+3. The successor publishes its key alone in its first commit; then the maestro moves the wake (only where Dinis has said yes to that wake), retitles and archives the old session.
+
+## Batches (proposed; each start and each wake needs Dinis's word by name, per cl-6.abp)
+- Batch A, what readers see and the content chain: cl-6.homepage, cl-6.designer, cl-6.video, cl-6.journalist, cl-6.correspondent, cl-6.curator, cl-6.dev; the region leads cl-6.algarve and cl-6.lvt; the places cl-6.place.loule, cl-6.place.faro, cl-6.place.lisboa.
+- Batch B, the rest of the 36 paused: synthetic, ontologist, checker, observability@PrompTugal, backup, higgsfield, social, devops, sherpa, civic, programme, investors, reviewer, researcher, historian, translator, analyst, telemetry, weather, customers, places, startups.
+- Kept as they are unless Dinis says: governance (cl-6.abp, cl-6.security, cl-6.rights, cl-6.decisions), cl-6.editor (started at 02:01 UTC and already on the new strategy), the London agents until his meetings are over.
