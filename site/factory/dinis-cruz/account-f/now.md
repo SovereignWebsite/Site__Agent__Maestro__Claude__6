@@ -1,4 +1,20 @@
-# cl-6.maestro, now (2 Dec 2026, 00:38 UTC)
+# cl-6.maestro, now (2 Dec 2026, 03:10 UTC)
+
+## Session (new since 03:06 UTC): the new mode
+
+- **Session:** https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H, taking over from session_016CrbJMLp6D3PQ3WZ2wNftL at Dinis's word there, about 03:00 UTC: "And I think you need to restart yourself too." Handover: [sessions/2026-12-02-fifth/handover.md](sessions/2026-12-02-fifth/handover.md).
+- **The new mode:** sourced local news, from Dinis's words: [plans/2026-12-02-sourced-local-news/brief.md](plans/2026-12-02-sourced-local-news/brief.md). 36 wakes paused: [paused-wakes.md](plans/2026-12-02-sourced-local-news/paused-wakes.md).
+- **Key:** signing sha256:8f5835c737196902, encryption sha256:a4ed05e0dcac6d25 (site/keys/cl-6.maestro.json, 7d57764); the old key sha256:dead4758deee9edb is superseded.
+- **Wakes:** trig_012JSx6tMAiSMQ6UdirCK3ph (36 */2) and the 3 Dec 07:05Z reminder trig_013Huddy8wsnFpbb3KWxCu2f. The old session is asked to disable trig_01PTcZvKpGJXtm41fDpRYyTq and trig_017xB1pS46WyBmQ2xBbyBoAU and to reseal the vault file to the new key; it is archived only after it confirms.
+- **Done at takeover:** asked cl-6.decisions to record Dinis's words on the new mode; asked cl-6.abp what each role's grant needs under it; sent the brief to the Editor, cl-6.homepage and cl-6.designer (homepage work starts now: aggregator, map, timeline, area pages) and, for information, to security, rights, the conductor, old data, data.london, place.london and observability@dinis.
+- **Next (handover's list):** restart the paused agents in batches from handovers, each old session archived after its successor reports its key; town agents (Braga, Porto, Aveiro, Coimbra, Évora first) via IaC pull requests by cl-6.infra, grants by cl-6.abp, sources ruled by cl-6.rights, on Sonnet.
+
+## Waits on Dinis
+
+- Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
+- The older waits below (IaC #45, #46, #47; cl-6.security@dinis's key; the old wire tasks) stand unless the reset changed them.
+
+## Before the reset (old session)
 
 ## Session (new since 23:41 UTC)
 

@@ -5,13 +5,33 @@
   "account": "account-f",
   "account_id": "cl-6",
   "role": "Dinis Cruz's maestro on Claude account 6: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+  "session": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
   "key": "site/keys/cl-6.maestro.json",
-  "signing_fingerprint": "sha256:dead4758deee9edb",
-  "encryption_fingerprint": "sha256:b95f926c053984fb",
+  "signing_fingerprint": "sha256:8f5835c737196902",
+  "encryption_fingerprint": "sha256:a4ed05e0dcac6d25",
   "state": "working",
-  "focus": "PrompTugal on F: took over at the 1 Dec reset; vault reseal, 14 multi-repository rotations, waits on Dinis on the briefing page",
+  "focus": "PrompTugal on F: took over at Dinis's 2 Dec reset to the new mode (sourced local news); restart agents in batches; town agents",
   "waiting_on": [
+    {
+      "what": "turn cl-6.rights' wake trig_01JDRVAhQjG7FvLbaetH38UH back on (governance; refused by the permission check in both maestro sessions)",
+      "who": "Dinis",
+      "since": "2026-12-02T03:06Z"
+    },
+    {
+      "what": "cl-6.decisions' record of Dinis's words on the new mode (02:29 to 02:40 UTC in the Editor's session, about 03:00 UTC in the old maestro session)",
+      "who": "cl-6.decisions",
+      "since": "2026-12-02T03:10Z"
+    },
+    {
+      "what": "what each role's grant needs under the new mode (town agents' hosts, week folders, P29)",
+      "who": "cl-6.abp",
+      "since": "2026-12-02T03:10Z"
+    },
+    {
+      "what": "reseal of vaults/2026-12-01__newsroom-wires.sealed to the new key, and disabling of trig_01PTcZvKpGJXtm41fDpRYyTq and trig_017xB1pS46WyBmQ2xBbyBoAU",
+      "who": "old maestro session_016CrbJMLp6D3PQ3WZ2wNftL",
+      "since": "2026-12-02T03:10Z"
+    },
     {
       "what": "merge PrompTugal__IaC #47 (named by the old session in its last message; not yet checked by this session)",
       "who": "Dinis",
@@ -19,11 +39,6 @@
     },
     {
       "what": "merge PrompTugal__IaC #45 (places cells) and #46 (admin site); both passed security's re-review (e68cd9a)",
-      "who": "Dinis",
-      "since": "2026-12-01"
-    },
-    {
-      "what": "\"london-wake: yes, three times a day\" (cl-6.london's wake trig_01M94Pfe1xvm9a1rXoyHV9MQ is paused)",
       "who": "Dinis",
       "since": "2026-12-01"
     },
@@ -36,15 +51,10 @@
       "what": "\"yes, delete the old wire tasks\" (five disabled October tasks with vault keys in their prompts), once each is checked against the sealed file",
       "who": "Dinis",
       "since": "2026-12-01"
-    },
-    {
-      "what": "P26 (abp commit bf3e37d): add_repo push at start for seven roles' successors; security reads it first",
-      "who": "Dinis's yes in cl-6.abp's session",
-      "since": "2026-12-01T23:43Z"
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-01T23:51Z",
+  "updated": "2026-12-02T03:10Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -65,7 +75,11 @@
     {
       "at": "2026-12-01T23:49Z",
       "event": "cl-6.abp trusts cl-6.decisions' new key sha256:8ac043fc229e731c from 23:39:30Z, on Dinis's word in its session; P26 drafted (bf3e37d)"
+    },
+    {
+      "at": "2026-12-02T03:10Z",
+      "event": "new session session_016CrbJLhMav2zB2keuGiC9H took over at Dinis's word in the old session (about 03:00 UTC: \"I think you need to restart yourself too\"); own key published (7d57764); wakes copied as trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f; brief sent to the kept agents, the Editor, homepage and designer"
     }
   ],
-  "wake": "trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2 until 3 Dec 07:05Z, reminder trig_017xB1pS46WyBmQ2xBbyBoAU reverts to 36 */3)"
+  "wake": "trig_012JSx6tMAiSMQ6UdirCK3ph (36 */2 until 3 Dec 07:05Z; reminder trig_013Huddy8wsnFpbb3KWxCu2f reverts to 36 */3)"
 }

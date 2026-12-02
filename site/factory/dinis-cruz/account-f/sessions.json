@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:05Z",
+ "updated": "2026-12-02T03:10Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -816,13 +816,25 @@
  "maestro_sessions": [
   {
    "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+   "started": "2026-12-02T03:06Z",
+   "state": "current",
+   "signing_fingerprint": "sha256:8f5835c737196902",
+   "encryption_fingerprint": "sha256:a4ed05e0dcac6d25",
+   "wake": "trig_012JSx6tMAiSMQ6UdirCK3ph (36 */2 * * *); reminder trig_013Huddy8wsnFpbb3KWxCu2f at 2026-12-03T07:05Z",
+   "note": "took over at Dinis's word in the old session, about 03:00 UTC: \"And I think you need to restart yourself too.\""
+  },
+  {
+   "name": "cl-6.maestro@dinis",
    "session": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
    "started": "2026-12-01T23:41Z",
-   "state": "current",
+   "state": "handing over 2026-12-02T03:10Z (Dinis's reset to the new mode); reseal and wake disabling asked",
    "signing_fingerprint": "sha256:dead4758deee9edb",
    "encryption_fingerprint": "sha256:b95f926c053984fb",
    "wake": "trig_01PTcZvKpGJXtm41fDpRYyTq (36 */2 * * *); reminder trig_017xB1pS46WyBmQ2xBbyBoAU at 2026-12-03T07:05Z",
-   "note": "took over at Dinis's word in the old session, 23:33:33Z (event 69752b83): \"yes, reset the maestro and the other sessions that need rotating\""
+   "note": "took over at Dinis's word in the old session, 23:33:33Z (event 69752b83): \"yes, reset the maestro and the other sessions that need rotating\"",
+   "key_status": "superseded",
+   "handover": "sessions/2026-12-02-fifth/handover.md"
   },
   {
    "name": "cl-6.maestro@dinis",
