@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T10:37Z",
+ "updated": "2026-12-02T11:44Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -71,9 +71,9 @@
    "id": "new-mode-restart",
    "urgency": "now",
    "category": "decide",
-   "what": "Town batch 1 (Braga, Porto, Aveiro, Coimbra, Évora) is ready: hosts as P32 (cl-6.abp dde02e4, from the Editor's a5bc921 and cl-6.rights' c91d80b; cl-6.security passed with three conditions, all in the grant). The five homes already exist. One line in cl-6.abp's session covers the hosts and the five starts (cl-6.decisions then records the start). The 36 paused wakes still need your word, role by role, later.",
+   "what": "Town batch 1: P32 (hosts) is APPLIED on your yes (abp v1.7.61). The five town roles stay drafts until a start record quotes your own words naming each agent and its single run; until then they read nothing. P33 (more hosts) is a separate yes.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"yes to P32 as written in policies.json at commit dde02e4a2ad97a0a879521ab195ed09bf09fb765; and start cl-6.place.braga, cl-6.place.porto, cl-6.place.aveiro, cl-6.place.coimbra and cl-6.place.evora, each one explorer run on Sonnet into weeks/2026-W49/ in its own home, no standing wake, archived after\""
+   "line": "\"start cl-6.place.braga, cl-6.place.porto, cl-6.place.aveiro, cl-6.place.coimbra and cl-6.place.evora, each one explorer run on Sonnet into weeks/2026-W49/ in its own home, no standing wake, archived after\" (in cl-6.abp's or this maestro session); and \"yes to P33 as written in policies.json at commit 6929e42441a39c44b8bb08cc3e04fb06c32e7134\""
   },
   {
    "id": "london-publish",
