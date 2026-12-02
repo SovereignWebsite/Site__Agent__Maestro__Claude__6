@@ -11,6 +11,8 @@
 
 - **12:00 to 12:06 UTC, Dinis in this session:** "start cl-6.reader on Sonnet, its own home, for the batch 2 pass" and "also I think we need a c-6-.site which is focused on the rest of the site and c-6-.homepage stays focused on the home page" (read as cl-6.site). Asked: cl-6.infra (old session session_016CrbJMTBpiuD87CmNWcUd6, IaC attached) for one IaC PR adding PrompTugal__Agent__Reader and PrompTugal__Agent__Site; cl-6.decisions for the two records; cl-6.abp for both roles (reader's grant from the Editor's f8842cf, subject to rights; site: pages other than the homepage). Told cl-6.homepage (stays on the homepage; its handover for cl-6.site: AgileCell__Sites__PrompTugal-Homepage dev c4b5db9, notes/2026-12-02-handover-to-cl-6.site.md) and the Editor (reader brief: PrompTugal__Agent__Editor b59f843, strategy/2026-12-02__reader-brief.md; endpoints 2837876). cl-6.infra waits on Dinis's go in its own session. Each session starts once its home exists, with that repository as its source.
 
+- **12:36 UTC wake:** waves unchanged (all with home, key and area); Vicky's team nothing new since S93 at 08:00. Since takeover: cl-6.dev refreshed (old archived); IaC #49 open for the Reader and Site homes (with cl-6.security@dinis, whose opinions stay local until its key rotation); P33 applied; P40 drafted; reader and site start records in force (9f43614, c171f39).
+
 ## Waits on Dinis
 
 - Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
