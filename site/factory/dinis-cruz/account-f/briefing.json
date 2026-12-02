@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:40Z",
+ "updated": "2026-12-02T04:38Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,14 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
+  {
+   "id": "home-design",
+   "urgency": "now",
+   "category": "decide",
+   "what": "The aggregator homepage design round 5.3 (cl-6.designer's variant-5-dots-and-swarm.html: the dot-matrix map at the centre, week selector, fresh this week, the showreel slot) is checked by cl-6.homepage (now.md 87e6a25). It asks whether to build it for promptugal.news as it stands.",
+   "where": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
+   "line": "\"yes, build round 5.3\" or your changes (in cl-6.homepage's session)"
+  },
   {
    "id": "rights-wake",
    "urgency": "now",
@@ -30,9 +38,9 @@
    "id": "successor-keys",
    "urgency": "today",
    "category": "approve",
-   "what": "Three refreshed agents cannot get their new key published: permission checks refused every route (old session committing it, new session publishing it, maestro relaying it) as a change to who may sign. cl-6.designer (session_016CrbJJxnxjLMxgz52ZDmde; old archived), cl-6.place.faro (session_016CrbJJ2nYoqRUkZsbp7Gah; old session_016CrbJL47y97pABEuT8LvN8 open), cl-6.curator (new session_016CrbJJjXWM1qPZAH81ZrAz; old session_016CrbJLsMrLvFQSaXufU7Xs holds the prepared edits uncommitted; its pin in newsroom/tools/home-key-pins.json is cl-6.security's to change). cl-6.security verifies each.",
+   "what": "Five refreshed agents have made their new key but cannot get it published: their permission checks refused sending it to the old session, committing it, or publishing it themselves, and the maestro's relay was refused too. In each new session, a word from Dinis unblocks it. cl-6.designer session_016CrbJJxnxjLMxgz52ZDmde (old archived; publish own); cl-6.place.faro session_016CrbJJ2nYoqRUkZsbp7Gah (send to old session_016CrbJL47y97pABEuT8LvN8); cl-6.curator (old session_016CrbJLsMrLvFQSaXufU7Xs has the edits prepared; say yes there); cl-6.dev session_016CrbJHxpvZRpKHas8kKzqg (send to old session_016CrbJKEPqF3pNfbncgHqvy); cl-6.journalist session_016CrbJNeBPeshWJNe67sw86 (send to old session_016CrbJLKhavAwkyS5igaMpF). cl-6.security verifies each.",
    "where": "https://claude.ai/code/session_016CrbJJxnxjLMxgz52ZDmde",
-   "line": "In the old curator session and the new designer and faro sessions: \"yes, commit the successor's key (or publish your own), old entry superseded; security verifies\""
+   "line": "In each new session: \"yes, send your key to your predecessor\" (faro, dev, journalist) or \"yes, publish your own key\" (designer); in the old curator session: \"yes, commit the successor's key\""
   },
   {
    "id": "robots-reads",
