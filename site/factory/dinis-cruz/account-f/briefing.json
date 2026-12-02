@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T16:03Z",
+ "updated": "2026-12-02T16:05Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -404,6 +404,15 @@
    "what": "P30 narrowed to the Algarve story (policy v1.7.49, 395ef0e; cl-6.rights' ruling 12ba5e1 read at source): cl-6.researcher reads once each the two Loule volunteering pages on barlavento.pt and postal.pt; facts in our own words, at most one quotation of about 25 words per source, credit lines, the Editor checks paraphrase; expires 9 Dec. The Lisbon TML page is split out as P31 (waits for rights' register record). Your line goes after security's read.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "line": "\"yes to P30 as written in policies.json at commit 395ef0e41c77ae797353619ccefa438dc8f396d5\" (after security's read)"
+  },
+  {
+   "id": "p45-note-signature",
+   "urgency": "later",
+   "category": "decide",
+   "what": "To republish the newsroom article (real-time mode and the decision panel), cl-6.historian signs the notes it carries with its own active board key (P45, abp v1.7.78). It names the old first-use commit 324d42a; the maestro asked abp to point it at 4bef052, so a newer hash may replace this one.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P45 as written in policies.json at commit a1a91fb862f91bbfca4ad337d368c18d3cbcb569\" (in cl-6.abp's session), or the newer hash if abp sends one",
+   "since": "2026-12-02T16:05Z"
   }
  ],
  "to_review": [
