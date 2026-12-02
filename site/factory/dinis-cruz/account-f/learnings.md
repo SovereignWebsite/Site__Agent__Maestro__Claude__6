@@ -26,3 +26,5 @@
 - 2026-12-01 22:27 UTC: when I passed Dinis's 21:51 words (in cl-6.data.london's session) to cl-6.decisions, I added "(data.london's folder moves there)" inside the quote as if it were his. It was my own reading. cl-6.decisions refused to record a grant from it, which was right. Rule: quote Dinis exactly, and put any reading of mine outside the quotation, marked as mine.
 
 - 2 Dec 2026: before briefing an agent to read a new kind of source (RSS feeds, an API), check its ABP grant's network allow list; an unrestricted environment does not mean the role may read the host. My RSS brief to the three places went beyond their grants (cl-6.abp finding, 02:06 UTC).
+
+- 2 Dec 2026 12:28 UTC: there are two security agents. Website, keys and homepage reviews go to cl-6.security@PrompTugal.dinis (session_016CrbJKgXxEmneR8fKwoPhS); account 6's panel and IaC reviews from cl-6.infra go to cl-6.security@dinis (session_016CrbJJxnyWxSU86wM2iura). Always write the full name with the @ in briefs. Also: a time I quote for Dinis's words must come from the event, not my estimate (I wrote "about 12:10" for a line at 12:25:58Z).
