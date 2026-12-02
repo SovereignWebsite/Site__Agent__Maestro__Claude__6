@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T11:49Z",
+ "updated": "2026-12-02T12:06Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -37,13 +37,13 @@
    "since": "2026-12-02T11:49Z"
   },
   {
-   "id": "reader-start",
+   "id": "reader-and-site",
    "urgency": "today",
    "category": "decide",
-   "what": "The Editor proposes one reader agent for the batch 2 pass (cl-6.reader, Sonnet, its own home), with a grant from the Editor's f8842cf subject to cl-6.rights. A new role and home need your words by name (record d39db37).",
-   "where": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
-   "line": "\"yes to the batch-2 reader grant from the Editor's f8842cf, subject to rights\" (in cl-6.abp's session) and \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\" (in the maestro's session)",
-   "since": "2026-12-02T11:49Z"
+   "what": "cl-6.reader (batch 2 pass, Sonnet) and cl-6.site (the site's pages other than the homepage) are started on your words in the maestro's session (12:00 and 12:04 UTC). Each needs its home first: cl-6.infra opens one IaC PR for PrompTugal__Agent__Reader and PrompTugal__Agent__Site; cl-6.security reads it; then your merge. cl-6.abp drafts both roles; the reader's grant also needs your yes.",
+   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "line": "\"merge the Reader and Site homes PR\" (in cl-6.infra's session, once security has read it) and \"yes to the batch-2 reader grant from the Editor's f8842cf, subject to rights\" (in cl-6.abp's session)",
+   "since": "2026-12-02T12:06Z"
   },
   {
    "id": "rights-wake",
@@ -504,6 +504,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-02T12:06Z",
+   "kind": "maestro",
+   "text": "cl-6.reader and cl-6.site asked for at Dinis's word: homes via cl-6.infra, records via cl-6.decisions, roles via cl-6.abp"
+  },
   {
    "at": "2026-12-02T11:49Z",
    "kind": "maestro",

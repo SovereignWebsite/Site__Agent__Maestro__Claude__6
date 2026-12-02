@@ -9,6 +9,8 @@
 - **Refresh batch A at takeover:** no new successor key since 03:39 UTC. Still blocked on Dinis's word in their own sessions: designer, place.faro, curator, dev, journalist; lvt on P34. Old sessions of faro, curator, dev, journalist and lvt stay open until then. The finished five's wakes need his line by name (on the briefing). Batch B not started: its successors would hit the same add_repo wall (handover 11:47 update), so it waits on Dinis's choice of route.
 - **Also waiting:** the Editor's proposed cl-6.reader (batch 2 pass) needs Dinis's words in abp's session and here; P33 first in abp's reading of his "auto approve the next batch" line.
 
+- **12:00 to 12:06 UTC, Dinis in this session:** "start cl-6.reader on Sonnet, its own home, for the batch 2 pass" and "also I think we need a c-6-.site which is focused on the rest of the site and c-6-.homepage stays focused on the home page" (read as cl-6.site). Asked: cl-6.infra (old session session_016CrbJMTBpiuD87CmNWcUd6, IaC attached) for one IaC PR adding PrompTugal__Agent__Reader and PrompTugal__Agent__Site; cl-6.decisions for the two records; cl-6.abp for both roles (reader's grant from the Editor's f8842cf, subject to rights; site: pages other than the homepage). Told cl-6.homepage (stays on the homepage; handover note on the other pages asked) and the Editor. Each session starts once its home exists, with that repository as its source.
+
 ## Waits on Dinis
 
 - Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
