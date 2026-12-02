@@ -13,7 +13,7 @@
 
 - **12:36 UTC wake:** waves unchanged (all with home, key and area); Vicky's team nothing new since S93 at 08:00. Since takeover: cl-6.dev refreshed (old archived); IaC #49 open for the Reader and Site homes (with cl-6.security@dinis, whose opinions stay local until its key rotation); P33 applied; P40 drafted; reader and site start records in force (9f43614, c171f39).
 
-- **12:45 UTC:** IaC #49 merged on Dinis's word (899729f); started cl-6.reader (session_016CrbJM1rKywdqwFF8QR4aE) and cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) on Sonnet, each with its own home only; no wakes. Editor, homepage, abp and cl-6.security@PrompTugal.dinis told. 12:46: cl-6.reader key in (PrompTugal__Agent__Reader 9474420; signing 8911b06983484c44, encryption e4c5e9b4447d329d); cl-6.site key in (PrompTugal__Agent__Site 37ad914; signing 47f95676a9e05219, encryption 7bd6c2cfb22d4b54).
+- **12:45 UTC:** IaC #49 merged on Dinis's word (899729f); started cl-6.reader (session_016CrbJM1rKywdqwFF8QR4aE) and cl-6.site (session_016CrbJL8crEdgst6Xp8UZuQ) on Sonnet, each with its own home only; no wakes. Editor, homepage, abp and cl-6.security@PrompTugal.dinis told. 12:46: cl-6.reader key in (PrompTugal__Agent__Reader 9474420; signing 8911b06983484c44, encryption e4c5e9b4447d329d); cl-6.site key in (PrompTugal__Agent__Site 37ad914; signing 47f95676a9e05219, encryption 7bd6c2cfb22d4b54). 12:47: cl-6.site plan at PrompTugal__Agent__Site 44b78d6, plans/2026-12-02-site-plan.md (header and nav after the home release; then Lisboa, Porto, Faro area pages; Algarve, Portugal, Companies, graph; People last, after rights).
 
 ## Waits on Dinis
 

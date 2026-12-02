@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T12:46Z",
+ "updated": "2026-12-02T12:48Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -380,6 +380,11 @@
   }
  ],
  "to_review": [
+  {
+   "what": "cl-6.site's plan for every page except the home: header and nav after the home release; area pages Lisboa, Porto, Faro first; then the Algarve, Portugal, Companies, the graph; People last, after cl-6.rights",
+   "link": "https://github.com/PrompTugal/PrompTugal__Agent__Site/blob/dev/plans/2026-12-02-site-plan.md",
+   "since": "2026-12-02T12:47Z"
+  },
   {
    "what": "Captions for 'Sovereign story' (Instagram, YouTube Shorts, LinkedIn): approve, change or drop; page to link; inspiration credit",
    "json": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Social/dev/site/factory/dinis-cruz/account-f/drafts/2026-11-27-sovereign-story.json",
