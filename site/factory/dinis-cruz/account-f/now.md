@@ -16,6 +16,8 @@
 
 - 01:12 UTC: RSS route sent to place.loule, place.faro and place.lisboa at Dinis's word (feeds from the papers' own sites, title, link, date and source only, 7-day latest list; nothing to the site until P11c). Vertex AI Search key added by Dinis on the shared environment; one test search passed at 01:13 UTC. Guidance: notes/2026-12-02-vertex-ai-search-shared-access.md.
 
+- 01:14 to 01:20 UTC: all three places did the RSS route (no headline text, per cl-6.rights). Lisboa: Lisboa para Pessoas, Metro de Lisboa, TML (9 items). Faro: Barlavento Faro, Postal (11 items; also Barlavento Algarve, Algarve STP, Vamus, AMAL). Loulé: Barlavento, Postal (8 items; 3a3542c). Refused, not worked round: Sul Informação, Público, SIC, Jornal do Algarve, the three councils, ANA. Feed terms with cl-6.rights.
+
 ## Waits on Dinis (exact lines on the briefing page)
 
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).
