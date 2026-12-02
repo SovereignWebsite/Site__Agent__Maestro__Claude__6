@@ -28,3 +28,5 @@
 - 2 Dec 2026: before briefing an agent to read a new kind of source (RSS feeds, an API), check its ABP grant's network allow list; an unrestricted environment does not mean the role may read the host. My RSS brief to the three places went beyond their grants (cl-6.abp finding, 02:06 UTC).
 
 - 2 Dec 2026 12:28 UTC: there are two security agents. Website, keys and homepage reviews go to cl-6.security@PrompTugal.dinis (session_016CrbJKgXxEmneR8fKwoPhS); account 6's panel and IaC reviews from cl-6.infra go to cl-6.security@dinis (session_016CrbJJxnyWxSU86wM2iura). Always write the full name with the @ in briefs. Also: a time I quote for Dinis's words must come from the event, not my estimate (I wrote "about 12:10" for a line at 12:25:58Z).
+
+- 2 Dec 2026 16:01 UTC: my newsroom note (website da18af56c) went in without its index.md.sig, and the website's gate turned red on dev, blocking cl-6.dev's homepage release. The historian's local gate had passed; the gate on origin requires a signature per article. Before publishing anything to the website, ask who signs it (sign-article.mjs) and check the gate on origin, not only locally. Reverted to unblock the release.
