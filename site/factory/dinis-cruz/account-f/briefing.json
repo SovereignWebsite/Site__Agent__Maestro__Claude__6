@@ -409,9 +409,9 @@
    "id": "p45-note-signature",
    "urgency": "later",
    "category": "decide",
-   "what": "To republish the newsroom article (real-time mode and the decision panel), cl-6.historian signs the notes it carries with its own active board key (P45, abp v1.7.78). It names the old first-use commit 324d42a; the maestro asked abp to point it at 4bef052, so a newer hash may replace this one.",
+   "what": "To republish the newsroom article (real-time mode and the decision panel), cl-6.historian signs the notes it carries with its own active board key (P45, abp v1.7.79); first use is the version security passed (4bef052).",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"yes to P45 as written in policies.json at commit a1a91fb862f91bbfca4ad337d368c18d3cbcb569\" (in cl-6.abp's session), or the newer hash if abp sends one",
+   "line": "\"yes to P45 as written in policies.json at commit a1411494cd17810bbac79ec2a43b24e9e8f4c9ff\" (in cl-6.abp's session)",
    "since": "2026-12-02T16:05Z"
   }
  ],
