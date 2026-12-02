@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T01:38Z",
+ "updated": "2026-12-02T01:42Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -25,6 +25,14 @@
    "what": "Recent local news on the site, starting with Loule, Faro and Lisboa. Step 1 is yours: the P11c grant (sync of place data to the site; record 2026-11-26__abp-p11-c covers all places) lapsed on 30 Nov; this line reinstates it unchanged until 28 Dec. Then: each place's key pinned in newsroom/tools/place-signers.json (abp sends you that line once the fingerprints exist), cl-6.dev's place-to-key patch through security, and each place's entry in data/by-place/places.json. Regions: merge IaC #45 so the region leads can start.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "line": "\"yes to p11c-extend as written in decisions questions.json at 140fa30cfac858bb659a8babe1eb7a716a6a98ae\""
+  },
+  {
+   "id": "region-leads",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "IaC #45 to #47 merged (infra, at your word): the six places cells exist, sites held. To start the first two region leads, say it in the maestro's session (then cl-6.decisions records it and abp writes the grants): cl-6.algarve (PrompTugal/AgileCell__Places__Algarve; Loule and Faro report to it) and cl-6.lvt (PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo; Lisboa reports to it), Sonnet, own cell repository only, waking twice a day after the place wakes. Also: IaC #48 creates PrompTugal__Agent__Search (with security; you merge or tell infra).",
+   "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+   "line": "\"yes, start cl-6.algarve and cl-6.lvt as Sonnet leads of the Algarve and Lisboa e Vale do Tejo places cells, each with its own cell repository only, waking twice a day\""
   },
   {
    "id": "p27-website-keys",
