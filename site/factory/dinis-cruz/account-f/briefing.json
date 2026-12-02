@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T01:34Z",
+ "updated": "2026-12-02T01:36Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -44,11 +44,11 @@
   },
   {
    "id": "vertex-search",
-   "urgency": "later",
-   "category": "wait",
-   "what": "Dinis, about 01:33 UTC in the maestro's session: \"yes, go ahead with cl-6.search as proposed\" (Sonnet; the only agent that calls Vertex AI Search; one repository PrompTugal__Agent__Search for home and data; 50 searches a run, 2 runs a day, never from CI; R7). Asked: the old cl-6.infra session for the IaC PR creating the repository; cl-6.abp for the grant. Next for Dinis: merge that PR and say yes to abp's grant line (both sent here when ready).",
-   "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
-   "line": "(lines to follow)"
+   "urgency": "soon",
+   "category": "decide",
+   "what": "cl-6.search: abp drafted the role and P28 (policy v1.7.43, commit 28a9499): only cl-6.search may call discoveryengine.googleapis.com (searchLite on the PrompTugal engine), 50 a run, 2 runs a day, never from CI or a page, results kept as link, source, date and notes, none published; expires 31 Dec. abp also made the host exclusive to cl-6.search (a call from any other role is a finding). Before it runs: cl-6.decisions' start record of your words (asked), security reads the method, rights confirms the terms, the IaC PR for the repository (asked of infra), and your yes to P28 in abp's session.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P28 as written in policies.json at commit 28a949999ddb19cff229673943731474902b1e89\""
   },
   {
    "id": "london-restart",
