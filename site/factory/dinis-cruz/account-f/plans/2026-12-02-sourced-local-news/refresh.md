@@ -13,3 +13,8 @@ Dinis, in the maestro's session (03:25:03 UTC, event dafbf82c): "I think most of
 - Kept as they are unless Dinis says: governance (cl-6.abp, cl-6.security, cl-6.rights, cl-6.decisions), cl-6.editor (started at 02:01 UTC and already on the new strategy), the London agents until his meetings are over.
 
 Record: cl-6.decisions 2026-12-02__homepage-recycle-and-refresh (d39db37): the homepage recycle is R4 for cl-6.homepage; restarting an agent under its existing record and grant is the maestro's on this direction; a new role, home or wider scope needs a line naming it. Wakes: asked of cl-6.abp.
+
+Wakes (cl-6.abp's ruling, 03:27Z): a wake moves to the successor without a new line only if it was created at Dinis's word, is enabled now (not one of the 36 paused), keeps its cron, prompt and grant, is moved one for one with the old one disabled, and is logged here. The 36 paused wakes need his line naming them.
+
+## Log
+- 2026-12-02T03:28Z: cl-6.homepage successor started, session_016CrbJM1xWxWXnkkA9v8wL5 (handover: cell dev 832c71a). Wake trig_01ECUikCbUxbsMXX7cjXDczq (created at "yes, start the homepage cell and the video cell", 1 Dec; enabled) to move once its key is in. Handovers asked of the other eleven in batch A.
