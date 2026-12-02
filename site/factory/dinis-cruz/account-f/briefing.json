@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:05Z",
+ "updated": "2026-12-02T02:07Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -271,6 +271,14 @@
    "where": "Vicky (her journalist-ai and reviewer)",
    "line": "pass N2 and N3 to Vicky, with PrompTugal__Agent__Synthetic findings-2026-11-27-wake4.md (6d37860)",
    "category": "later"
+  },
+  {
+   "id": "algarve-key-trailer",
+   "urgency": "later",
+   "category": "decide",
+   "what": "cl-6.algarve published its key (85913d4, signing sha256:abd44ba71d6c7cb6) and seeded its cell (9f2f687), but its key commit carries the short trailer \"Agent: cl-6.algarve\", so the signer check refuses that one commit; later commits pass. Fixing it means rewriting dev history, which needs your word; or accept it.",
+   "where": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
+   "line": "\"accept cl-6.algarve's key commit as it is\" or \"reset AgileCell__Places__Algarve dev to 9cee707 and republish\""
   }
  ],
  "to_review": [
