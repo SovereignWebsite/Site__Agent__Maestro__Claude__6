@@ -18,19 +18,9 @@
       "since": "2026-12-02T03:06Z"
     },
     {
-      "what": "cl-6.decisions' record of Dinis's words on the new mode (02:29 to 02:40 UTC in the Editor's session, about 03:00 UTC in the old maestro session)",
-      "who": "cl-6.decisions",
-      "since": "2026-12-02T03:10Z"
-    },
-    {
-      "what": "what each role's grant needs under the new mode (town agents' hosts, week folders, P29)",
-      "who": "cl-6.abp",
-      "since": "2026-12-02T03:10Z"
-    },
-    {
-      "what": "reseal of vaults/2026-12-01__newsroom-wires.sealed to the new key, and disabling of trig_01PTcZvKpGJXtm41fDpRYyTq and trig_017xB1pS46WyBmQ2xBbyBoAU",
-      "who": "old maestro session_016CrbJMLp6D3PQ3WZ2wNftL",
-      "since": "2026-12-02T03:10Z"
+      "what": "the first town batch (Braga, Porto, Aveiro, Coimbra, Évora): each town's sources.json at a commit and cl-6.rights' ruling per host, then cl-6.abp drafts one P-number for the batch; then Dinis's word for the repositories (IaC), the sessions and the hosts",
+      "who": "cl-6.editor, cl-6.rights, cl-6.abp, then Dinis",
+      "since": "2026-12-02T03:11Z"
     },
     {
       "what": "merge PrompTugal__IaC #47 (named by the old session in its last message; not yet checked by this session)",
@@ -54,7 +44,7 @@
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-02T03:10Z",
+  "updated": "2026-12-02T03:11Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -79,6 +69,10 @@
     {
       "at": "2026-12-02T03:10Z",
       "event": "new session session_016CrbJLhMav2zB2keuGiC9H took over at Dinis's word in the old session (about 03:00 UTC: \"I think you need to restart yourself too\"); own key published (7d57764); wakes copied as trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f; brief sent to the kept agents, the Editor, homepage and designer"
+    },
+    {
+      "at": "2026-12-02T03:11Z",
+      "event": "old session confirmed the reseal (e323f29; checked here: opens with the new key, old key's signature valid) and disabled trig_01PTcZvKpGJXtm41fDpRYyTq and trig_017xB1pS46WyBmQ2xBbyBoAU; retitled and archived. Record 2026-12-02__sourced-local-news-mode in force (cl-6.decisions 1773562), relayed to cl-6.abp"
     }
   ],
   "wake": "trig_012JSx6tMAiSMQ6UdirCK3ph (36 */2 until 3 Dec 07:05Z; reminder trig_013Huddy8wsnFpbb3KWxCu2f reverts to 36 */3)"
