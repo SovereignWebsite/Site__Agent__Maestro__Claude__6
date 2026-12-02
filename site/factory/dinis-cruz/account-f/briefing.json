@@ -35,6 +35,14 @@
    "line": "In each of the two sessions: \"yes, publish your own key in your own signed commit, old entry superseded; security verifies\""
   },
   {
+   "id": "robots-reads",
+   "urgency": "soon",
+   "category": "approve",
+   "what": "First reads in the new mode, robots.txt only (GET once each, notes of the disallow groups kept, expires 9 Dec), drafted by cl-6.abp; cl-6.security and cl-6.rights read them first, the maestro confirms when they have. P35: cl-6.curator, seven national hosts (INE, dados.gov.pt, Diário da República, ANI, Startup Portugal, IAPMEI, Portugal Global). P36: cl-6.place.lisboa three hosts and cl-6.place.loule ten.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P35 as written in policies.json at commit bc1cf318d7e2c558cb2fe3d3295d3be5866ab71c\" and \"yes to P36 as written in policies.json at commit 4931565691a3e1123f99b0a4336d4d4a4124643d\" (after security's read)"
+  },
+  {
    "id": "new-mode-restart",
    "urgency": "now",
    "category": "decide",
