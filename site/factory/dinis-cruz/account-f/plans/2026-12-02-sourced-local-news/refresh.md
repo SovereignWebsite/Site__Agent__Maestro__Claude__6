@@ -28,3 +28,6 @@ Wakes (cl-6.abp's ruling, 03:27Z): a wake moves to the successor without a new l
 - 2026-12-02T03:32Z: cl-6.place.faro successor session_016CrbJJ2nYoqRUkZsbp7Gah (handover 570e3fd); predecessor session_016CrbJL47y97pABEuT8LvN8 signs its key in.
 - 2026-12-02T03:32Z: cl-6.designer successor session_016CrbJJxnxjLMxgz52ZDmde (handover 32a63c1); predecessor session_016CrbJKnk1brEbFLeWGxmxT signs its key in.
 - Still to come in batch A: cl-6.video, cl-6.dev (handovers asked).
+- 2026-12-02T03:34Z: cl-6.homepage done: key in (cell cfa8ebe, signed by the old key; security told); wake moved trig_01ECUikCbUxbsMXX7cjXDczq (disabled) to trig_01DhEHhLtSEtLYVQKq9Jt2bf (same cron and prompt; created at "yes, start the homepage cell and the video cell", 1 Dec; enabled at the refresh); old session archived.
+- 2026-12-02T03:34Z: cl-6.video successor session_016CrbJJGeykkv3E7LaRFbzN (handover 38c73cf; key via predecessor and security, pinned cell); cl-6.dev successor session_016CrbJHxpvZRpKHas8kKzqg (handover eb9204c).
+- 2026-12-02T03:34Z: most successors cannot read this repository or the Editor's: the brief's text sent by message; the Editor asked to send SCHEMA.md the same way; cl-6.abp asked about cl-6.lvt's pin change.

@@ -2,9 +2,27 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:32Z",
+ "updated": "2026-12-02T03:34Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
+  {
+   "name": "cl-6.dev@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJHxpvZRpKHas8kKzqg",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:34Z",
+   "started_by": "cl-6.maestro@dinis under record d39db37",
+   "model": "sonnet",
+   "replaces": "session_016CrbJKEPqF3pNfbncgHqvy (handover eb9204c)"
+  },
+  {
+   "name": "cl-6.video@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJGeykkv3E7LaRFbzN",
+   "does": "refreshed for the sourced-local-news mode (same name, home, grant)",
+   "started": "2026-12-02T03:34Z",
+   "started_by": "cl-6.maestro@dinis under record d39db37",
+   "model": "opus",
+   "replaces": "session_016CrbJJoEF5W5sDcpX4tMWj (handover 38c73cf)"
+  },
   {
    "name": "cl-6.designer@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJJxnxjLMxgz52ZDmde",
