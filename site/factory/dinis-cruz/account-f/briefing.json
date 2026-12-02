@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T00:01Z",
+ "updated": "2026-12-02T00:03Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -25,6 +25,14 @@
    "what": "Recent local news on the site, starting with Loule, Faro and Lisboa. Step 1 is yours: the P11c grant (sync of place data to the site; record 2026-11-26__abp-p11-c covers all places) lapsed on 30 Nov; this line reinstates it unchanged until 28 Dec. Then: each place's key pinned in newsroom/tools/place-signers.json (abp sends you that line once the fingerprints exist), cl-6.dev's place-to-key patch through security, and each place's entry in data/by-place/places.json. Regions: merge IaC #45 so the region leads can start.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "line": "\"yes to p11c-extend as written in decisions questions.json at 140fa30cfac858bb659a8babe1eb7a716a6a98ae\""
+  },
+  {
+   "id": "p27-website-keys",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "The six rotated website roles (backup, correspondent, checker, ontologist, synthetic, observability) cannot publish their new keys in the website's board/keys.json. cl-6.abp drafted P27 (policy v1.7.39, commit 5d37e72): each adds the website once (push) and makes one signed commit to board/keys.json only, its own new entry plus its old one marked superseded, after cl-6.security passes the exact patch. Expires 8 Dec. Until then their old entries stay active. After your yes, each successor still needs your approval of its add_repo in its own session.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to P27 as written in policies.json at commit 5d37e726979d7e6a92c8534bde50caa81b1d2468\""
   },
   {
    "id": "london-restart",
