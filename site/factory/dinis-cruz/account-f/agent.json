@@ -5,13 +5,18 @@
   "account": "account-f",
   "account_id": "cl-6",
   "role": "Dinis Cruz's maestro on Claude account 6: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+  "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
   "key": "site/keys/cl-6.maestro.json",
-  "signing_fingerprint": "sha256:8f5835c737196902",
-  "encryption_fingerprint": "sha256:a4ed05e0dcac6d25",
+  "signing_fingerprint": "sha256:0443a04851328920",
+  "encryption_fingerprint": "sha256:d07545313bd72b1d",
   "state": "working",
-  "focus": "PrompTugal on F: took over at Dinis's 2 Dec reset to the new mode (sourced local news); restart agents in batches; town agents",
+  "focus": "PrompTugal on F, sourced local news mode: took over at Dinis's reset (2 Dec, about 11:45 UTC); carry on the batch A refresh, then batch B; keep the briefing current",
   "waiting_on": [
+    {
+      "what": "batch A: five successors' keys (designer, place.faro, curator, dev, journalist) and P34 for lvt; the wakes of the finished five (algarve, place.lisboa, place.loule, correspondent, video) need his line by name",
+      "who": "Dinis",
+      "since": "2026-12-02T03:36Z"
+    },
     {
       "what": "turn cl-6.rights' wake trig_01JDRVAhQjG7FvLbaetH38UH back on (governance; refused by the permission check in both maestro sessions)",
       "who": "Dinis",
@@ -44,7 +49,7 @@
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-02T03:11Z",
+  "updated": "2026-12-02T11:49Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -73,7 +78,11 @@
     {
       "at": "2026-12-02T03:11Z",
       "event": "old session confirmed the reseal (e323f29; checked here: opens with the new key, old key's signature valid) and disabled trig_01PTcZvKpGJXtm41fDpRYyTq and trig_017xB1pS46WyBmQ2xBbyBoAU; retitled and archived. Record 2026-12-02__sourced-local-news-mode in force (cl-6.decisions 1773562), relayed to cl-6.abp"
+    },
+    {
+      "at": "2026-12-02T11:49Z",
+      "event": "new session session_016CrbJMSzAa1985cd4uAnq7 took over at Dinis's word in the old session (about 11:45 UTC: \"yes, reset the maestro\"); own key published (34ea0b8); wakes copied as trig_019NXT1SPbPdGfnz3npBesZt and trig_01UWriFJGgQxtztNy48XLNK5; old session resealed the vault (a26fff7; checked here: opens with the new key, old key's signature valid), disabled trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f (checked with get_trigger); retitled and archived"
     }
   ],
-  "wake": "trig_012JSx6tMAiSMQ6UdirCK3ph (36 */2 until 3 Dec 07:05Z; reminder trig_013Huddy8wsnFpbb3KWxCu2f reverts to 36 */3)"
+  "wake": "trig_019NXT1SPbPdGfnz3npBesZt (36 */2 until 3 Dec 07:05Z; reminder trig_01UWriFJGgQxtztNy48XLNK5 reverts to 36 */3)"
 }

@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T11:44Z",
+ "updated": "2026-12-02T11:49Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -26,6 +26,24 @@
    "where": "https://claude.ai/code/session_016CrbJM1xWxWXnkkA9v8wL5",
    "line": "\"yes, use drafts/live as it is\" (in cl-6.homepage's session), or wait for the fixed path",
    "since": "2026-12-02T09:21Z"
+  },
+  {
+   "id": "batch-a-wakes",
+   "urgency": "today",
+   "category": "decide",
+   "what": "Refresh batch A: five agents are refreshed and keyed (cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent, cl-6.video) but their wakes are among the 36 paused, bound to the archived sessions. cl-6.abp's ruling: a paused wake moves only on your line naming it. The maestro would make one new wake per agent on its successor, same cron and prompt.",
+   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "line": "\"yes, move and turn on the wakes of cl-6.algarve, cl-6.place.lisboa, cl-6.place.loule, cl-6.correspondent and cl-6.video, same cron and prompt\" (in the maestro's session); name fewer if you prefer",
+   "since": "2026-12-02T11:49Z"
+  },
+  {
+   "id": "reader-start",
+   "urgency": "today",
+   "category": "decide",
+   "what": "The Editor proposes one reader agent for the batch 2 pass (cl-6.reader, Sonnet, its own home), with a grant from the Editor's f8842cf subject to cl-6.rights. A new role and home need your words by name (record d39db37).",
+   "where": "https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4",
+   "line": "\"yes to the batch-2 reader grant from the Editor's f8842cf, subject to rights\" (in cl-6.abp's session) and \"start cl-6.reader on Sonnet, its own home, for the batch 2 pass\" (in the maestro's session)",
+   "since": "2026-12-02T11:49Z"
   },
   {
    "id": "rights-wake",
@@ -486,6 +504,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-02T11:49Z",
+   "kind": "maestro",
+   "text": "New maestro session session_016CrbJMSzAa1985cd4uAnq7 took over (key 34ea0b8, vault resealed a26fff7, wakes moved, old session archived)"
+  },
   {
    "at": "2026-11-28T02:58Z",
    "kind": "released",

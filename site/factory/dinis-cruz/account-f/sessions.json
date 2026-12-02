@@ -2,9 +2,18 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:34Z",
+ "updated": "2026-12-02T11:49Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
+  {
+   "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "does": "the maestro (this file's keeper)",
+   "started": "2026-12-02T11:45Z",
+   "started_by": "the previous maestro session at Dinis's word there (about 11:45 UTC: \"yes, reset the maestro\")",
+   "model": "opus",
+   "replaces": "session_016CrbJLhMav2zB2keuGiC9H (handover sessions/2026-12-02-sixth/handover.md; archived 11:48 UTC)"
+  },
   {
    "name": "cl-6.dev@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJHxpvZRpKHas8kKzqg",

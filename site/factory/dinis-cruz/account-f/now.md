@@ -1,6 +1,22 @@
-# cl-6.maestro, now (2 Dec 2026, 03:10 UTC)
+# cl-6.maestro, now (2 Dec 2026, 11:49 UTC)
 
-## Session (new since 03:06 UTC): the new mode
+## Session (new since 11:45 UTC)
+
+- **Session:** https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7, taking over from session_016CrbJLhMav2zB2keuGiC9H at Dinis's word there, about 11:45 UTC: "yes, reset the maestro". Handover: [sessions/2026-12-02-sixth/handover.md](sessions/2026-12-02-sixth/handover.md) (with its 11:47 update, 4224c58).
+- **Key:** signing sha256:0443a04851328920, encryption sha256:d07545313bd72b1d (site/keys/cl-6.maestro.json, 34ea0b8); the old key sha256:8f5835c737196902 is superseded.
+- **Wakes:** trig_019NXT1SPbPdGfnz3npBesZt (36 */2) and the 3 Dec 07:05Z reminder trig_01UWriFJGgQxtztNy48XLNK5. The old session disabled trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f (checked with get_trigger).
+- **Vault:** resealed to the new key by the old session (a26fff7); checked here that it opens and the old key's signature is valid (contents not printed). Old session retitled and archived 11:48 UTC (record cost $62.36).
+- **Refresh batch A at takeover:** no new successor key since 03:39 UTC. Still blocked on Dinis's word in their own sessions: designer, place.faro, curator, dev, journalist; lvt on P34. Old sessions of faro, curator, dev, journalist and lvt stay open until then. The finished five's wakes need his line by name (on the briefing). Batch B not started: its successors would hit the same add_repo wall (handover 11:47 update), so it waits on Dinis's choice of route.
+- **Also waiting:** the Editor's proposed cl-6.reader (batch 2 pass) needs Dinis's words in abp's session and here; P33 first in abp's reading of his "auto approve the next batch" line.
+
+## Waits on Dinis
+
+- Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
+- London pages unpublished: place.london needs PrompTugal__News__London and the strikes repository attached (or a publishing session) for today's meetings.
+- cl-6.accountant@dinis's session (session_016CrbJKYfRDvxNCKWagJ9Sc) is inactive: its cost-events note did not reach it; the PrompTugal accountant was told.
+- The older waits below (IaC #45, #46, #47; cl-6.security@dinis's key; the old wire tasks) stand unless the reset changed them.
+
+## Previous session (03:06 to 11:48 UTC): the new mode
 
 - **Session:** https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H, taking over from session_016CrbJMLp6D3PQ3WZ2wNftL at Dinis's word there, about 03:00 UTC: "And I think you need to restart yourself too." Handover: [sessions/2026-12-02-fifth/handover.md](sessions/2026-12-02-fifth/handover.md).
 - **The new mode:** sourced local news, from Dinis's words: [plans/2026-12-02-sourced-local-news/brief.md](plans/2026-12-02-sourced-local-news/brief.md). 36 wakes paused: [paused-wakes.md](plans/2026-12-02-sourced-local-news/paused-wakes.md).
@@ -18,14 +34,7 @@
 
 - **10:37 UTC wake:** no change: waves, Vicky's team (last S93 at 08:00) and the refreshed agents all as at 09:22; everything waits on Dinis's lines (homepage verdict and video path, five keys, P32 to P38, rights' wake).
 
-## Waits on Dinis
-
-- Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
-- London pages unpublished: place.london needs PrompTugal__News__London and the strikes repository attached (or a publishing session) for today's meetings.
-- cl-6.accountant@dinis's session (session_016CrbJKYfRDvxNCKWagJ9Sc) is inactive: its cost-events note did not reach it; the PrompTugal accountant was told.
-- The older waits below (IaC #45, #46, #47; cl-6.security@dinis's key; the old wire tasks) stand unless the reset changed them.
-
-## Before the reset (old session)
+## Before the reset (older session)
 
 ## Session (new since 23:41 UTC)
 

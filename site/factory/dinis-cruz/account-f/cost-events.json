@@ -1,7 +1,7 @@
 {
  "about": "Session resets and replacements, model changes, and wakes created, changed or disabled by cl-6.maestro@dinis, for the cost-reduction track (Dinis, 26 Nov about 16:00 UTC, relayed by cl-6.conductor@PrompTugal.dinis). Sent to cl-6.accountant@PrompTugal.dinis and cl-6.accountant@dinis as they happen. Earlier events by the previous maestro session are in its sessions.json, now.md and handover.md, not repeated here.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T03:37Z",
+ "updated": "2026-12-02T11:49Z",
  "events": [
   {
    "at": "2026-11-26T13:43Z",
@@ -608,6 +608,51 @@
    "agent": "cl-6.video@PrompTugal.dinis (old)",
    "session": "session_016CrbJJoEF5W5sDcpX4tMWj",
    "why": "refresh; successor key 9e301b8 after security's yes; $11.93"
+  },
+  {
+   "at": "2026-12-02T11:45Z",
+   "kind": "session_started",
+   "agent": "cl-6.maestro@dinis",
+   "session": "session_016CrbJMSzAa1985cd4uAnq7",
+   "model": "opus",
+   "why": "Dinis's reset of the maestro (old session at 62% of context)"
+  },
+  {
+   "at": "2026-12-02T11:46Z",
+   "kind": "wake_created",
+   "trigger": "trig_019NXT1SPbPdGfnz3npBesZt",
+   "cron": "36 */2 * * *",
+   "into": "session_016CrbJMSzAa1985cd4uAnq7",
+   "why": "the maestro's wake moved to the new session"
+  },
+  {
+   "at": "2026-12-02T11:46Z",
+   "kind": "wake_created",
+   "trigger": "trig_01UWriFJGgQxtztNy48XLNK5",
+   "run_once_at": "2026-12-03T07:05:00Z",
+   "into": "session_016CrbJMSzAa1985cd4uAnq7",
+   "why": "the end-of-window reminder moved to the new session"
+  },
+  {
+   "at": "2026-12-02T11:47Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_012JSx6tMAiSMQ6UdirCK3ph",
+   "why": "moved to trig_019NXT1SPbPdGfnz3npBesZt"
+  },
+  {
+   "at": "2026-12-02T11:47Z",
+   "kind": "wake_disabled",
+   "agent": "cl-6.maestro@dinis (old)",
+   "trigger": "trig_013Huddy8wsnFpbb3KWxCu2f",
+   "why": "moved to trig_01UWriFJGgQxtztNy48XLNK5"
+  },
+  {
+   "at": "2026-12-02T11:48Z",
+   "kind": "session_archived",
+   "agent": "cl-6.maestro@dinis (old)",
+   "session": "session_016CrbJLhMav2zB2keuGiC9H",
+   "why": "Dinis's reset of the maestro; vault resealed to the new key and checked; no unpushed work; session record cost $62.36"
   }
  ],
  "analysis": "https://github.com/SovereignWebsite/Site__Agent__Accountant/blob/dev/site/factory/dinis-cruz/account-f/analysis.md (cl-6.accountant@dinis); it logs the 13:54 sessions and the 14:05 prompt extension as added cost, not reductions"
