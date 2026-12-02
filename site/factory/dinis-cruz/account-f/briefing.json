@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:07Z",
+ "updated": "2026-12-02T02:09Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -54,7 +54,7 @@
    "id": "vertex-search",
    "urgency": "soon",
    "category": "decide",
-   "what": "cl-6.search is now a role (abp policy v1.7.44, on cl-6.decisions' record 2026-12-02__search-start, 33e37c4). Still needed, in order: (1) the IaC pull request for PrompTugal__Agent__Search (asked of infra; you merge); (2) P28 (the host and key): your line below in abp's session, rights' terms ruling, security's read of the call and of the key's place on the shared environment (security may ask for a separate environment); (3) the session and its wake: abp asks for your word on the wake too, for example \"yes, cl-6.search wakes twice a day\".",
+   "what": "cl-6.search: IaC #48 merged at your word (30b8fd6); PrompTugal__Agent__Search exists (site held). Role in force (abp v1.7.44). Still yours: P28 (the search host and key) in abp's session, and the wake (for example twice a day). Then rights rules on terms, security reads the call, and the maestro starts it.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
    "line": "\"yes to P28 as written in policies.json at commit 28a949999ddb19cff229673943731474902b1e89\""
   },
@@ -279,6 +279,14 @@
    "what": "cl-6.algarve published its key (85913d4, signing sha256:abd44ba71d6c7cb6) and seeded its cell (9f2f687), but its key commit carries the short trailer \"Agent: cl-6.algarve\", so the signer check refuses that one commit; later commits pass. Fixing it means rewriting dev history, which needs your word; or accept it.",
    "where": "https://claude.ai/code/session_016CrbJLkrvrPeXkpLXEteXb",
    "line": "\"accept cl-6.algarve's key commit as it is\" or \"reset AgileCell__Places__Algarve dev to 9cee707 and republish\""
+  },
+  {
+   "id": "places-feed-hosts",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "The maestro's RSS brief (01:12 UTC) took the three places beyond their grants (no network host but github.com). cl-6.abp recorded it as a finding (not bad faith) and stopped feed reads until its host grant P29 is in force; what was read stays unpublished. The places send their exact feed lists; cl-6.rights rules on each site's terms; then abp sends the P29 line for you. You will not be asked about the route again, only the hosts.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "(P29 line to follow from abp)"
   }
  ],
  "to_review": [

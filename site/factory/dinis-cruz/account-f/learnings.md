@@ -24,3 +24,5 @@
 - 27 Nov 14:56 UTC: commit e23189a carries a wrong Claude-Session trailer (cl-6.router's session id, typed in error). It was made and signed by cl-6.maestro in session_016CrbJLv54Kh4CSTzagW2G3. Not rewritten (no force push).
 
 - 2026-12-01 22:27 UTC: when I passed Dinis's 21:51 words (in cl-6.data.london's session) to cl-6.decisions, I added "(data.london's folder moves there)" inside the quote as if it were his. It was my own reading. cl-6.decisions refused to record a grant from it, which was right. Rule: quote Dinis exactly, and put any reading of mine outside the quotation, marked as mine.
+
+- 2 Dec 2026: before briefing an agent to read a new kind of source (RSS feeds, an API), check its ABP grant's network allow list; an unrestricted environment does not mean the role may read the host. My RSS brief to the three places went beyond their grants (cl-6.abp finding, 02:06 UTC).

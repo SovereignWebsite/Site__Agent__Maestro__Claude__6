@@ -20,6 +20,8 @@
 
 - 02:01 to 02:03 UTC: started the PrompTugal Editor (cl-6.editor, Opus, session_016CrbJMggC4y2hshcvCKav4; no wake yet) and the region leads cl-6.algarve (session_016CrbJLkrvrPeXkpLXEteXb, trig_01HVGDVFPTkioZA8omehwzaR) and cl-6.lvt (session_016CrbJNN24HrY1YZsjNUqUf, trig_011QWNCb9UJePt6ch2B3m3ZU), all at Dinis's words with cl-6.decisions' records; the places now report to their leads. cl-6.search: IaC #48 open (security agrees), P28 and its wake wait on Dinis.
 
+- 02:06 UTC: cl-6.abp ruling: the places' feed reads were outside their grants (my brief); stopped until P29 (hosts) is in force; places send exact feed lists, rights rules on terms. Lesson: check a role's network grant before briefing it to read a new host. IaC #48 merged (PrompTugal__Agent__Search exists).
+
 ## Waits on Dinis (exact lines on the briefing page)
 
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).
