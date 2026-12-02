@@ -16,6 +16,8 @@
 
 - **08:37 UTC wake:** waves unchanged; refreshed agents unchanged (all wait on Dinis's lines). Vicky's team is moving again: curator commissioned S93 at 07:38, journalist-ai drafted it at 07:49, reviewer published S93 at 08:00 (an update note on S92, Amazon's own account of its March retail outages); S91 and S92 marked published. Old cl-6.data released its 07:03 run (News__Data 81b6826; YouTube replays and Bluesky 403, kept as gaps).
 
+- **10:37 UTC wake:** no change: waves, Vicky's team (last S93 at 08:00) and the refreshed agents all as at 09:22; everything waits on Dinis's lines (homepage verdict and video path, five keys, P32 to P38, rights' wake).
+
 ## Waits on Dinis
 
 - Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
