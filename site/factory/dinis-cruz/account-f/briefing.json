@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T13:22Z",
+ "updated": "2026-12-02T16:03Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,15 +10,6 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
-  {
-   "id": "dev-release-attach",
-   "urgency": "now",
-   "category": "unblock",
-   "what": "The home release is ready and passed by security (H4 aggregator home, H4b, H4c, and cl-6.dev's key patch), but the refreshed cl-6.dev session cannot push: its add_repo (push) for PrompTugal__News__Website was refused by its permission check. One approval in its session releases it; the embed test, the 14-town data and the Loulé keys patch queue behind it.",
-   "where": "https://claude.ai/code/session_016CrbJHxpvZRpKHas8kKzqg",
-   "line": "approve the add_repo prompt in cl-6.dev's session, or say there: \"yes, add_repo PrompTugal__News__Website with push\"",
-   "since": "2026-12-02T13:19Z"
-  },
   {
    "id": "panel-delegation",
    "urgency": "now",
@@ -536,6 +527,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-02T16:03Z",
+   "kind": "maestro",
+   "text": "Dinis approved cl-6.dev's website push; the newsroom note (da18af5) turned the gate red without its .sig and was reverted (8c9c05f) so the home release can go; republish later, signed (cl-6.abp asked for the narrow .sig grant)"
+  },
   {
    "at": "2026-12-02T13:22Z",
    "kind": "published",
