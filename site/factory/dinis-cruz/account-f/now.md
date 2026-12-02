@@ -13,6 +13,8 @@
 ## Waits on Dinis
 
 - Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
+- London pages unpublished: place.london needs PrompTugal__News__London and the strikes repository attached (or a publishing session) for today's meetings.
+- cl-6.accountant@dinis's session (session_016CrbJKYfRDvxNCKWagJ9Sc) is inactive: its cost-events note did not reach it; the PrompTugal accountant was told.
 - The older waits below (IaC #45, #46, #47; cl-6.security@dinis's key; the old wire tasks) stand unless the reset changed them.
 
 ## Before the reset (old session)
