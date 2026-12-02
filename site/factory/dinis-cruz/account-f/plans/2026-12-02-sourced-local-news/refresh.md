@@ -1,6 +1,6 @@
 # Refreshing the agents for the new mode (2 Dec 2026)
 
-Dinis, in the maestro's session (about 03:20 UTC): "I think most of the agents here need to be refreshed because they had the logic from before." In cl-6.homepage's session (03:19:34 UTC, event f2c7813a): "I think you should recycle yourself, should create a new session, just focus on a new strategy and the new content that's coming your way".
+Dinis, in the maestro's session (03:25:03 UTC, event dafbf82c): "I think most of the agents here need to be refreshed because they had the logic from before." In cl-6.homepage's session (03:19:34 UTC, event f2c7813a): "I think you should recycle yourself, should create a new session, just focus on a new strategy and the new content that's coming your way".
 
 ## How each refresh runs
 1. The old session writes a handover in its own home: what it holds that still matters under the new mode, and what is dropped as old logic.
@@ -11,3 +11,5 @@ Dinis, in the maestro's session (about 03:20 UTC): "I think most of the agents h
 - Batch A, what readers see and the content chain: cl-6.homepage, cl-6.designer, cl-6.video, cl-6.journalist, cl-6.correspondent, cl-6.curator, cl-6.dev; the region leads cl-6.algarve and cl-6.lvt; the places cl-6.place.loule, cl-6.place.faro, cl-6.place.lisboa.
 - Batch B, the rest of the 36 paused: synthetic, ontologist, checker, observability@PrompTugal, backup, higgsfield, social, devops, sherpa, civic, programme, investors, reviewer, researcher, historian, translator, analyst, telemetry, weather, customers, places, startups.
 - Kept as they are unless Dinis says: governance (cl-6.abp, cl-6.security, cl-6.rights, cl-6.decisions), cl-6.editor (started at 02:01 UTC and already on the new strategy), the London agents until his meetings are over.
+
+Record: cl-6.decisions 2026-12-02__homepage-recycle-and-refresh (d39db37): the homepage recycle is R4 for cl-6.homepage; restarting an agent under its existing record and grant is the maestro's on this direction; a new role, home or wider scope needs a line naming it. Wakes: asked of cl-6.abp.
