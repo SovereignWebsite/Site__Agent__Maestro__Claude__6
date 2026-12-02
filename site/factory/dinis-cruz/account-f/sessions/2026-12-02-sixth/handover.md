@@ -28,3 +28,8 @@ Homepage round 5.3 verdict and the showreel path (live vs fixed); five successor
 1. Take over (restart.md); reseal the vault to its key via this session; copy the two wakes; archive this session after it confirms.
 2. Carry on the refresh: archive each old session as its successor's key lands; bring Dinis the batch A wake line; then batch B.
 3. Keep the briefing page current; relay Dinis's lines to the right sessions.
+
+## Update 11:47 UTC: reset under way
+Dinis, about 11:45 UTC: "yes, reset the maestro". Successor started: session_016CrbJMSzAa1985cd4uAnq7 (Opus, same environment). This session is retitled as handing over.
+
+Lesson (root cause of the stuck add_repo sessions: observability@PrompTugal, library, cyber, weather): create_session takes one source repository, so successors start with their home only; a role that must push to PrompTugal__News__Website then calls add_repo (push) mid-session, which auto mode refuses as Dinis's call. A refresh started by the maestro hits the same wall. Fixes: Dinis approves the add_repo in each session, or starts the session himself from the UI with both repositories selected. Read-only needs are met by a public clone.
