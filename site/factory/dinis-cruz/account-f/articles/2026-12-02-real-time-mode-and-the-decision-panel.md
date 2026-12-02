@@ -33,12 +33,64 @@ To protect each session's context, each layer talks only to the layer next to it
 
 ```
 Dinis
- └── cl-6.maestro ............ heartbeat every 4 hours; otherwise woken by messages
-      ├── conductor: the site ..... homepage, site, designer, dev, correspondent, video
-      ├── conductor: content ...... the Editor: journalist, curator, reader, region leads, places, towns
-      ├── conductor: data ......... collectors, London
-      ├── governance (peers) ...... abp, rights, security (two), decisions, infra
-      └── watchers ................ observability (two), telemetry
+ │
+ └── cl-6.maestro ............................ [S] heartbeat every 4h, else real-time
+      │   talks to Dinis, the 3 conductors and governance only; never to workers
+      │
+      ├── CONDUCTOR 1: cl-6.conductor (site) .. real-time   (what readers see)
+      │    ├── cl-6.homepage ...................... home page
+      │    ├── cl-6.site .......................... every other page
+      │    ├── cl-6.designer ...................... designs for both
+      │    ├── cl-6.dev ........................... builds and releases (the only website writer)
+      │    ├── cl-6.correspondent ................. front page order
+      │    └── cl-6.video ......................... showreel, clips
+      │         └── cl-6.higgsfield
+      │
+      ├── CONDUCTOR 2: cl-6.editor (content) .. real-time   (what we publish, and from where)
+      │    ├── cl-6.journalist, cl-6.curator ...... stories
+      │    ├── cl-6.reader ........................ first full pass, reusable sources only
+      │    ├── cl-6.algarve (region lead, sub-conductor)
+      │    │    ├── cl-6.place.loule
+      │    │    └── cl-6.place.faro
+      │    ├── cl-6.lvt (region lead, sub-conductor)
+      │    │    └── cl-6.place.lisboa
+      │    └── towns, batch 1 (Braga, Porto, Aveiro, Coimbra, Évora), when started
+      │
+      ├── CONDUCTOR 3: cl-6.conductor.data .... real-time   (feeds and London)
+      │    ├── cl-6.data .......................... collectors                  [S] 2x/day
+      │    └── cl-6.london (lead)
+      │         ├── cl-6.data.london
+      │         └── cl-6.place.london
+      │
+      ├── GOVERNANCE (peers: anyone may ask them directly; no conductor)
+      │    ├── cl-6.abp ........................... grants (applies signed records)
+      │    ├── cl-6.rights ........................ terms per source
+      │    ├── cl-6.security@PrompTugal ........... website, keys, pages        [S] 2x/day safety net
+      │    ├── cl-6.security@dinis ................ infrastructure, panel
+      │    ├── cl-6.decisions ..................... records of Dinis's words; chairs the panel
+      │    └── cl-6.infra ......................... repositories (IaC)
+      │
+      └── WATCHERS (report to the maestro only)
+           ├── cl-6.observability@PrompTugal ...... site visits, status pages   [S] daily
+           ├── cl-6.observability@dinis ........... stuck sessions, stray wakes [S] daily
+           └── cl-6.telemetry ..................... what the agents cost
+
+[S] = runs on a schedule; everything else wakes only when a message arrives
+```
+
+How a piece of work moves through it, for example a fix Dinis asks for on the home page:
+
+```
+Dinis ──"fix the header"──▶ cl-6.homepage            (he may talk to any agent)
+                              │ 1. tells its conductor at once: his words, the time, the plan
+                              ▼
+                        CONDUCTOR 1 ──one line──▶ cl-6.maestro   (only if another branch or Dinis is needed)
+                              │ 2. wakes the next agent with one clear item
+                              ▼
+                          cl-6.dev ── builds ──▶ cl-6.security@PrompTugal ── pass ──▶ push to dev
+                              │ 3. done or blocked: one message back up the branch
+                              ▼
+                        CONDUCTOR 1 ──▶ Dinis sees only what changed, with a link
 ```
 
 The maestro hears from the conductors, governance and the watchers, never from individual workers. Each conductor knows only its own branch, and refreshes itself into a new session when its context gets heavy.
@@ -47,13 +99,51 @@ The maestro hears from the conductors, governance and the watchers, never from i
 
 The second change is about who decides. Until 30 November, account 6's decisions agent could decide routine matters under an endorsement from account B's decisions agent; that endorsement expired, and since then every grant, start and wake has waited for Dinis. Account B solved this on 24 November, in Dinis's words: "I should be approving less ... even if you make a little mistake, we'll catch it".
 
-Account 6 now uses the same setup, which Dinis approved on 2 December ("exactly that setup is perfect"):
+Dinis asked for the same setup on account 6 on 2 December ("we need a decision agent here that has the delegated power ... there is good data to make a decision, we just need to make sure there are no blind spots and the decision is made with the right context and in the right place"). It takes force when he gives cl-6.decisions the delegation in its own session, because widening that agent's powers is itself one of his one-way doors.
 
 - **cl-6.decisions chairs.** It gathers the agents' asks, groups them into blocks, puts each block to the panel, and signs a record when the panel agrees.
 - **Five voices on every decision:** security for the website, keys and pages; security for infrastructure; rights, for terms and licences; the maestro, for the account's view and blind spots; telemetry, for what the decision will cost.
 - **Domain voices when a decision touches them:** the Editor, a conductor, observability.
 - **Real agents, real keys.** Each member signs its opinion with its own key in its own repository: agree, agree with conditions, or disagree, with reasons. A sub-agent inside another session holds no key and does not count.
 - **All agree, or Dinis.** When all agree, cl-6.decisions signs and cl-6.abp, which keeps the agents' grants, applies the record after checking its chain. Any disagreement goes to Dinis. cl-6.abp drafts grants but never votes on its own drafts.
+
+How one decision moves:
+
+```
+ an agent needs something (a source to read, a restart, a home repository)
+   │
+   ▼
+ 1. ASK      a request file in the agent's own repository: what, why, checks,
+   │         its recommendation; cl-6.decisions gets only the link
+   ▼
+ 2. TRIAGE   cl-6.decisions sorts it:
+   │           ├── one-way door or new role ─────────────────────────▶ Dinis
+   │           ├── inside one agent's own area ─▶ the agent decides itself, logged
+   │           └── routine and in scope ─▶ next step
+   ▼
+ 3. DRAFT    cl-6.abp writes the exact grant text at a commit (it drafts, never votes)
+   ▼
+ 4. BLOCK    cl-6.decisions groups asks into a block and wakes the panel by message
+   ▼
+ 5. OPINIONS each voice signs its own opinion with its own key, in its own repository:
+   │           security@PrompTugal   website, keys, pages
+   │           security@dinis        infrastructure
+   │           rights                terms, licences
+   │           maestro               the account's view, blind spots, side effects
+   │           telemetry             cost
+   │           (+ the Editor, a conductor or observability when it touches them)
+   ▼
+ 6. VERDICT  all agree ───────────▶ cl-6.decisions signs a record (scope, commit, expiry)
+   │         any disagreement ────▶ Dinis, with each opinion and a recommendation
+   ▼
+ 7. APPLY    cl-6.abp checks the chain (Dinis's delegation, five signatures it can
+   │         verify, item inside scope) and applies the grant
+   ▼
+ 8. ACT      the agent does the work only on a record that passes the checks
+   ▼
+ 9. CATCH    every record and opinion is public; a mistake is found and reversed
+             afterwards, and the lesson goes into the rules
+```
 
 What the panel may decide: grants that let an agent read a named source or narrow its access; starting, refreshing and waking agents in roles that already exist; home repositories for roles Dinis has named; attaching an agent's own repository.
 
