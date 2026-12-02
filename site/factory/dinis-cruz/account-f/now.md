@@ -12,6 +12,8 @@
 
 - **04:37 UTC wake:** waves unchanged (all with key and area); Vicky's team nothing new since 1 Dec 16:02. Batch A: 8 of 12 done (homepage, algarve, place.lisboa, place.loule, correspondent, designer old archived, video, plus keys in); 5 successors' keys blocked by permission checks (designer, faro, curator, dev, journalist), on Dinis's list. In force on Dinis's word: P36 (Lisboa, Loulé robots.txt). Drafted: P32, P33, P34, P35, P37, P38. The old cl-6.dev shipped London live readings (v0.1.2592: carbon intensity, Thames at Richmond). Homepage round 5.3 awaits Dinis's verdict. The showreel draft goes on the home at Dinis's word (03:41); account B's fix is in the outbox.
 
+- **06:37 UTC wake:** waves and Vicky's team unchanged; no refreshed agent moved since 03:50 (all wait on Dinis's lines). London for Dinis's meetings: conductor's link list sent 06:33 (all links 200, site v0.1.2592); morning feed read released 06:37 (News__Data 49f5bb4, no gaps; TfL and Open-Meteo read but held).
+
 ## Waits on Dinis
 
 - Turn cl-6.rights' wake back on: trig_01JDRVAhQjG7FvLbaetH38UH (governance). The permission check refused it in both maestro sessions.
