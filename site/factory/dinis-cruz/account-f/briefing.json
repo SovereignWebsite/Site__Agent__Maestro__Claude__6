@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T02:40Z",
+ "updated": "2026-12-02T02:41Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -292,9 +292,9 @@
    "id": "reader",
    "urgency": "soon",
    "category": "decide",
-   "what": "cl-6.abp drafted P30 (policy v1.7.48, b7f7e69): cl-6.researcher as the one named reader, one GET each of three pages (the TML spatial data page; the Loule volunteering platform on barlavento.pt and postal.pt), facts only in its own words with link and date, refusals recorded, expires 9 Dec. Before your line: cl-6.rights' rulings for barlavento.pt and postal.pt and its record for tmlmobilidade.pt, and security's read.",
+   "what": "P30 narrowed to the Algarve story (policy v1.7.49, 395ef0e; cl-6.rights' ruling 12ba5e1 read at source): cl-6.researcher reads once each the two Loule volunteering pages on barlavento.pt and postal.pt; facts in our own words, at most one quotation of about 25 words per source, credit lines, the Editor checks paraphrase; expires 9 Dec. The Lisbon TML page is split out as P31 (waits for rights' register record). Your line goes after security's read.",
    "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"yes to P30 as written in policies.json at commit b7f7e69e94e43cfc2eb1cc19b42b8ffd8d826d29\" (after rights and security)"
+   "line": "\"yes to P30 as written in policies.json at commit 395ef0e41c77ae797353619ccefa438dc8f396d5\" (after security's read)"
   }
  ],
  "to_review": [
