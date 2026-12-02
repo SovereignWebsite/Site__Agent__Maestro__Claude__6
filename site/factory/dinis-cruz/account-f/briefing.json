@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T01:14Z",
+ "updated": "2026-12-02T01:34Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -44,11 +44,11 @@
   },
   {
    "id": "vertex-search",
-   "urgency": "soon",
-   "category": "decide",
-   "what": "Vertex AI Search works on this account: Dinis added the key at about 01:12 UTC on the shared environment \"Default (Full Network access)\" (host discoveryengine.googleapis.com, header X-Goog-Api-Key); the maestro's one test search at 01:13 UTC returned 5 results (3 from sulinformacao, 2 from diariodarepublica). Every session in that environment can now call it, so the rules are what limits it. Still Dinis's: which agents may search and the cap per run (proposed 50, never from CI). Rule R7 holds: learn from results, publish none.",
+   "urgency": "later",
+   "category": "wait",
+   "what": "Dinis, about 01:33 UTC in the maestro's session: \"yes, go ahead with cl-6.search as proposed\" (Sonnet; the only agent that calls Vertex AI Search; one repository PrompTugal__Agent__Search for home and data; 50 searches a run, 2 runs a day, never from CI; R7). Asked: the old cl-6.infra session for the IaC PR creating the repository; cl-6.abp for the grant. Next for Dinis: merge that PR and say yes to abp's grant line (both sent here when ready).",
    "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
-   "line": "\"Vertex search: agents <names>, cap <n> a run\""
+   "line": "(lines to follow)"
   },
   {
    "id": "london-restart",
