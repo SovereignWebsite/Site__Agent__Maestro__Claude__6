@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T01:10Z",
+ "updated": "2026-12-02T01:14Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -46,9 +46,9 @@
    "id": "vertex-search",
    "urgency": "soon",
    "category": "decide",
-   "what": "Vertex AI Search for this account (guidance from videos.b@, notes/2026-12-02-vertex-ai-search-shared-access.md). Yours: (1) make a second key in promptugal-news-apis-billing, restricted to the Discovery Engine API, named for account 6; (2) say which agents may search, and the cap per run (proposed 50, never from CI); (3) say where the key lives: a separate environment for the searching agents only (the maestro's proposal), not the shared one all ~40 PrompTugal sessions use. Then the maestro asks for the key through the secure form for host discoveryengine.googleapis.com, header X-Goog-Api-Key. Rule R7 holds: learn from results, publish none.",
+   "what": "Vertex AI Search works on this account: Dinis added the key at about 01:12 UTC on the shared environment \"Default (Full Network access)\" (host discoveryengine.googleapis.com, header X-Goog-Api-Key); the maestro's one test search at 01:13 UTC returned 5 results (3 from sulinformacao, 2 from diariodarepublica). Every session in that environment can now call it, so the rules are what limits it. Still Dinis's: which agents may search and the cap per run (proposed 50, never from CI). Rule R7 holds: learn from results, publish none.",
    "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
-   "line": "\"Vertex search: agents <names>, cap <n> a run, separate environment\""
+   "line": "\"Vertex search: agents <names>, cap <n> a run\""
   },
   {
    "id": "london-restart",

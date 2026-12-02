@@ -14,6 +14,8 @@
 - Waiting: the seven P26 successors (infra, data, weather, civic, library, cyber, live) stopped at their first add_repo; Dinis approves in each. Their old sessions stay live with their wakes until then; old cl-6.data's stash copy is pushed (1f59e82).
 - 00:36 UTC wake: waves unchanged (all with key and area); Vicky's team: no new work since 1 Dec 16:02.
 
+- 01:12 UTC: RSS route sent to place.loule, place.faro and place.lisboa at Dinis's word (feeds from the papers' own sites, title, link, date and source only, 7-day latest list; nothing to the site until P11c). Vertex AI Search key added by Dinis on the shared environment; one test search passed at 01:13 UTC. Guidance: notes/2026-12-02-vertex-ai-search-shared-access.md.
+
 ## Waits on Dinis (exact lines on the briefing page)
 
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).
