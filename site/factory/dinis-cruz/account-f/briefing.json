@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T00:00Z",
+ "updated": "2026-12-02T00:01Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -17,6 +17,14 @@
    "what": "The seven P26 successors are started but stopped at their first step: adding their one repository (push) needs your yes in each session (the permission check refused it, and security says a relayed word is not yours). In each session below, approve the add_repo or say: \"yes, add_repo for your one P26 repository\". infra: https://claude.ai/code/session_016CrbJHySdK4GpnWfqraRCs; data: https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf; weather: https://claude.ai/code/session_016CrbJKsegVvrJZmjp8PZAo; civic: https://claude.ai/code/session_016CrbJLFjyG9SFuN6iBkNm6; library: https://claude.ai/code/session_016CrbJLchHc3pZTHYudmg4D; cyber: https://claude.ai/code/session_016CrbJKJWNfj1J68d46muMT; live: https://claude.ai/code/session_016CrbJLEL95wbzcGXGLSJos. data is the most urgent (the conductor's 06:30 UTC London read).",
    "where": "https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf",
    "line": "\"yes, add_repo for your one P26 repository\" (in each of the seven sessions)"
+  },
+  {
+   "id": "places-sync",
+   "urgency": "now",
+   "category": "decide",
+   "what": "Recent local news on the site, starting with Loule, Faro and Lisboa. Step 1 is yours: the P11c grant (sync of place data to the site; record 2026-11-26__abp-p11-c covers all places) lapsed on 30 Nov; this line reinstates it unchanged until 28 Dec. Then: each place's key pinned in newsroom/tools/place-signers.json (abp sends you that line once the fingerprints exist), cl-6.dev's place-to-key patch through security, and each place's entry in data/by-place/places.json. Regions: merge IaC #45 so the region leads can start.",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
+   "line": "\"yes to p11c-extend as written in decisions questions.json at 140fa30cfac858bb659a8babe1eb7a716a6a98ae\""
   },
   {
    "id": "london-restart",
