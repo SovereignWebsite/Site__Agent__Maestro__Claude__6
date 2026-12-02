@@ -30,9 +30,9 @@
    "id": "successor-keys",
    "urgency": "today",
    "category": "approve",
-   "what": "Two refreshed agents cannot get their new key published: the permission checks refused the old session committing it, the new session publishing it itself, and the maestro relaying it, as a change to who may sign. cl-6.designer (session_016CrbJJxnxjLMxgz52ZDmde; old session archived) and cl-6.place.faro (session_016CrbJJ2nYoqRUkZsbp7Gah; old session session_016CrbJL47y97pABEuT8LvN8 still open). cl-6.security has both fingerprints to verify.",
+   "what": "Three refreshed agents cannot get their new key published: permission checks refused every route (old session committing it, new session publishing it, maestro relaying it) as a change to who may sign. cl-6.designer (session_016CrbJJxnxjLMxgz52ZDmde; old archived), cl-6.place.faro (session_016CrbJJ2nYoqRUkZsbp7Gah; old session_016CrbJL47y97pABEuT8LvN8 open), cl-6.curator (new session_016CrbJJjXWM1qPZAH81ZrAz; old session_016CrbJLsMrLvFQSaXufU7Xs holds the prepared edits uncommitted; its pin in newsroom/tools/home-key-pins.json is cl-6.security's to change). cl-6.security verifies each.",
    "where": "https://claude.ai/code/session_016CrbJJxnxjLMxgz52ZDmde",
-   "line": "In each of the two sessions: \"yes, publish your own key in your own signed commit, old entry superseded; security verifies\""
+   "line": "In the old curator session and the new designer and faro sessions: \"yes, commit the successor's key (or publish your own), old entry superseded; security verifies\""
   },
   {
    "id": "robots-reads",
