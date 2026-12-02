@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T00:20Z",
+ "updated": "2026-12-02T00:21Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -30,7 +30,7 @@
    "id": "p27-website-keys",
    "urgency": "later",
    "category": "approve",
-   "what": "P27 is in force (your yes in abp's session; policy v1.7.40). Five of the six successors were told at 00:19 UTC (correspondent, checker, ontologist, synthetic, observability). The message to backup (session_016CrbJNUYx6YHF2yed4teVT) was refused by this session's permission check, so it has not been told: tell it in its session, or allow the maestro to message it. Each may need your approval of its one add_repo in its own session.",
+   "what": "P27 is in force (your yes in abp's session; policy v1.7.40). Five of the six successors were told at 00:19 UTC (correspondent, checker, ontologist, synthetic, observability). The message to backup (session_016CrbJNUYx6YHF2yed4teVT) was refused by this session's permission check, so it has not been told: tell it in its session, or allow the maestro to message it. Each may need your approval of its one add_repo in its own session. 00:20 UTC: correspondent's add_repo was refused by its permission check (approve it in https://claude.ai/code/session_016CrbJNZdJWYa56WquGDySr); expect the same for the others.",
    "where": "https://claude.ai/code/session_016CrbJNUYx6YHF2yed4teVT",
    "line": "(in backup's session) \"P27 is in force: publish your own key entry in the website as abp's P27 allows\""
   },
