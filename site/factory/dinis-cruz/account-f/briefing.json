@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T01:42Z",
+ "updated": "2026-12-02T02:03Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -28,11 +28,19 @@
   },
   {
    "id": "region-leads",
+   "urgency": "later",
+   "category": "wait",
+   "what": "Start record 2026-12-02__region-leads-algarve-lvt-start in force (2864300; Dinis's words event 076afc36). Waiting on cl-6.abp to move both roles from draft; then the maestro starts cl-6.algarve and cl-6.lvt and their wakes.",
+   "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
+   "line": "(nothing more needed from Dinis)"
+  },
+  {
+   "id": "editor-wake",
    "urgency": "soon",
    "category": "decide",
-   "what": "IaC #45 to #47 merged (infra, at your word): the six places cells exist, sites held. To start the first two region leads, say it in the maestro's session (then cl-6.decisions records it and abp writes the grants): cl-6.algarve (PrompTugal/AgileCell__Places__Algarve; Loule and Faro report to it) and cl-6.lvt (PrompTugal/AgileCell__Places__Lisboa-e-Vale-do-Tejo; Lisboa reports to it), Sonnet, own cell repository only, waking twice a day after the place wakes. Also: IaC #48 creates PrompTugal__Agent__Search (with security; you merge or tell infra).",
+   "what": "cl-6.editor (the Editor) started at 02:01 UTC, Opus: https://claude.ai/code/session_016CrbJMggC4y2hshcvCKav4. It has no wake yet. Proposed: twice a day at 07:15 and 18:15 Lisbon, before the journalist.",
    "where": "https://claude.ai/code/session_016CrbJMLp6D3PQ3WZ2wNftL",
-   "line": "\"yes, start cl-6.algarve and cl-6.lvt as Sonnet leads of the Algarve and Lisboa e Vale do Tejo places cells, each with its own cell repository only, waking twice a day\""
+   "line": "\"yes, the Editor wakes at 07:15 and 18:15 Lisbon\""
   },
   {
    "id": "p27-website-keys",
