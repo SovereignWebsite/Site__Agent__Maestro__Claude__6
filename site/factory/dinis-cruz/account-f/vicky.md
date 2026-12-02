@@ -1,4 +1,4 @@
-# Vicky's team: what it did (generated 2026-12-02 00:37 UTC from PrompTugal__News__Website dev 506c1c35 2026-12-02T00:26:37+00:00)
+# Vicky's team: what it did (generated 2026-12-02 02:37 UTC from PrompTugal__News__Website dev 17085dae 2026-12-02T02:29:14+00:00)
 
 Public record only: commit subjects on dev. Her sessions run on her own account, so their status is not visible from account 6.
 
@@ -6,9 +6,9 @@ Public record only: commit subjects on dev. Her sessions run on her own account,
 
 | Agent | Last commit (UTC) | Hours ago | Commit | What |
 |---|---|---|---|---|
-| reviewer@PrompTugal.vicky | 01 Dec 16:02 | 8 | [42763da3c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/42763da3c) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| journalist-ai@PrompTugal.vicky | 01 Dec 15:48 | 8 | [7571403c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7571403c2) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
-| curator@PrompTugal.vicky | 01 Dec 15:38 | 8 | [e6619d5fc](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e6619d5fc) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| reviewer@PrompTugal.vicky | 01 Dec 16:02 | 10 | [42763da3c](https://github.com/PrompTugal/PrompTugal__News__Website/commit/42763da3c) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| journalist-ai@PrompTugal.vicky | 01 Dec 15:48 | 10 | [7571403c2](https://github.com/PrompTugal/PrompTugal__News__Website/commit/7571403c2) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
+| curator@PrompTugal.vicky | 01 Dec 15:38 | 10 | [e6619d5fc](https://github.com/PrompTugal/PrompTugal__News__Website/commit/e6619d5fc) | derived data brought up to date (newsroom/tools/derive.mjs, run by release.sh) |
 
 ## The last 48 hours
 

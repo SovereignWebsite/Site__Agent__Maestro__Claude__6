@@ -22,6 +22,8 @@
 
 - 02:06 UTC: cl-6.abp ruling: the places' feed reads were outside their grants (my brief); stopped until P29 (hosts) is in force; places send exact feed lists, rights rules on terms. Lesson: check a role's network grant before briefing it to read a new host. IaC #48 merged (PrompTugal__Agent__Search exists).
 
+- 02:36 UTC wake: waves unchanged; Vicky's team: nothing new since 1 Dec 16:02. New: the Editor, cl-6.algarve and cl-6.lvt running; places stopped on feeds until P29 (Faro's draft at 8776962); rights ruled on Lisbon feeds and the TML page; a reader for article pages asked of abp; Dinis approved the journalist's website add_repo (in the Editor's session, 02:24 UTC).
+
 ## Waits on Dinis (exact lines on the briefing page)
 
 - Merge PrompTugal__IaC #45 (places cells) and #46 (admin site): both passed security (e68cd9a). The old session also named #47 (not yet checked here).
