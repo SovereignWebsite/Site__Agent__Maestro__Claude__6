@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-01T23:51Z",
+ "updated": "2026-12-02T00:00Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -11,12 +11,12 @@
  },
  "waiting_on_dinis": [
   {
-   "id": "multi-repo-rotation",
-   "urgency": "soon",
-   "category": "decide",
-   "what": "cl-6.abp drafted P26 (PrompTugal policies.json v1.7.37, commit bf3e37d): one add_repo with push, as the first action of a fresh successor, for seven roles' named second repository only: library, cyber, data, live, civic, weather (their News__ repositories) and infra (PrompTugal__IaC). Expires 8 Dec. cl-6.security reads it first. Not covered: synthetic, ontologist, correspondent, checker, backup, observability (their second repository is the website, read by public clone; they can rotate today) and cl-6.places (P23, a separate decision).",
-   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW",
-   "line": "\"yes to P26 as written in policies.json at commit bf3e37dfe8ce3cb657b41abc3e560be8977308b4\""
+   "id": "p26-attach",
+   "urgency": "now",
+   "category": "approve",
+   "what": "The seven P26 successors are started but stopped at their first step: adding their one repository (push) needs your yes in each session (the permission check refused it, and security says a relayed word is not yours). In each session below, approve the add_repo or say: \"yes, add_repo for your one P26 repository\". infra: https://claude.ai/code/session_016CrbJHySdK4GpnWfqraRCs; data: https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf; weather: https://claude.ai/code/session_016CrbJKsegVvrJZmjp8PZAo; civic: https://claude.ai/code/session_016CrbJLFjyG9SFuN6iBkNm6; library: https://claude.ai/code/session_016CrbJLchHc3pZTHYudmg4D; cyber: https://claude.ai/code/session_016CrbJKJWNfj1J68d46muMT; live: https://claude.ai/code/session_016CrbJLEL95wbzcGXGLSJos. data is the most urgent (the conductor's 06:30 UTC London read).",
+   "where": "https://claude.ai/code/session_016CrbJKtrcMMUcudUmuT2Hf",
+   "line": "\"yes, add_repo for your one P26 repository\" (in each of the seven sessions)"
   },
   {
    "id": "london-restart",
