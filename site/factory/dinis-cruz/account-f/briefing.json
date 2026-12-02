@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T12:58Z",
+ "updated": "2026-12-02T13:02Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,15 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
+  {
+   "id": "visits-visibility",
+   "urgency": "now",
+   "category": "unblock",
+   "what": "Site visits are not being read. cl-6.observability@PrompTugal.dinis holds the role (your 1 Dec decision, record 638e87c) but has never drained: it holds none of the drain credentials (sealed copies are with you; the older account A session session_018yvwtNX1LDpfgHYSUMvVnv may still drain, its last website commit 30 Nov 13:54Z). Last drain on its record: 17 Nov. Its current session is stopped at its add_repo for the website (since 00:20 UTC) and its wake trig_01E7vLmUeBJyAXDBiPYM6B1M is paused. So reader counts, votes, per-place stats and the report page https://promptugal.news/newsroom/observability/ are stale. cl-6.telemetry measures agent cost, not visits.",
+   "where": "https://claude.ai/code/session_016CrbJLiX2ghArnoFcxXyc1",
+   "line": "(1) in cl-6.observability's session: approve its add_repo, or \"yes, add_repo for the website\"; (2) reseal the drain credentials to cl-6.observability (you hold the sealed copies), and stop account A's drain session_018yvwtNX1LDpfgHYSUMvVnv so only one session drains; (3) here: \"yes, turn on cl-6.observability's wake\"",
+   "since": "2026-12-02T13:02Z"
+  },
   {
    "id": "home-design",
    "urgency": "now",
