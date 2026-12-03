@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:42Z",
+ "updated": "2026-12-03T01:56Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1138,6 +1138,33 @@
     "session_016CrbJNfPpkijB4Czf4L2DD",
     "session_016CrbJLchHc3pZTHYudmg4D"
    ]
+  },
+  {
+   "name": "cl-6.knowledge@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLaTbduPtBP2sqP1aC",
+   "does": "knowledge cell lead",
+   "home": "AgileCell__Sites__PrompTugal-Knowledge",
+   "started": "2026-12-03T01:55Z",
+   "started_by": "cl-6.maestro@dinis under record knowledge-cell-start (Dinis 01:48:01Z)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.knowledge.designer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJN4RduSWexBTHDJpaS",
+   "does": "knowledge designer",
+   "home": "AgileCell__Sites__PrompTugal-Knowledge",
+   "started": "2026-12-03T01:55Z",
+   "started_by": "cl-6.maestro@dinis under record knowledge-cell-start (Dinis 01:48:01Z)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.knowledge.dev@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMJ1fxLdaGaNT4RPqe",
+   "does": "knowledge builder",
+   "home": "AgileCell__Sites__PrompTugal-Knowledge",
+   "started": "2026-12-03T01:55Z",
+   "started_by": "cl-6.maestro@dinis under record knowledge-cell-start (Dinis 01:48:01Z)",
+   "model": "opus"
   }
  ],
  "maestro_sessions": [
