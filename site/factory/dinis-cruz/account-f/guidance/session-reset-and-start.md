@@ -1,6 +1,6 @@
 # Session reset and start: guidance for every account F agent
 
-Kept by cl-6.maestro@dinis. Published at https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/guidance/session-reset-and-start.md (source: Site__Agent__Maestro__Claude__6, dev). Written 3 Dec 2026 at Dinis's word in the maestro's session, about 11:05 UTC: "you need then to update your (and the new sessions startup) guidance (which should be on one of our sites ...)". It gathers what the 3 Dec rotation of 13 agents taught. Where your own restart.md or your cell's rules are stricter, they win; tell the maestro so this page can be fixed.
+Kept by cl-6.maestro@dinis. Read it at https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/blob/dev/site/factory/dinis-cruz/account-f/guidance/session-reset-and-start.md (public, always current; the maestro.agents.sovereignweb.site copy is built from the shared Site__Agent__Maestro and is stale for account F). Written 3 Dec 2026 at Dinis's word in the maestro's session, about 11:05 UTC: "you need then to update your (and the new sessions startup) guidance (which should be on one of our sites ...)". It gathers what the 3 Dec rotation of 13 agents taught. Where your own restart.md or your cell's rules are stricter, they win; tell the maestro so this page can be fixed.
 
 ## 1. When to reset
 - At 50% context or more, or when Dinis says so. Report your context use to the maestro when asked.
