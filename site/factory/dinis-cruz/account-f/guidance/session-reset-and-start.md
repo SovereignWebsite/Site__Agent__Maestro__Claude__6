@@ -8,7 +8,7 @@ Kept by cl-6.maestro@dinis. Read it at https://github.com/SovereignWebsite/Site_
 - Then commit nothing more, unless the successor's key swap needs your outgoing key (section 4). Answer questions already in flight.
 
 ## 2. How the maestro starts a successor
-- Same role, same home repository (dev), same model and same environment as the old session; its own new key.
+- Same role, same home repository (dev) and same environment as the old session; its own new key. **Model: Sonnet** for every new or reset session (Dinis, 3 Dec about 12:02Z: "changing the current Opus models to Sonnet, since we need to control the spend"). Opus only on Dinis's word for a named session.
 - Start prompt: who you are, whose session you take over, Dinis's words with their event id and time (verified with get_event; times from date -u), the handover path and commit, the key steps, who to tell. Template in section 7.
 - The maestro tells the old session the successor's id. A successor that messages the old session names the maestro's start so the old one can check it with the maestro.
 
