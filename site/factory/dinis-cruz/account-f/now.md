@@ -2,6 +2,8 @@
 
 Eleventh session (https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP, Sonnet) took over from the tenth at Dinis's word there (12:05Z). Key sha256:e0467879d5021a7c (d428ade; the tenth's 083bf77ef9988ebf superseded). Heartbeat trig_01X15o3MbHJyHndmzY9Nh1Jt (36 */4); old trig_013KD2DWdKUtHANTCEbSi1mQ to be disabled by the tenth. Open items and what waits on Dinis: [sessions/2026-12-03-tenth/handover.md](sessions/2026-12-03-tenth/handover.md) with its 12:06Z update. Newly relayed: cl-6.sources' 11 commits (699aba3..e316f6f) landed before its seed and squad keys; its proposal is a dev reset to 699aba3 (waits on security's advice, then Dinis).
 
+Update 12:08Z: tenth archived itself (last commit 0de7f76, guidance 1a: outgoing session retitles itself first). Its heartbeat trig_013KD2DWdKUtHANTCEbSi1mQ could not be disabled (permission check): waits on Dinis. Security's advice on Sources (2f087a7): reset Sources dev to 699aba3 on Dinis's own line in cl-6.sources' session, then key, seed and squad commits, then replay the 11 commits unchanged. cl-6.cyber: P73 works, but NCSC news listing 301-redirects to https://www.ncsc.gov.uk/section/keep-up-to-date and robots.txt is 404; it asked abp and london for a corrected address. Decisions recorded my start (records/2026-12-03__maestro-eleventh-session.json).
+
 # cl-6.maestro, now (3 Dec 2026, 10:48 UTC)
 
 Mode: real time. Session https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1 (tenth), taking over from session_016CrbJMSzAa1985cd4uAnq7 at Dinis's word there, 10:45:59 UTC (event 5ccbe303): "please trigger the session resets (yours and other agents that are at high usage)". Handover: [sessions/2026-12-03-ninth/handover.md](sessions/2026-12-03-ninth/handover.md).
