@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T12:10Z",
+ "updated": "2026-12-03T12:45Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -13,6 +13,110 @@
    "started_by": "the tenth session at Dinis's word there (12:05Z: \"let's continue on a new session for you\")",
    "model": "sonnet",
    "replaces": "session_016CrbJM3hT3m6mFttzyj9V1 (handover sessions/2026-12-03-tenth/handover.md, 38e1559)"
+  },
+  {
+   "name": "cl-6.website@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKRU5wqBrm7tk5Rkkd",
+   "does": "website lead (3 Dec rotation)",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.cyber@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNBhSPBgzoVUbFCASU",
+   "does": "London cyber feed reader",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.editor@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNbuUZZbhasEjY94H6",
+   "does": "editor (third session)",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.security@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNg1XgTNMAitqrwF7p",
+   "does": "security",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.sources@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMdLGQqFXceLRcq66z",
+   "does": "sources lead",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.collection@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLZejxx7GjiUctHBtr",
+   "does": "collection",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.reader@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLNsbWUJ33ENLCCZcq",
+   "does": "reader",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.infra@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJN5mzzdoq8UwEEtW16",
+   "does": "infra",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.vault@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMrTJZkw1QL3JafqyP",
+   "does": "vault",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.homepage@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLfLJ3ki1qjwkD7KFR",
+   "does": "homepage",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.abp@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK",
+   "does": "abp",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.rights@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLqqKWfu7SqLs2AkRd",
+   "does": "rights",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
+  },
+  {
+   "name": "cl-6.decisions@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJrtksvQEMgWN86g4X",
+   "does": "decisions",
+   "started": "2026-12-03",
+   "started_by": "cl-6.maestro@dinis, rotation of 3 Dec (sessions/2026-12-03-rotation.md)",
+   "model": "sonnet or as listed there"
   },
   {
    "name": "cl-6.site@PrompTugal.dinis",
