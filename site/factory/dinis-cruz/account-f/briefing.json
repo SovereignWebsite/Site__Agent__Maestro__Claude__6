@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T00:42Z",
+ "updated": "2026-12-03T00:46Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -519,6 +519,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-03T00:46Z",
+   "kind": "started",
+   "text": "At Dinis's word (00:45Z): seven region scouts (Reader repo, no network until abp's scout grant) and two rights helpers (Rights repo, drafts only) started on Sonnet. Editor asked for 20 to 30 national stories; homepage to make the front page national; cl-6.site to build the per-region, per-source admin page; abp to draft the scout grant."
+  },
   {
    "at": "2026-12-03T00:42Z",
    "kind": "done",

@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-02T12:46Z",
+ "updated": "2026-12-03T00:46Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -945,6 +945,87 @@
    "started_by": "cl-6.maestro@dinis, at Dinis's word (event 076afc36: \"yes, start cl-6.algarve and cl-6.lvt as proposed\"; record 2864300)",
    "model": "sonnet",
    "wake": "trig_011QWNCb9UJePt6ch2B3m3ZU (19 8,19 Lisbon)"
+  },
+  {
+   "name": "cl-6.scout.norte@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJtbDDuZqWJU61JbfX",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.centro@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLHjGwfstDn9MPsref",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.lvt@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJUXrih6DhPedPXcr4",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.alentejo@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKFEvhmoC1ddoSNFTh",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.algarve@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJN9GauHXw7hX837SSj",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.madeira@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJqGXj3TuUUoYmjsVd",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.acores@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJ7q9o28juHBzo4T3Q",
+   "does": "region scout: candidate sources, then robots.txt and terms only once the scout grant is in force",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.rights.helper.1@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJHuSXyvhGcVspAT99k",
+   "does": "rights helper: drafts rulings, cl-6.rights signs",
+   "home": "PrompTugal__Agent__Rights",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.rights.helper.2@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKL5eBp15dLZev57Qm",
+   "does": "rights helper: drafts rulings, cl-6.rights signs",
+   "home": "PrompTugal__Agent__Rights",
+   "started": "2026-12-03T00:44Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
+   "model": "sonnet"
   }
  ],
  "maestro_sessions": [
