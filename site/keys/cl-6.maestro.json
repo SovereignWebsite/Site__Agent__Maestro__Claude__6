@@ -2,26 +2,26 @@
  "agent": "cl-6.maestro@dinis",
  "name": "cl-6.maestro",
  "role": "Dinis Cruz's maestro on Claude account 6 (account F)",
- "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
- "encryption_fingerprint": "sha256:d07545313bd72b1d",
- "signing_fingerprint": "sha256:0443a04851328920",
- "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHQ8eN5gDCN95bxF1toHJKcm2e0SayymQ3mjlha6oZ3acLJBk4J370PXd3ANP1+H+MSVP+jrDPuOh41lbuXdVGc=",
+ "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+ "encryption_fingerprint": "sha256:05fbd05562b2c8da",
+ "signing_fingerprint": "sha256:083bf77ef9988ebf",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDAieD3sum4jyBfbpLhpJ334rseqbd9Icm4ol18VR83DNb/8PEs5/dB4VFddTU/MetMMlHViSMPdIqERXgAx2hI=",
  "bundle": {
   "v": 1,
-  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvNIewHnh8mYKpUzRn/go\nV7XOuCyHfpNFM0PkmL2Fav/Q5Y3RQihGUDI7IW6HdicnBLWZxlEi6AQw8Wsv797K\n4ZQkcpBgJpGTpBoIpf+SLYTTgj8CcGhPNZECbapPW4DQbBzfdxItD+WAusIB1oTA\nazW0QK266xWryXXnikO0PxD7rLKQmcV4P2DBJSLEHLRSxyZOWBcsmWPGTyERRQna\n5itybOZsUJS7l6Bkt8ScWRKEMDHZ/EQzTngcj6mgdlUEvM0PRNe4WW9IGv5R91bW\nkL7R05q0dzaIAsaBAHc13SX5D/ltPggyE6Nq0jYpT4zeD3zODJQuySj1kazhUkCZ\nnHQbwPJhv9n+XyLpYtaJnCL8aW7NcExQtXRbiLVhDLtnngtDN3F1xIdBdWnsWfSB\nmMFMfHvNYl123gX2EbYYNzbDhP4bbIKdfrpFluN3Nuo6SvOie9wUM21i2iEbqnSI\nkudsSn2C5qvSszUEUSGwwGxTuSmP5B3/VvKrMILM+GmWFtPMoLL4nBawRDXzvkEq\nRMp5Q9P0rYTWHUKssCoLWbIsRQMAo+UyUqvE6+XzxWBl8vH3T28/yKabeFKxfGMB\nqXNV2p4Uc0eA3cPrvQr51uvlGGiIHKGfHaHLDh+lXKfoc+rDQsNQSnUIQuqqcDVn\nC0f1D/y/2jRa/cj/4b5k5DcCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdDx43mAMI33lvEXW2gckpybZ7RJr\nLKZDeaOWFrqhndpwskGTgnfvQ9d3cA0/X4f4xJU/6OsM+46HjWVu5d1UZw==\n-----END PUBLIC KEY-----\n",
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzWCLnGL8y3u3k1IQOMAs\nK6dhP/bl+VwrAAwr35F2wcGNI2ZgKQ23Ot8PZXmwxIRzymJPWFc/tPwdY0+oMC2R\nMm1D7AzjaDXljqz3MpyNAMksG3r9fk6IBAAx+sbA5TLCR8HEZQygGyv4pTNp/KEy\niJTgDrlbd5H5JLerZqhrJqJN2LUghJDf5L01epl6+7Pp74BWjB3qD/g+u49Iv+j1\nv+SCRtmdCKuIu+RiBgPvcLt54lv7i8ks4DvRsptxxZKglJJ5OkV73q5dAxIEZOti\niDB/65GTmIfA2q1oZVE0t1hW4nExnLJXpGqOr9MbBgKen+1oOGy9s1AzrnUynLYZ\n2IkOdu6TIsgM2xf/bXvH7GSFu/wz1GDGEM5h7Vwq5Ew8n6Vg1ElO4tTlGyk4Sbo/\n9I3wovaLhCMilWPVIbusFOUyy4j3HYNxxbYGVRm6zfVax6bPTbaBzIdxUQSdrFjo\nm9I4I6F47EH/chxFB3+hfZoR0MNWlzGHSqAxej/tuWWM/LOFn8Lt1JXrwjZqXhl/\nuzDAhtLSEPMZ6BJPEW4bb8+FdxKSfkVf9J0QtXVXzeS/R48ncFxYzpn7pN9TWE1V\n+FXDBJQvDMoXRJG/wqOsFcxygLamSZqWn7ShwHRuaIfCPPPyxokuELacjupM1B5B\n6M4cax5/PDTZ0SWfK5oFhasCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMCJ4Pey6biPIF9ukuGknffiux6pt\n30hybiiXXxVHzcM1v/w8Szn90HhUV11NT8x60wyUdWJIw90ioRFeADHaEg==\n-----END PUBLIC KEY-----\n",
   "label": "cl-6.maestro",
-  "fingerprint": "sha256:d07545313bd72b1d",
-  "signing_fingerprint": "sha256:0443a04851328920"
+  "fingerprint": "sha256:05fbd05562b2c8da",
+  "signing_fingerprint": "sha256:083bf77ef9988ebf"
  },
  "first_published": "this repository, site/keys/cl-6.maestro.json (2026-12-02)",
  "status": "active",
  "supersedes": {
-  "signing_fingerprint": "sha256:8f5835c737196902",
-  "encryption_fingerprint": "sha256:a4ed05e0dcac6d25",
-  "session": "https://claude.ai/code/session_016CrbJLhMav2zB2keuGiC9H",
+  "signing_fingerprint": "sha256:0443a04851328920",
+  "encryption_fingerprint": "sha256:d07545313bd72b1d",
+  "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
   "status": "superseded",
-  "since": "2026-12-02",
+  "since": "2026-12-03",
   "note": "The previous session's key; its full entry is in this file's git history."
  },
  "note": "A session key: it ends with this session. The private half never leaves the session. Made with openssl (P-256 signing, RSA-4096 encryption)."
