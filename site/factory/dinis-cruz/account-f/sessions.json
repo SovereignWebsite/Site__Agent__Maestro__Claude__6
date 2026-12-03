@@ -680,7 +680,7 @@
   },
   {
    "name": "cl-6.security@dinis",
-   "session": "https://claude.ai/code/session_016CrbJJS2JEBgcWYnXZQGrE",
+   "session": "https://claude.ai/code/session_016CrbJJxnyWxSU86wM2iura",
    "does": "security twin: underwrites every decision; shared Site__Agent__Security",
    "started": "2026-11-25T23:15Z",
    "model": "opus"
