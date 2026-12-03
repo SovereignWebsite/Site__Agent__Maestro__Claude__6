@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:25Z",
+ "updated": "2026-12-03T01:26Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1052,6 +1052,42 @@
    "home": "PrompTugal__News__Website (new)",
    "started": "2026-12-03T01:23Z",
    "started_by": "cl-6.maestro@dinis at Dinis ~01:22Z in the maestro's session: \"yes, I name the squads as written, start them on Opus\"",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.newsroom@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2",
+   "does": "newsroom (back office) cell lead",
+   "home": "PrompTugal__News__Newsroom",
+   "started": "2026-12-03T01:25Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.newsroom.designer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKybs44VJGvMcK35FT",
+   "does": "newsroom designer",
+   "home": "PrompTugal__News__Newsroom",
+   "started": "2026-12-03T01:25Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.newsroom.dev@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKu2n6ZS5sYMThXRgi",
+   "does": "newsroom builder",
+   "home": "PrompTugal__News__Newsroom",
+   "started": "2026-12-03T01:25Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.collection@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJjdhxiirNPsEUQsof",
+   "does": "data collection cell lead",
+   "home": "AgileCell__Data__PrompTugal-Collection",
+   "started": "2026-12-03T01:25Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
    "model": "opus"
   }
  ],
