@@ -5,13 +5,18 @@
   "account": "account-f",
   "account_id": "cl-6",
   "role": "Dinis Cruz's maestro on Claude account 6: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+  "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
   "key": "site/keys/cl-6.maestro.json",
-  "signing_fingerprint": "sha256:0443a04851328920",
-  "encryption_fingerprint": "sha256:d07545313bd72b1d",
+  "signing_fingerprint": "sha256:083bf77ef9988ebf",
+  "encryption_fingerprint": "sha256:05fbd05562b2c8da",
   "state": "working",
-  "focus": "PrompTugal on F, sourced local news mode: took over at Dinis's reset (2 Dec, about 11:45 UTC); carry on the batch A refresh, then batch B; keep the briefing current",
+  "focus": "PrompTugal on F, sourced local news mode: took over at Dinis's reset (3 Dec, about 08:45 UTC); agent resets in flight, briefing current",
   "waiting_on": [
+    {
+      "what": "approve this session's own 4-hourly heartbeat (create was refused by the permission check); until then the old session's trig_019NXT1SPbPdGfnz3npBesZt stays on",
+      "who": "Dinis",
+      "since": "2026-12-03T10:48Z"
+    },
     {
       "what": "batch A: five successors' keys (designer, place.faro, curator, dev, journalist) and P34 for lvt; the wakes of the finished five (algarve, place.lisboa, place.loule, correspondent, video) need his line by name",
       "who": "Dinis",
@@ -49,7 +54,7 @@
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-02T13:05Z",
+  "updated": "2026-12-03T10:48Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",

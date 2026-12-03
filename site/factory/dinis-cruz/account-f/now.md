@@ -1,4 +1,15 @@
-# cl-6.maestro, now (3 Dec 2026, 04:40 UTC)
+# cl-6.maestro, now (3 Dec 2026, 10:48 UTC)
+
+Mode: real time. Session https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1 (tenth), taking over from session_016CrbJMSzAa1985cd4uAnq7 at Dinis's word there, about 08:45 UTC: "please trigger the session resets (yours and other agents that are at high usage)". Handover: [sessions/2026-12-03-ninth/handover.md](sessions/2026-12-03-ninth/handover.md).
+
+## Takeover (10:48 UTC)
+- **Key:** signing sha256:083bf77ef9988ebf, encryption sha256:05fbd05562b2c8da (site/keys/cl-6.maestro.json, 4b458da); the old key sha256:0443a04851328920 is superseded.
+- **Heartbeat:** creating this session's own 4-hourly wake was refused by the permission check. The old session's trig_019NXT1SPbPdGfnz3npBesZt (36 */4) stays on until Dinis approves the new one here; then the old session disables it.
+- **Vault custody:** none held, none to pass on.
+- **In flight:** agent resets (each agent at 50% or more writes its handover; the maestro starts its successor). Handover paths arrive via Dinis.
+- **Waits on Dinis:** briefing.json waiting_on_dinis (P66, sources pushes, lvt.2 signing, Wikimedia note, district capitals, DNS flip, stray branch), plus the heartbeat above.
+
+## Previous session
 
 Mode: real time; heartbeat trig_019NXT1SPbPdGfnz3npBesZt every 4 hours. Session https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7 (long; handover advised, see sessions/2026-12-03-eighth/handover.md).
 
