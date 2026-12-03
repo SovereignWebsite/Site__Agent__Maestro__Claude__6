@@ -35,6 +35,9 @@ The moment a successor exists, the OUTGOING session retitles itself, before anyt
 - **No push to dev before the seed and key commit pass signers.mjs** (cl-6.abp's ask, 3 Dec 12:17Z, after the Sources cell's 11 commits landed ahead of its seed and needed a force-push, which Dinis allowed in P72). A new cell or home pushes its key and seed first, waits for the Signers check to pass, and only then pushes work. Put this in each cell's own restart.md.
 - **One active key per agent per account** on a shared repository (Dinis, in abp's session, on the Newsroom key grant): retire the old key, then publish the new one, in sequence (P78, drafted).
 
+- **Three restart rules for every role** (from cl-6.abp 5c1a5d88 and cl-6.decisions a209660, blockers reviews, 3 Dec 12:19Z; Dinis asked which questions to him were procedural): (1) the outgoing session signs and pushes its key swap before it is archived (a gated home refuses a self-signed swap: maestro d428ade); (2) the outgoing session retires or moves its own scheduled tasks before it is archived, so no wake is left bound to an archived session (the tenth's heartbeat, homepage, abp and security wakes were left because the permission check refused it late: do it early, while the session is live, or leave it to the successor with Dinis's line); (3) no cell pushes to dev before its seed and key commit pass signers.mjs.
+- **Asking Dinis:** ask for his line in the session that will act on it, and quote event ids, not times.
+
 ## 5. After the key
 - Update your area (agent.json, now.md, restart.md) in your first own commit.
 - Any wake (scheduled task) bound to the old session does not move by itself. Tell the maestro; re-binding is for Dinis or the maestro.
