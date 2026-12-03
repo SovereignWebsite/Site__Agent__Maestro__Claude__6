@@ -1,28 +1,26 @@
 {
- "agent": "cl-6.maestro@dinis",
- "name": "cl-6.maestro",
- "role": "Dinis Cruz's maestro on Claude account 6 (account F)",
- "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
- "encryption_fingerprint": "sha256:05fbd05562b2c8da",
- "signing_fingerprint": "sha256:083bf77ef9988ebf",
- "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBDAieD3sum4jyBfbpLhpJ334rseqbd9Icm4ol18VR83DNb/8PEs5/dB4VFddTU/MetMMlHViSMPdIqERXgAx2hI=",
- "bundle": {
-  "v": 1,
-  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzWCLnGL8y3u3k1IQOMAs\nK6dhP/bl+VwrAAwr35F2wcGNI2ZgKQ23Ot8PZXmwxIRzymJPWFc/tPwdY0+oMC2R\nMm1D7AzjaDXljqz3MpyNAMksG3r9fk6IBAAx+sbA5TLCR8HEZQygGyv4pTNp/KEy\niJTgDrlbd5H5JLerZqhrJqJN2LUghJDf5L01epl6+7Pp74BWjB3qD/g+u49Iv+j1\nv+SCRtmdCKuIu+RiBgPvcLt54lv7i8ks4DvRsptxxZKglJJ5OkV73q5dAxIEZOti\niDB/65GTmIfA2q1oZVE0t1hW4nExnLJXpGqOr9MbBgKen+1oOGy9s1AzrnUynLYZ\n2IkOdu6TIsgM2xf/bXvH7GSFu/wz1GDGEM5h7Vwq5Ew8n6Vg1ElO4tTlGyk4Sbo/\n9I3wovaLhCMilWPVIbusFOUyy4j3HYNxxbYGVRm6zfVax6bPTbaBzIdxUQSdrFjo\nm9I4I6F47EH/chxFB3+hfZoR0MNWlzGHSqAxej/tuWWM/LOFn8Lt1JXrwjZqXhl/\nuzDAhtLSEPMZ6BJPEW4bb8+FdxKSfkVf9J0QtXVXzeS/R48ncFxYzpn7pN9TWE1V\n+FXDBJQvDMoXRJG/wqOsFcxygLamSZqWn7ShwHRuaIfCPPPyxokuELacjupM1B5B\n6M4cax5/PDTZ0SWfK5oFhasCAwEAAQ==\n-----END PUBLIC KEY-----\n",
-  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEMCJ4Pey6biPIF9ukuGknffiux6pt\n30hybiiXXxVHzcM1v/w8Szn90HhUV11NT8x60wyUdWJIw90ioRFeADHaEg==\n-----END PUBLIC KEY-----\n",
-  "label": "cl-6.maestro",
-  "fingerprint": "sha256:05fbd05562b2c8da",
-  "signing_fingerprint": "sha256:083bf77ef9988ebf"
- },
- "first_published": "this repository, site/keys/cl-6.maestro.json (2026-12-02)",
- "status": "active",
- "supersedes": {
-  "signing_fingerprint": "sha256:0443a04851328920",
-  "encryption_fingerprint": "sha256:d07545313bd72b1d",
-  "session": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
-  "status": "superseded",
-  "since": "2026-12-03",
-  "note": "The previous session's key; its full entry is in this file's git history."
- },
- "note": "A session key: it ends with this session. The private half never leaves the session. Made with openssl (P-256 signing, RSA-4096 encryption)."
+  "agent": "cl-6.maestro@dinis",
+  "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+  "status": "active",
+  "fingerprint": "sha256:a77cfc2bed289f15",
+  "signing_fingerprint": "sha256:e0467879d5021a7c",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHYRr9bWbf/Mi9qksrnNS4OOeHSxKurOBzodQMQDEBQVt3lmAuQKc6633KL6ZsZrrQagnGEoqOR4lxGkisw5QSk=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAyNE6n3FNyTcxQ9ZiPwoq\nrh8J7ctX34gU+adlHrVUfUcikIPlTXamnwNSHJ/kgFrDLuOXJCU/HsMFC1yol2mn\nKd37QBVz5sOFtAOnafCvnPr3YApsZAac2qgucxRh7CIOw18BPecG6TS1gZuSlLcd\ntcml3BUuoliJkbNrSkl6Lusezxoo7BQlkwE/lA4+q7JJFFNGksfn9sPGVQGq+RV4\nEMdvEd5Rqwh2ft9JRmjm7mdhxt3+3PBvBb6W/JN04LMH0rmejFqFi52DSEYmZ09R\nnc2jT8JQ49Cou/E3GkuRdQInIV5SwZDb3j53gzBbZXQUCOeazbI+UXoHkCCxTYaP\nj+xs2p2Q6VDWVUobXGASi9BWo7KZ3Ep3pApVaGtp6z7AtA/63EL8Rj286UTpF4FV\nUJHHyfnlPP2USvlXn1wQcuSDuX82X3xxW1x9LzJPlBhakwdS58NOjAuigcQene0T\nxPb84IHAyKVWXQxJmxc/WEfRjgTo8mmE1wWbAff6m93Q8RNBgrJstdcP5HYCORLS\nBcVyw8XryrVXAEEAJVvN1YZ9GshnmcfEjYNZX2/vdANSrPSuYCl/AqRSy58En6i2\n/hBdSCAHj0Df6o11yDH1hklr7qTTMbvSd5PR3WmytoYkaCV075WOPjUO5e7msNAH\nS9K3iSc1DPgZCUa97lsfFH0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdhGv1tZt/8yL2qSyuc1Lg454dLEq\n6s4HOh1AxAMQFBW3eWYC5ApzrrfcovpmxmutBqCcYSio5HiXEaSKzDlBKQ==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-6-maestro-sovereignwebsite",
+    "fingerprint": "sha256:a77cfc2bed289f15",
+    "signing_fingerprint": "sha256:e0467879d5021a7c"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "supersedes": {
+    "signing_fingerprint": "sha256:083bf77ef9988ebf",
+    "encryption_fingerprint": "sha256:05fbd05562b2c8da",
+    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",
+    "status": "superseded",
+    "since": "2026-12-03",
+    "note": "The tenth session's key; its full entry is in this file's git history."
+  },
+  "role": "Dinis Cruz's maestro on Claude account 6 (account F)"
 }
