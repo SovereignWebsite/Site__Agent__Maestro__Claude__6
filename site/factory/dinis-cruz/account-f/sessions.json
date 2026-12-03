@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T00:46Z",
+ "updated": "2026-12-03T01:25Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1026,6 +1026,33 @@
    "started": "2026-12-03T00:44Z",
    "started_by": "cl-6.maestro@dinis at Dinis 00:45Z in the maestro's session: \"you can start more agents if you need. You can start more legal agents\"",
    "model": "sonnet"
+  },
+  {
+   "name": "cl-6.website@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJJowezhkQWfpYgeZ8e",
+   "does": "site cell lead",
+   "home": "PrompTugal__News__Website (new)",
+   "started": "2026-12-03T01:23Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~01:22Z in the maestro's session: \"yes, I name the squads as written, start them on Opus\"",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.website.designer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNAvoRCpkK6JH8Qqps",
+   "does": "site cell designer",
+   "home": "PrompTugal__News__Website (new)",
+   "started": "2026-12-03T01:23Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~01:22Z in the maestro's session: \"yes, I name the squads as written, start them on Opus\"",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.website.dev@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNKnbndw5U5FoF2kYE",
+   "does": "site cell builder",
+   "home": "PrompTugal__News__Website (new)",
+   "started": "2026-12-03T01:23Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~01:22Z in the maestro's session: \"yes, I name the squads as written, start them on Opus\"",
+   "model": "opus"
   }
  ],
  "maestro_sessions": [
