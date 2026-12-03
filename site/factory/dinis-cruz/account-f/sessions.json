@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T12:45Z",
+ "updated": "2026-12-03T14:21Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -13,6 +13,14 @@
    "started_by": "the tenth session at Dinis's word there (12:05Z: \"let's continue on a new session for you\")",
    "model": "opus (switched from sonnet at Dinis's word, 3 Dec 12:52Z: maestros always on Opus)",
    "replaces": "session_016CrbJM3hT3m6mFttzyj9V1 (handover sessions/2026-12-03-tenth/handover.md, 38e1559)"
+  },
+  {
+   "name": "cl-6.dev.ios@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLabYaRPavZ26FmFHv",
+   "does": "iOS developer for PrompTugal__App__iOS; first task Apple 2.5.19 rejection (remove prepaid reading-credit top-up)",
+   "started": "2026-12-03T14:20Z",
+   "started_by": "cl-6.maestro@dinis at Dinis's words (iOS conductor's and b.maestro's sessions; maestro's session ~14:18Z)",
+   "model": "sonnet"
   },
   {
    "name": "cl-6.website@PrompTugal.dinis",
