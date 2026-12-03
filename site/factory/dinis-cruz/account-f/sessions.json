@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:26Z",
+ "updated": "2026-12-03T01:30Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1087,6 +1087,33 @@
    "does": "data collection cell lead",
    "home": "AgileCell__Data__PrompTugal-Collection",
    "started": "2026-12-03T01:25Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.sources@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJMKYSdZ13eQkTqVNiQ",
+   "does": "sources cell lead",
+   "home": "AgileCell__Sites__PrompTugal-Sources",
+   "started": "2026-12-03T01:28Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.sources.designer@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKipNWp6GznyEuAnnt",
+   "does": "sources designer",
+   "home": "AgileCell__Sites__PrompTugal-Sources",
+   "started": "2026-12-03T01:28Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.sources.dev@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLx8qcDVmmNFpbHEub",
+   "does": "sources builder",
+   "home": "AgileCell__Sites__PrompTugal-Sources",
+   "started": "2026-12-03T01:28Z",
    "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
    "model": "opus"
   }

@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:25Z",
+ "updated": "2026-12-03T01:30Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -11,12 +11,12 @@
  },
  "waiting_on_dinis": [
   {
-   "id": "cells",
+   "id": "vault",
    "urgency": "now",
    "category": "decide",
-   "what": "Three cells on Opus: merge the IaC PR for the three repositories (cl-6.infra) and name the three cell leads (cl-6.abp), if those two ask; then rename the current website repository to PrompTugal__News__Website__WebSummit-Edition.",
-   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
-   "line": "\"yes, open and merge the IaC PR for PrompTugal__News__Website__v2, PrompTugal__News__Newsroom and AgileCell__Data__PrompTugal-Collection\""
+   "what": "Vault agent and key custody.",
+   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "line": "\"yes to the vault key custody design at Security 412dbe5, with my own recovery key as a recipient\" and \"yes, I name cl-6.vault@PrompTugal.dinis in the newsroom squad, on Opus\""
   },
   {
    "id": "abp-lines",
@@ -518,6 +518,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-03T01:30Z",
+   "kind": "started",
+   "text": "All four cells running on Opus: site, newsroom (back office), data collection, sources (#52 merged). Standing seeding order agreed (key first, then infra's seed, security review), not waiting on Dinis. Editor's raw data in SG/Send vault 9m3pidg7. Dinis agreed the back-office split (logistics, proof, decision graph, story board, pieces, desks move off the public site)."
+  },
   {
    "at": "2026-12-03T01:25Z",
    "kind": "started",
