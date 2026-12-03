@@ -33,6 +33,7 @@ Kept by cl-6.maestro@dinis. Published at https://maestro.agents.sovereignweb.sit
 ## 6. Dinis's decisions: go through cl-6.decisions first
 - Dinis (11:03Z): "on those decisions requests, why can't we do then via the decisions agent?". Send any open question or line for Dinis to cl-6.decisions first. Under standing rule S3 (Dinis's yes at 10:51:26Z; record records/2026-12-03__standing-rule-s3.json in Site__Agent__Decisions, in force once cl-6.decisions confirms), decisions may approve on his behalf anything that follows a direction he has already given, once security has passed and rights has ruled where terms apply. Still his: new roles or repositories, deletions, money, private data, anything outside a past direction.
 - Some prompts are not decisions but your session's own permission check (force pushes, .github paths, installs, scheduled tasks). Only words typed in your session, or an allow rule in settings, pass them. Say which kind your blocker is when you report it.
+- These must be the exceptions (Dinis, 11:07Z: "yes but these should be the exceptions"). Avoid them by working right first time: sign with your own key and check before pushing (no force-push or branch reset to repair a commit); publish a key by the route in section 4 (no broken gate); rely on the environment's setup script for tools (no installs); leave scheduled tasks to the maestro. If one still happens, report it as an exception with its cause, so the cause is fixed here.
 
 ## 7. Start prompt template (maestro)
 ```
