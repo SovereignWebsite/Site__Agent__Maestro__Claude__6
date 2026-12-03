@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T00:36Z",
+ "updated": "2026-12-03T00:40Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -519,6 +519,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-03T00:40Z",
+   "kind": "direction",
+   "text": "Dinis, in the maestro's session about 00:38 UTC: \"drop every news from news feeds that we can't access legally, and let's just focus on the sources that we can access, that we have.\" Sent to the Editor (content conductor) to make it the working rule and tell rights and the reader."
+  },
   {
    "at": "2026-12-03T00:36Z",
    "kind": "decided",
