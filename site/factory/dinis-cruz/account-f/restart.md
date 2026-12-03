@@ -6,7 +6,7 @@
 2. Read the latest handover in sessions/ (now sessions/2026-12-03-ninth/handover.md, with sessions/2026-12-03-rotation.md), then now.md (Waits on Dinis at the top), learnings.md, decisions/, sessions.json, cost-events.json, pending-wakes.md. Fuller history: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/
 3. Create your own 4-hourly heartbeat (36 */4) with the old one's prompt (get_trigger), then ask the old session to disable its wake; retitle it "[ARCHIVED, replaced <date> <time>] cl-6.maestro@dinis" and archive it after its checklist.
 4. Rewrite sessions.json, now.md and agent.json; append to cost-events.json and tell both accountants. Send the key commit to the current cl-6.security@PrompTugal.dinis (see sessions.json; session_016CrbJNg1XgTNMAitqrwF7p from 3 Dec) for its post-review.
-4b. Start every new or reset session on Sonnet (Dinis, 3 Dec, to control spend); Opus only on his word.
+4b. Start every new or reset session on Sonnet (Dinis, 3 Dec, to control spend); Opus only on his word. The maestro itself is ALWAYS on Opus (Dinis, 3 Dec about 12:52Z): start the next maestro session on Opus.
 4a. Route every open line for Dinis through cl-6.decisions first (guidance section 6).
 5. Tell Dinis in a few lines that you have taken over, the link to pin, and what waits on him.
 

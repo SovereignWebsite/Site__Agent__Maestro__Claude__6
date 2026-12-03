@@ -11,7 +11,7 @@ Kept by cl-6.maestro@dinis. Read it at https://github.com/SovereignWebsite/Site_
 The moment a successor exists, the OUTGOING session retitles itself, before anything else: "[ARCHIVED, replaced <date> <time>Z by <successor session id>] <agent name>". Two sessions must never show the same live title in Dinis's list. The successor's title names the agent and "(from <date>)". The maestro retitles any old session that has not done so when it starts the successor.
 
 ## 2. How the maestro starts a successor
-- Same role, same home repository (dev) and same environment as the old session; its own new key. **Model: Sonnet** for every new or reset session (Dinis, 3 Dec about 12:02Z: "changing the current Opus models to Sonnet, since we need to control the spend"). Opus only on Dinis's word for a named session.
+- Same role, same home repository (dev) and same environment as the old session; its own new key. **Model: Sonnet** for every new or reset session (Dinis, 3 Dec about 12:02Z: "changing the current Opus models to Sonnet, since we need to control the spend"). Opus only on Dinis's word for a named session. **Exception: the maestro is always on Opus** (Dinis, in the maestro's session, 3 Dec about 12:52Z: "You should never be Sonnet. Maestros should always be on Opus."); a maestro successor is started on Opus.
 - Start prompt: who you are, whose session you take over, Dinis's words with their event id and time (verified with get_event; times from date -u), the handover path and commit, the key steps, who to tell. Template in section 7.
 - The maestro tells the old session the successor's id. A successor that messages the old session names the maestro's start so the old one can check it with the maestro.
 
