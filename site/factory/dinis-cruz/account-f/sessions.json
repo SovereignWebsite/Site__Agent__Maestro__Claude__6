@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:56Z",
+ "updated": "2026-12-03T02:19Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1165,6 +1165,62 @@
    "started": "2026-12-03T01:55Z",
    "started_by": "cl-6.maestro@dinis under record knowledge-cell-start (Dinis 01:48:01Z)",
    "model": "opus"
+  },
+  {
+   "name": "cl-6.scout.norte.2@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJN1pN3tiTLZuzna9qN",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T02:18Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~02:15Z: \"Yes, add yes to threes, but also add more scouts now\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.centro.2@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKJvS9rX4KzAdB2CxM",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T02:18Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~02:15Z: \"Yes, add yes to threes, but also add more scouts now\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.lvt.2@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJN7h5bjajoocMNmoaH",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T02:18Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~02:15Z: \"Yes, add yes to threes, but also add more scouts now\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKHw9c7tVcm7xCu29H",
+   "home": "PrompTugal__Agent__Reader",
+   "started": "2026-12-03T02:18Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~02:15Z: \"Yes, add yes to threes, but also add more scouts now\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.rights.helper.3@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNKTWMeRRRpFavQXEm",
+   "home": "PrompTugal__Agent__Rights",
+   "started": "2026-12-03T02:18Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~02:15Z: \"Yes, add yes to threes, but also add more scouts now\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.rights.helper.4@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNQtSsZTTFvvsLiFfm",
+   "home": "PrompTugal__Agent__Rights",
+   "started": "2026-12-03T02:18Z",
+   "started_by": "cl-6.maestro@dinis at Dinis ~02:15Z: \"Yes, add yes to threes, but also add more scouts now\"",
+   "model": "sonnet"
+  },
+  {
+   "name": "cl-6.library home helper",
+   "session": "https://claude.ai/code/session_016CrbJLwc5jHxX1N6XTvUNf",
+   "home": "PrompTugal__Agent__Library",
+   "started": "2026-12-03T02:08Z",
+   "started_by": "cl-6.maestro@dinis on Security 7b1e8c3 (one key commit; stopped)",
+   "model": "sonnet"
   }
  ],
  "maestro_sessions": [
