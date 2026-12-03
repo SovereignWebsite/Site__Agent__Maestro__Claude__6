@@ -13,11 +13,6 @@
   "focus": "PrompTugal on F, sourced local news mode: took over at Dinis's reset (3 Dec, about 08:45 UTC); agent resets in flight, briefing current",
   "waiting_on": [
     {
-      "what": "approve this session's own 4-hourly heartbeat (create was refused by the permission check); until then the old session's trig_019NXT1SPbPdGfnz3npBesZt stays on",
-      "who": "Dinis",
-      "since": "2026-12-03T10:48Z"
-    },
-    {
       "what": "batch A: five successors' keys (designer, place.faro, curator, dev, journalist) and P34 for lvt; the wakes of the finished five (algarve, place.lisboa, place.loule, correspondent, video) need his line by name",
       "who": "Dinis",
       "since": "2026-12-02T03:36Z"
