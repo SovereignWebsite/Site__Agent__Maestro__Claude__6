@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:30Z",
+ "updated": "2026-12-03T01:42Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,14 +10,6 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
-  {
-   "id": "vault",
-   "urgency": "now",
-   "category": "decide",
-   "what": "Vault agent and key custody.",
-   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
-   "line": "\"yes to the vault key custody design at Security 412dbe5, with my own recovery key as a recipient\" and \"yes, I name cl-6.vault@PrompTugal.dinis in the newsroom squad, on Opus\""
-  },
   {
    "id": "abp-lines",
    "urgency": "today",
@@ -518,6 +510,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-03T01:42Z",
+   "kind": "started",
+   "text": "Licence rule (fef7820): only sources whose terms allow copying and distribution. The Library kept in place (6675375); cl-6.library restarted on Opus (P53). cl-6.vault started (8ade6fc). P51 applied; four new repos reset and keyed; seeds next. Custody: maestro and cl-6.vault; P54 hand-over procedure awaits security and one Dinis line."
+  },
   {
    "at": "2026-12-03T01:30Z",
    "kind": "started",

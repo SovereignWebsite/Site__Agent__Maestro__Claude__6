@@ -2,7 +2,7 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:30Z",
+ "updated": "2026-12-03T01:42Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
@@ -1116,6 +1116,28 @@
    "started": "2026-12-03T01:28Z",
    "started_by": "cl-6.maestro@dinis at Dinis 01:21:59Z: \"yes, I name the squads as written, start them on Opus\" (record d975d9d)",
    "model": "opus"
+  },
+  {
+   "name": "cl-6.vault@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJLZW42vJPuxt5vpSS6",
+   "does": "vault agent, newsroom squad; key custodian with the maestro",
+   "home": "PrompTugal__News__Newsroom",
+   "started": "2026-12-03T01:32Z",
+   "started_by": "cl-6.maestro@dinis at Dinis 01:31:32Z (record 8ade6fc)",
+   "model": "opus"
+  },
+  {
+   "name": "cl-6.library@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJKCRkuuw98m2Eifzbd",
+   "does": "the Library, refactored in place (P53)",
+   "home": "PrompTugal__News__Library (+ PrompTugal__Agent__Library read)",
+   "started": "2026-12-03T01:41Z",
+   "started_by": "cl-6.maestro@dinis, restart in existing role under records 218c50f and 6675375",
+   "model": "opus",
+   "replaces": [
+    "session_016CrbJNfPpkijB4Czf4L2DD",
+    "session_016CrbJLchHc3pZTHYudmg4D"
+   ]
   }
  ],
  "maestro_sessions": [
