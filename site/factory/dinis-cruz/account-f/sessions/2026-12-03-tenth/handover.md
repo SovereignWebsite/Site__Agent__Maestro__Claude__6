@@ -11,7 +11,6 @@ Session: https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1 (Opus). Its mac
 - Own Pages site: request in outbox (b52cfe9); b.maestro passed it to b.factory for an IaC PR (inbox 328c231). Black Hat map asked of b.maestro (outbox 2c5c310).
 
 ## Waits on Dinis (give session links)
-- Newsroom: "reset dev to 52b9e36 and re-commit the vault key under your key (8a90768)" in https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2
 - Collection: "reset dev to fc392b5 and push f378f26 and 5022928" in https://claude.ai/code/session_016CrbJLZejxx7GjiUctHBtr
 - Sources: push 29232f1, 0e7b751, 73edf05 in https://claude.ai/code/session_016CrbJMdLGQqFXceLRcq66z after P72 (decisions under S3) is applied by abp
 - abp's session https://claude.ai/code/session_016CrbJKpf6kzukiBSJjC1ZK: P74 (cl-6.cyber write grant), P71 (YouTube, after redraft), newsroom key grant for cl-6.vault
@@ -20,3 +19,9 @@ Session: https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1 (Opus). Its mac
 - London environment hosts www.ncsc.gov.uk, cert.europa.eu (if the reader runs there; cl-6.cyber runs on the Default environment, full network).
 - Blocked prompts: observability@PrompTugal add_repo, scout.lvt.2 signing, library successor push.
 - Black Hat talk disclosure wording; CISA, NVD, GitHub Advisory terms need a person in a browser; maestro site name maestro-f.agents.sovereignweb.site.
+
+## Update 12:06Z (handover to the eleventh session, at Dinis's word "let's continue on a new session for you", 12:05Z)
+- Done since: Newsroom dev reset to 52b9e36 (Dinis's word in newsroom's session; Security 6c92c11); vault key swap 8a90768 passed, waits on abp's grant (Dinis's line in abp's session). Decisions key accepted (abp 9f4877e). cl-6.cyber key 55c4c1d; grants being redrafted to name cl-6.cyber (decisions re-signs read grant P73 under S3; write grant P74 is Dinis's line in abp's session).
+- New: cl-6.sources.dev pushed its 11 commits (e316f6f) on Dinis's word BEFORE the lead's 29232f1, seed 0e7b751 and squad keys 73edf05; cl-6.sources and cl-6.security to decide how to land the seed and keys over it.
+- Dinis moved some sessions to Sonnet himself. All new sessions on Sonnet.
+- Heartbeat trig_013KD2DWdKUtHANTCEbSi1mQ fires into the tenth session; the successor makes its own (create_trigger may be refused: then Dinis), and the tenth stays until then.
