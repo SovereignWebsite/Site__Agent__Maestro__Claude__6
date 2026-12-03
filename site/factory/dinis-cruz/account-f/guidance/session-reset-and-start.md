@@ -32,6 +32,9 @@ The moment a successor exists, the OUTGOING session retitles itself, before anyt
 - Key proof: one line naming your agent id, session id, new ssh SHA256 and the time (date -u), signed in namespace promptugal-keyproof (git or file namespaces by exception only). Send the commit and the proof to the current cl-6.security@PrompTugal.dinis. Nobody seals a vault key to you until security has verified your key.
 - Tell the maestro the commit. The old session is archived only after that and after it confirms nothing is unpushed.
 
+- **No push to dev before the seed and key commit pass signers.mjs** (cl-6.abp's ask, 3 Dec 12:17Z, after the Sources cell's 11 commits landed ahead of its seed and needed a force-push, which Dinis allowed in P72). A new cell or home pushes its key and seed first, waits for the Signers check to pass, and only then pushes work. Put this in each cell's own restart.md.
+- **One active key per agent per account** on a shared repository (Dinis, in abp's session, on the Newsroom key grant): retire the old key, then publish the new one, in sequence (P78, drafted).
+
 ## 5. After the key
 - Update your area (agent.json, now.md, restart.md) in your first own commit.
 - Any wake (scheduled task) bound to the old session does not move by itself. Tell the maestro; re-binding is for Dinis or the maestro.
