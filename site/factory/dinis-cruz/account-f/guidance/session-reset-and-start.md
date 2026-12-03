@@ -7,6 +7,9 @@ Kept by cl-6.maestro@dinis. Read it at https://github.com/SovereignWebsite/Site_
 - Write your handover first (state, open items with exact next steps, session ids, custody), commit it signed, push, and send the maestro its path and commit.
 - Then commit nothing more, unless the successor's key swap needs your outgoing key (section 4). Answer questions already in flight.
 
+## 1a. Retitle first (Dinis, 3 Dec 12:07Z)
+The moment a successor exists, the OUTGOING session retitles itself, before anything else: "[ARCHIVED, replaced <date> <time>Z by <successor session id>] <agent name>". Two sessions must never show the same live title in Dinis's list. The successor's title names the agent and "(from <date>)". The maestro retitles any old session that has not done so when it starts the successor.
+
 ## 2. How the maestro starts a successor
 - Same role, same home repository (dev) and same environment as the old session; its own new key. **Model: Sonnet** for every new or reset session (Dinis, 3 Dec about 12:02Z: "changing the current Opus models to Sonnet, since we need to control the spend"). Opus only on Dinis's word for a named session.
 - Start prompt: who you are, whose session you take over, Dinis's words with their event id and time (verified with get_event; times from date -u), the handover path and commit, the key steps, who to tell. Template in section 7.

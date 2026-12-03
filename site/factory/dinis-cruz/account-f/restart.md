@@ -1,6 +1,7 @@
 # How a new cl-6.maestro session takes over
 
-0. Read guidance/session-reset-and-start.md (the same steps for every agent, published on the maestro site).
+0. The outgoing session retitles itself "[ARCHIVED, replaced <date> <time>Z by <new id>] cl-6.maestro@dinis" as soon as the successor exists (guidance 1a).
+0b. Read guidance/session-reset-and-start.md (the same steps for every agent, published on the maestro site).
 1. Follow START.md in this repository: your own key (openssl, P-256 signing and RSA-4096 encryption, private halves mode 600 in your scratchpad), published as site/keys/cl-6.maestro.json alone in its commit, the old one marked superseded. Sign with it in this clone: gpg.ssh.program ssh-keygen (the environment's setup script installs openssh-client in fresh containers; else tools/ssh-sign.mjs), not the container's signer; check git cat-file -p HEAD before pushing.
 2. Read the latest handover in sessions/ (now sessions/2026-12-03-ninth/handover.md, with sessions/2026-12-03-rotation.md), then now.md (Waits on Dinis at the top), learnings.md, decisions/, sessions.json, cost-events.json, pending-wakes.md. Fuller history: https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/
 3. Create your own 4-hourly heartbeat (36 */4) with the old one's prompt (get_trigger), then ask the old session to disable its wake; retitle it "[ARCHIVED, replaced <date> <time>] cl-6.maestro@dinis" and archive it after its checklist.
