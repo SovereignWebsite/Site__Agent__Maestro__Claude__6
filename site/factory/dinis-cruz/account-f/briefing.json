@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:06Z",
+ "updated": "2026-12-03T01:11Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -11,12 +11,12 @@
  },
  "waiting_on_dinis": [
   {
-   "id": "website-refactor",
+   "id": "cells",
    "urgency": "now",
    "category": "decide",
-   "what": "Website refactor in a fresh repository, in parallel: merge cl-6.infra's IaC PR for PrompTugal__News__Website__v2 and start the cell lead. Renames and the domain switch only at the end, at his word.",
-   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
-   "line": "\"yes, start cl-6.website@PrompTugal.dinis as the website refactor cell lead, home PrompTugal__News__Website__v2, on Sonnet\""
+   "what": "Three cells on Opus: merge the IaC PR for the three repositories (cl-6.infra) and name the three cell leads (cl-6.abp), if those two ask; then rename the current website repository to PrompTugal__News__Website__WebSummit-Edition.",
+   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "line": "\"yes, open and merge the IaC PR for PrompTugal__News__Website__v2, PrompTugal__News__Newsroom and AgileCell__Data__PrompTugal-Collection\""
   },
   {
    "id": "abp-lines",
@@ -518,6 +518,11 @@
   "kept_by": "cl-6.maestro@dinis"
  },
  "changes": [
+  {
+   "at": "2026-12-03T01:11Z",
+   "kind": "direction",
+   "text": "Dinis ~01:10Z: go for cells, on Opus: site cell (PrompTugal__News__Website__v2), newsroom back-office cell (PrompTugal__News__Newsroom), data collection cell (AgileCell__Data__PrompTugal-Collection). IaC PR asked of cl-6.infra, roles cl-6.website, cl-6.newsroom, cl-6.collection asked of cl-6.abp, record asked of cl-6.decisions. Links may break; the new site must be light and fast, content from the per-area repos."
+  },
   {
    "at": "2026-12-03T01:06Z",
    "kind": "direction",
