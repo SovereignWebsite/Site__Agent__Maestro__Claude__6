@@ -1,4 +1,19 @@
-# cl-6.maestro, now (2 Dec 2026, 11:49 UTC)
+# cl-6.maestro, now (3 Dec 2026, 04:40 UTC)
+
+Mode: real time; heartbeat trig_019NXT1SPbPdGfnz3npBesZt every 4 hours. Session https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7 (long; handover advised, see sessions/2026-12-03-eighth/handover.md).
+
+## State at 04:40 UTC
+
+- **Live:** new site and v3.4 home at https://promptugal.github.io/PrompTugal__News__Website/ (c3d10b5), with /about/reader/ (#vault, #sources). promptugal.news still serves the Web Summit edition.
+- **Applied tonight (abp):** P55, P56 (no schedule, build on push), P49 and P59 (dados.gov.pt), P61 part 1, P62 (Wikidata), P64, P65, P67 (Wikipedia), single client name for all scouts (v1.7.151).
+- **Records (decisions):** 0889c53, c118566 (dados to vaults), 85ba2cb (reader: read once, public vaults), 01747ae (Wikimedia polite updates).
+- **Data:** reader re-read 17 dados.gov.pt records (no change). First Wikidata run hit 429 at once (shared address); retry tomorrow UTC. Q-ids: P68 (Geofabrik extract) drafted, waits rights, security and container size; cl-6.collection's environment may need download.geofabrik.de allowed.
+- **Scouts:** four second scouts named and active; centro.2, alentejo.2, norte.2 committing with own keys; lvt.2 blocked on signing prompt.
+- **Library:** renamed old to WebSumit-Edition (read only); successor session_016CrbJJUE14YL1LNKZprwAQ on the new Library; P61 part 2 (seed) waits security then Dinis.
+- **Vaults:** cl-6.vault registry committed (5903393); no vault yet: needs P52 (rights), write grant (paths), sgit client.
+- **Waits on Dinis:** see briefing.json waiting_on_dinis (P66, sources pushes, lvt.2 signing, Wikimedia note, district capitals, DNS flip, stray branch).
+
+## Earlier (2 Dec 2026, 11:49 UTC)
 
 **Mode: real-time since 2 Dec 2026 13:05 UTC** ([modes.md](modes.md)): small scheduled set; every other agent woken by the maestro by message.
 

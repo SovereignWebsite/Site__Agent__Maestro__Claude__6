@@ -1,7 +1,7 @@
 {
  "about": "Dinis's briefing for account 6: what waits on him, projects, recent decisions, items to review. Kept by cl-6.maestro@dinis at every hourly wake; read live by the briefing page. Links only, no secrets.",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T01:56Z",
+ "updated": "2026-12-03T04:40Z",
  "sources": {
   "sessions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/sessions.json",
   "cost_events": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Maestro__Claude__6/dev/site/factory/dinis-cruz/account-f/cost-events.json",
@@ -10,6 +10,69 @@
   "questions": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Decisions/dev/site/factory/dinis-cruz/account-f/questions.json"
  },
  "waiting_on_dinis": [
+  {
+   "id": "p66-newsroom-pages",
+   "urgency": "today",
+   "category": "decide",
+   "what": "Publish the back office (newsroom, 8 pages built, security passed P66).",
+   "where": "https://claude.ai/code/session_016CrbJLnbr219cU3eVRGxBW then https://claude.ai/code/session_016CrbJKMsYVwcwdnRBvYFU2",
+   "line": "\"yes to P66 as written in policies.json at commit 93ad87f0a328ecd0e33dc5c44b8a04caf0bfd334\" (abp), then \"push the pages commit\" (newsroom)",
+   "since": "2026-12-03T03:17Z"
+  },
+  {
+   "id": "sources-pushes",
+   "urgency": "today",
+   "category": "decide",
+   "what": "cl-6.sources seed and squad keys (security passed both); must be said in the LEAD's session, not the dev's.",
+   "where": "https://claude.ai/code/session_016CrbJMKYSdZ13eQkTqVNiQ",
+   "line": "\"push your seed b102b10\" and \"push your P55 squad-key commit aa3623d\"",
+   "since": "2026-12-03T03:13Z"
+  },
+  {
+   "id": "lvt2-signing",
+   "urgency": "today",
+   "category": "decide",
+   "what": "cl-6.scout.lvt.2's session refuses its per-commit signing command (the other three second scouts signed fine).",
+   "where": "https://claude.ai/code/session_016CrbJN7h5bjajoocMNmoaH",
+   "line": "approve the signing prompt, or \"yes, sign your commits with your own key using per-commit git -c options, per security 6a93155\"",
+   "since": "2026-12-03T03:14Z"
+  },
+  {
+   "id": "wikimedia-email",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "Wikidata answered 429 after two requests from our shared cloud address (also on 2 Dec). A person (you) may write to bot-traffic@wikimedia.org asking how a polite, identified client on a shared address should read. The maestro can draft it.",
+   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "line": "\"draft the Wikimedia note\" (or no)",
+   "since": "2026-12-03T03:37Z"
+  },
+  {
+   "id": "district-capitals",
+   "urgency": "soon",
+   "category": "decide",
+   "what": "Start place agents for the 18 district capitals and create repos for the four island capitals.",
+   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "line": "\"yes, start the 18 district capital place agents on Sonnet, and create repositories for Funchal, Ponta Delgada, Angra do Heroísmo and Horta\"",
+   "since": "2026-12-03T02:15Z"
+  },
+  {
+   "id": "dns-flip",
+   "urgency": "when ready",
+   "category": "decide",
+   "what": "New site live at https://promptugal.github.io/PrompTugal__News__Website/ (v3.4 home). promptugal.news still serves the Web Summit edition.",
+   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "line": "tell cl-6.infra to point promptugal.news at the new site, when happy",
+   "since": "2026-12-03T03:14Z"
+  },
+  {
+   "id": "stray-branch",
+   "urgency": "low",
+   "category": "decide",
+   "what": "Stray public branch key/cl-6.library-bootstrap in the new empty Library (inert).",
+   "where": "https://claude.ai/code/session_016CrbJMTBpiuD87CmNWcUd6",
+   "line": "\"yes, delete the stray branch key/cl-6.library-bootstrap from PrompTugal__News__Library\"",
+   "since": "2026-12-03T02:40Z"
+  },
   {
    "id": "abp-lines",
    "urgency": "today",
@@ -669,6 +732,11 @@
    "at": "2026-11-27T14:52Z",
    "kind": "answered",
    "text": "You said yes to the ideas sites"
+  },
+  {
+   "at": "2026-12-03T04:40Z",
+   "kind": "done",
+   "text": "New site and v3.4 home live on GitHub Pages; P55, P56, P49, P59, P62, P64, P65, P67 applied; four second scouts named and three committing; dados.gov.pt read (17 records); new Library successor running; back office built (waits P66)."
   }
  ],
  "changes_note": "newest first; one line each; kinds: answered, released, done, found, newly blocked",
