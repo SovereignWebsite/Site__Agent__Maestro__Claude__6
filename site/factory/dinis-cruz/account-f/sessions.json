@@ -2,13 +2,22 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-03T14:21Z",
+ "updated": "2026-12-04T21:40Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
    "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+   "does": "the maestro (this file's keeper), twelfth session",
+   "started": "2026-12-04T21:37Z",
+   "started_by": "the eleventh session at Dinis's word there (event a6a8592e, 21:36:23Z 4 Dec: \"You should be recycling your Maestro, right? ... You're at 50%\")",
+   "model": "opus",
+   "replaces": "session_016CrbJK661QtBtfLBmMd5LP (handover sessions/2026-12-04-eleventh/handover.md, 107c3eb)"
+  },
+  {
+   "name": "cl-6.maestro@dinis",
    "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
-   "does": "the maestro (this file's keeper), eleventh session",
+   "does": "the maestro, eleventh session (archiving, replaced 4 Dec 21:37Z)",
    "started": "2026-12-03T12:05Z",
    "started_by": "the tenth session at Dinis's word there (12:05Z: \"let's continue on a new session for you\")",
    "model": "opus (switched from sonnet at Dinis's word, 3 Dec 12:52Z: maestros always on Opus)",
@@ -1358,6 +1367,17 @@
   }
  ],
  "maestro_sessions": [
+  {
+   "name": "cl-6.maestro@dinis",
+   "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
+   "started": "2026-12-04T21:37Z",
+   "state": "active (twelfth session)",
+   "signing_fingerprint": "sha256:6f560e81fc680c49",
+   "encryption_fingerprint": "sha256:588d1eecd9ca110e",
+   "key_status": "active (swap committed by the eleventh, gated home)",
+   "wake": "trig_01N8dKR67U3RZi5a4LVj3qpc (36 */4)",
+   "note": "took over at Dinis's word in the eleventh session, ~20:55Z 4 Dec"
+  },
   {
    "name": "cl-6.maestro@dinis",
    "session": "https://claude.ai/code/session_016CrbJM3hT3m6mFttzyj9V1",

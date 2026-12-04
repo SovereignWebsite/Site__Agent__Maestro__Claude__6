@@ -5,50 +5,20 @@
   "account": "account-f",
   "account_id": "cl-6",
   "role": "Dinis Cruz's maestro on Claude account 6: the conductor of the conductors",
-  "session": "https://claude.ai/code/session_016CrbJK661QtBtfLBmMd5LP",
+  "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
   "key": "site/keys/cl-6.maestro.json",
-  "signing_fingerprint": "sha256:e0467879d5021a7c",
+  "signing_fingerprint": "sha256:6f560e81fc680c49",
   "state": "working",
-  "focus": "Eleventh session, on Sonnet, took over from the tenth at Dinis's word (12:05Z 3 Dec); heartbeat trig_01X15o3MbHJyHndmzY9Nh1Jt",
+  "focus": "Twelfth session, on Opus, took over from the eleventh at Dinis's word (event a6a8592e, 21:36:23Z 4 Dec); heartbeat trig_01N8dKR67U3RZi5a4LVj3qpc",
   "waiting_on": [
     {
-      "what": "batch A: five successors' keys (designer, place.faro, curator, dev, journalist) and P34 for lvt; the wakes of the finished five (algarve, place.lisboa, place.loule, correspondent, video) need his line by name",
+      "what": "the eight lines in sessions/2026-12-04-eleventh/handover.md (Waits on Dinis), routed through cl-6.decisions",
       "who": "Dinis",
-      "since": "2026-12-02T03:36Z"
-    },
-    {
-      "what": "turn cl-6.rights' wake trig_01JDRVAhQjG7FvLbaetH38UH back on (governance; refused by the permission check in both maestro sessions)",
-      "who": "Dinis",
-      "since": "2026-12-02T03:06Z"
-    },
-    {
-      "what": "the first town batch (Braga, Porto, Aveiro, Coimbra, \u00c9vora): each town's sources.json at a commit and cl-6.rights' ruling per host, then cl-6.abp drafts one P-number for the batch; then Dinis's word for the repositories (IaC), the sessions and the hosts",
-      "who": "cl-6.editor, cl-6.rights, cl-6.abp, then Dinis",
-      "since": "2026-12-02T03:11Z"
-    },
-    {
-      "what": "merge PrompTugal__IaC #47 (named by the old session in its last message; not yet checked by this session)",
-      "who": "Dinis",
-      "since": "2026-12-01"
-    },
-    {
-      "what": "merge PrompTugal__IaC #45 (places cells) and #46 (admin site); both passed security's re-review (e68cd9a)",
-      "who": "Dinis",
-      "since": "2026-12-01"
-    },
-    {
-      "what": "owner override for cl-6.security@dinis's new key, or security.b retires the old key file",
-      "who": "Dinis or security.b",
-      "since": "2026-12-01"
-    },
-    {
-      "what": "\"yes, delete the old wire tasks\" (five disabled October tasks with vault keys in their prompts), once each is checked against the sealed file",
-      "who": "Dinis",
-      "since": "2026-12-01"
+      "since": "2026-12-04T16:40Z"
     }
   ],
   "memory": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-f/",
-  "updated": "2026-12-03T12:10Z",
+  "updated": "2026-12-04T21:40Z",
   "timeline": [
     {
       "at": "2026-11-25T22:48Z",
@@ -81,8 +51,12 @@
     {
       "at": "2026-12-02T11:49Z",
       "event": "new session session_016CrbJMSzAa1985cd4uAnq7 took over at Dinis's word in the old session (about 11:45 UTC: \"yes, reset the maestro\"); own key published (34ea0b8); wakes copied as trig_019NXT1SPbPdGfnz3npBesZt and trig_01UWriFJGgQxtztNy48XLNK5; old session resealed the vault (a26fff7; checked here: opens with the new key, old key's signature valid), disabled trig_012JSx6tMAiSMQ6UdirCK3ph and trig_013Huddy8wsnFpbb3KWxCu2f (checked with get_trigger); retitled and archived"
+    },
+    {
+      "at": "2026-12-04T21:37Z",
+      "event": "twelfth session session_016CrbJNbUBdrASP1X3mRwgr took over at Dinis's word in the eleventh (event a6a8592e, 21:36:23Z: \"You should be recycling your Maestro\"); key sha256:6f560e81fc680c49 sent to the eleventh to commit (gated home) and proof to cl-6.security; heartbeat trig_01N8dKR67U3RZi5a4LVj3qpc"
     }
   ],
-  "wake": "trig_019NXT1SPbPdGfnz3npBesZt (heartbeat 36 */4; real-time mode, modes.md)",
+  "wake": "trig_01N8dKR67U3RZi5a4LVj3qpc (heartbeat 36 */4; real-time mode, modes.md)",
   "mode": "real-time since 2026-12-02T13:05Z"
 }
