@@ -6,6 +6,14 @@
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
+   "name": "cl-6.images.genai@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJL8rV5n3gcnEWMwqKL",
+   "does": "Higgsfield and ElevenLabs generation for the images cell (quote first)",
+   "started": "2026-12-05T15:50Z",
+   "started_by": "cl-6.maestro@dinis at Dinis's word in the maestro's session (~15:50Z: \"start an dedicated higgsfield and elevenlabs agent inside that cell\")",
+   "model": "sonnet"
+  },
+  {
    "name": "cl-6.images@PrompTugal.dinis",
    "session": "https://claude.ai/code/session_016CrbJNJxWDBYpPj5shdZVE",
    "does": "lead, images and infographics cell (lead, thumbnail, in-story image, one verified infographic per main story; house style)",
