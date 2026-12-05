@@ -2,9 +2,18 @@
  "owner": "dinis-cruz",
  "account": "account-f",
  "kept_by": "cl-6.maestro@dinis",
- "updated": "2026-12-04T21:40Z",
+ "updated": "2026-12-05T15:01Z",
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
+  {
+   "name": "cl-6.decisions@dinis",
+   "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
+   "does": "decisions (recording Dinis's words at source, approving under S3)",
+   "started": "2026-12-05T15:00Z",
+   "started_by": "cl-6.maestro@dinis at Dinis's word in the maestro's session (~14:59Z 5 Dec: \"yes, recycle decisions\")",
+   "model": "sonnet",
+   "replaces": "session_016CrbJJrtksvQEMgWN86g4X"
+  },
   {
    "name": "cl-6.maestro@dinis",
    "session": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
