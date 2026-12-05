@@ -42,7 +42,7 @@
    "urgency": "soon",
    "category": "decide",
    "what": "Wikidata answered 429 after two requests from our shared cloud address (also on 2 Dec). A person (you) may write to bot-traffic@wikimedia.org asking how a polite, identified client on a shared address should read. The maestro can draft it.",
-   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "where": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
    "line": "\"draft the Wikimedia note\" (or no)",
    "since": "2026-12-03T03:37Z"
   },
@@ -51,7 +51,7 @@
    "urgency": "soon",
    "category": "decide",
    "what": "Start place agents for the 18 district capitals and create repos for the four island capitals.",
-   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "where": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
    "line": "\"yes, start the 18 district capital place agents on Sonnet, and create repositories for Funchal, Ponta Delgada, Angra do Heroísmo and Horta\"",
    "since": "2026-12-03T02:15Z"
   },
@@ -87,7 +87,7 @@
    "urgency": "today",
    "category": "decide",
    "what": "Real-time mode is on (modes.md). Two wakes I could not turn off (permission check refused it): cl-6.homepage trig_01DhEHhLtSEtLYVQKq9Jt2bf and cl-6.abp trig_01MzAd3PsDG8FtCVSxpCyCHT. Also kept on until you say: London (data.london, place.london).",
-   "where": "https://claude.ai/code/session_016CrbJMSzAa1985cd4uAnq7",
+   "where": "https://claude.ai/code/session_016CrbJNbUBdrASP1X3mRwgr",
    "line": "\"yes, turn off the homepage and abp wakes\" (in the maestro's session), and \"London wakes off\" when the meetings are over",
    "since": "2026-12-02T13:05Z"
   },

@@ -184,7 +184,8 @@
    "started": "2026-12-02T11:45Z",
    "started_by": "the previous maestro session at Dinis's word there (about 11:45 UTC: \"yes, reset the maestro\")",
    "model": "opus",
-   "replaces": "session_016CrbJLhMav2zB2keuGiC9H (handover sessions/2026-12-02-sixth/handover.md; archived 11:48 UTC)"
+   "replaces": "session_016CrbJLhMav2zB2keuGiC9H (handover sessions/2026-12-02-sixth/handover.md; archived 11:48 UTC)",
+   "state": "superseded: replaced 2026-12-03 (see later entry); current maestro session_016CrbJNbUBdrASP1X3mRwgr"
   },
   {
    "name": "cl-6.dev@PrompTugal.dinis",
