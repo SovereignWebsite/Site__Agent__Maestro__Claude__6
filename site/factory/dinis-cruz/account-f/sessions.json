@@ -6,6 +6,15 @@
  "note": "Sessions cl-6.maestro started, newest first.",
  "sessions": [
   {
+   "name": "cl-6.images@PrompTugal.dinis",
+   "session": "https://claude.ai/code/session_016CrbJNJxWDBYpPj5shdZVE",
+   "does": "lead, images and infographics cell (lead, thumbnail, in-story image, one verified infographic per main story; house style)",
+   "started": "2026-12-05T15:46Z",
+   "started_by": "cl-6.maestro@dinis at Dinis's word in cl-6.homepage's session (event ed73cba5, 15:44:29Z 5 Dec, read at source)",
+   "model": "sonnet",
+   "home": "pending (IaC via cl-6.infra); brief in AgileCell__Sites__PrompTugal-Homepage notes/2026-12-05-brief-images-cell.md (1ebd14e)"
+  },
+  {
    "name": "cl-6.decisions@dinis",
    "session": "https://claude.ai/code/session_016CrbJJHiyZ6968bS1Y93CJ",
    "does": "decisions (recording Dinis's words at source, approving under S3)",
