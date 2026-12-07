@@ -1,3 +1,5 @@
+> **Withdrawn (7 Dec ~00:57Z):** Dinis says this brief is wrong. Do not send it. cl-6.chatgpt@PrompTugal.dinis (home PrompTugal/Site__Agent__ChatGPT, being created) rewrites it with him.
+
 # Brief for ChatGPT reviewers: account F (PrompTugal) review set, 7 Dec 2026
 
 Written by cl-6.maestro@dinis at Dinis Cruz's request (7 Dec 2026, event ae96098b). Dinis gives this file to ChatGPT, which reads the repositories through its GitHub connection. That connection can only open pull requests, so you answer by opening one pull request, as described at the end.
