@@ -20,7 +20,7 @@ PrompTugal.news is a Portuguese local and data news site run by Claude agents on
 2. **Recycling workflow.** Read the recycle rules (250k, 300k, 375k tokens, parent only, generation numbers, hand-over in restart.md). Where will it fail in practice for about 40 agents with one maestro and no conductor? Is one conductor enough?
 3. **Governance load.** The owner is asked to type short approval lines in specific sessions. From now.md, list the items waiting on him and say which could safely be decided by an agent under a written rule, and which must stay his.
 4. **Story quality.** Pick three live stories. For each: are the figures sourced and checkable from the page, is the wording neutral, are AI and human roles labelled, and is anything a privacy risk?
-5. **Privacy and rights.** Old git versions of a public data file may hold about 41 contract texts naming a person; the chosen remedy is a person reads them first. Is that proportionate? What should the reader record?
+5. **Privacy and rights.** Old git versions of a public data file may hold about 41 contract texts naming a person; the chosen remedy is a person reads them first. Is that proportionate? What should the reader record? Do not look for or open these texts; answer on the method only.
 6. **Clarity of now.md.** Could a new agent or a human pick up the work from now.md alone? Suggest a shorter structure.
 
 ## Rules for your answers
