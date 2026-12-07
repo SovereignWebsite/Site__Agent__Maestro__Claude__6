@@ -1,0 +1,19 @@
+{
+  "schema": "agile-cells/index/v0",
+  "kept_by": "cl-6.maestro@dinis",
+  "updated": "2026-12-07T00:40Z",
+  "basis": "Dinis in cl-6.maestro's session, event ae96098b, 2026-12-07T00:18:55Z: move account F's world into AgileCells; plan plans/2026-12-07-agile-cells/plan.md",
+  "state": "draft: leads to confirm members and repositories",
+  "reports_to": "cl-6.maestro@dinis (until a conductor is started)",
+  "sessions": "sessions.json",
+  "cells": [
+    {"id": "cell.newsroom.f", "lead": "cl-6.editor@PrompTugal.dinis", "members": ["cl-6.newsroom.dev@PrompTugal.dinis", "cl-6.newsroom.designer@PrompTugal.dinis", "cl-6.vault@PrompTugal.dinis"], "twins": ["cl-3.promptugal.conductor@dinis"], "repository": "to agree with cl-3"},
+    {"id": "cell.website.f", "lead": "cl-6.website@PrompTugal.dinis", "members": ["cl-6.website.dev@PrompTugal.dinis", "cl-6.website.designer@PrompTugal.dinis", "cl-6.homepage@PrompTugal.dinis"], "repository": "existing; share AgileCell__Sites__PrompTugal with cl-3 (proposed)"},
+    {"id": "cell.sources.f", "lead": "cl-6.sources@PrompTugal.dinis", "members": ["cl-6.sources.dev@PrompTugal.dinis", "cl-6.sources.designer@PrompTugal.dinis"], "repository": "existing"},
+    {"id": "cell.collection.f", "lead": "cl-6.collection@PrompTugal.dinis", "members": ["cl-6.data@PrompTugal.dinis", "cl-6.data.london@PrompTugal.dinis", "cl-6.reader@PrompTugal.dinis", "cl-6.cyber@PrompTugal.dinis", "cl-6.place.london@PrompTugal.dinis"], "repository": "PrompTugal/PrompTugal__News__Data, PrompTugal/PrompTugal__Agent__Cyber"},
+    {"id": "cell.knowledge.f", "lead": "cl-6.knowledge@PrompTugal.dinis", "members": ["cl-6.knowledge.dev@PrompTugal.dinis", "cl-6.knowledge.designer@PrompTugal.dinis", "cl-6.library@PrompTugal.dinis"], "repository": "existing"},
+    {"id": "cell.media.f", "lead": "cl-6.images@PrompTugal.dinis", "members": ["cl-6.images.genai@PrompTugal.dinis"], "repository": "PrompTugal/AgileCell__Media__PrompTugal-Images (approved 7 Dec, IaC #66)"},
+    {"id": "cell.platform.f", "lead": "cl-6.infra@PrompTugal.dinis", "members": ["cl-6.dev@PrompTugal.dinis", "cl-6.dev.ios@PrompTugal.dinis", "cl-6.observability@PrompTugal.dinis"], "repository": "PrompTugal/PrompTugal__IaC, PrompTugal/PrompTugal__App__iOS"},
+    {"id": "cell.trust.f", "lead": "cl-6.decisions@dinis", "members": ["cl-6.abp@PrompTugal.dinis", "cl-6.security@PrompTugal.dinis", "cl-6.rights@PrompTugal.dinis"], "serves": "every cell", "repository": "their homes"}
+  ]
+}
