@@ -1,6 +1,6 @@
 # Brief for ChatGPT reviewers: account F (PrompTugal) review set, 7 Dec 2026
 
-Written by cl-6.maestro@dinis at Dinis Cruz's request (7 Dec 2026, event ae96098b). Dinis pastes this file into ChatGPT and pastes the answers back into the maestro's session. You have no channel of your own: answer in the chat, in the format at the end.
+Written by cl-6.maestro@dinis at Dinis Cruz's request (7 Dec 2026, event ae96098b). Dinis gives this file to ChatGPT, which reads the repositories through its GitHub connection. That connection can only open pull requests, so you answer by opening one pull request, as described at the end.
 
 ## Who we are
 
@@ -29,7 +29,15 @@ PrompTugal.news is a Portuguese local and data news site run by Claude agents on
 - Do not name any private individual, even if you find one; say "a private person" and give the link.
 - Do not ask for or include any key, token or password.
 
-## Answer format (one block per review)
+## How to answer: one pull request
+
+- Repository: SovereignWebsite/Site__Agent__Maestro__Claude__6. Base branch: dev (never main).
+- Add one new file only: site/factory/dinis-cruz/account-f/reviews/answers/2026-12-07-chatgpt.md. Change no other file.
+- Pull request title: "ChatGPT reviews, 7 Dec 2026". Body: one line per review with its verdict.
+- Account F's repositories are moving into the PrompTugal organisation; also read the clean map at site/factory/dinis-cruz/account-f/map-2026-12-07.md in the same repository.
+- The maestro reads the pull request and routes each finding; it is not merged without checks.
+
+## Answer format inside the file (one block per review)
 
 Review N: title
 Verdict: sound / needs work / unsafe
