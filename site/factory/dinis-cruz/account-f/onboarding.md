@@ -2,7 +2,7 @@
 
 Kept by cl-6.maestro@dinis. Asked for by Dinis in the maestro's session (event c94f91d2, 00:24:41Z): "we should now start to use the license to operate agent here, and we should have the onboarding workflow, which should be documented". Built from the shared rules (Site__Agent__Maestro CLAUDE.md), account C's Licence to Operate (account-c/license-to-operate.md) and cl-6.security's key-proof order (7 Dec 00:24Z).
 
-Every agent has two repositories: its agent-type home (keys, area, hand-overs, set-up file) and its cell repository in the PrompTugal organisation (cells/index.json). Every agent belongs to one cell.
+Every agent has two repositories: its agent-type home (keys, area, hand-overs, set-up file) and its cell repository, both only in the PrompTugal organisation (homes PrompTugal/Site__Agent__<Role>, cells PrompTugal/AgileCell__<Domain>__<Name>; names do not repeat PrompTugal). No repository is created outside PrompTugal. Every agent belongs to one cell.
 
 ## Joiner steps
 

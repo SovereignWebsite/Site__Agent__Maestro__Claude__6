@@ -1,7 +1,7 @@
 {
   "schema": "agile-cells/index/v0",
   "kept_by": "cl-6.maestro@dinis",
-  "updated": "2026-12-07T00:32Z",
+  "updated": "2026-12-07T00:40Z",
   "basis": "Dinis in cl-6.maestro's session, event ae96098b, 2026-12-07T00:18:55Z: move account F's world into AgileCells; plan plans/2026-12-07-agile-cells/plan.md",
   "state": "repositories requested; leads to confirm members; licence round per onboarding.md",
   "reports_to": "cl-6.maestro@dinis (until a conductor is started)",
@@ -19,8 +19,8 @@
         "cl-3.promptugal.conductor@dinis"
       ],
       "repository": "to agree with cl-3",
-      "cell_repository": "PrompTugal/AgileCell__News__PrompTugal-Newsroom",
-      "cell_repository_state": "requested in IaC #67 (b04f874)"
+      "cell_repository": "PrompTugal/AgileCell__News__Newsroom",
+      "cell_repository_state": "requested in IaC #67 (names without PrompTugal, Dinis ~00:29Z)"
     },
     {
       "id": "cell.website.f",
@@ -31,8 +31,8 @@
         "cl-6.homepage@PrompTugal.dinis"
       ],
       "repository": "existing; share AgileCell__Sites__PrompTugal with cl-3 (proposed)",
-      "cell_repository": "PrompTugal/AgileCell__Sites__PrompTugal-Website",
-      "cell_repository_state": "requested in IaC #67 (b04f874)"
+      "cell_repository": "PrompTugal/AgileCell__Sites__Website",
+      "cell_repository_state": "requested in IaC #67 (names without PrompTugal, Dinis ~00:29Z)"
     },
     {
       "id": "cell.sources.f",
@@ -91,8 +91,8 @@
         "cl-6.observability@PrompTugal.dinis"
       ],
       "repository": "PrompTugal/PrompTugal__IaC, PrompTugal/PrompTugal__App__iOS",
-      "cell_repository": "PrompTugal/AgileCell__Platform__PrompTugal-Platform",
-      "cell_repository_state": "requested in IaC #67 (b04f874)"
+      "cell_repository": "PrompTugal/AgileCell__Platform__Infra",
+      "cell_repository_state": "requested in IaC #67 (names without PrompTugal, Dinis ~00:29Z)"
     },
     {
       "id": "cell.trust.f",
@@ -105,9 +105,10 @@
       ],
       "serves": "every cell",
       "repository": "their homes",
-      "cell_repository": "PrompTugal/AgileCell__Governance__PrompTugal-Trust",
-      "cell_repository_state": "requested in IaC #67 (b04f874)"
+      "cell_repository": "PrompTugal/AgileCell__Governance__Trust",
+      "cell_repository_state": "requested in IaC #67 (names without PrompTugal, Dinis ~00:29Z)"
     }
   ],
-  "basis2": "Dinis, event c94f91d2, 00:24:41Z: \"can you create all those repos and all those cells ... you create all of these inside the PrompTugal organisation\" (transcribed as 'prompt to go organization')"
+  "basis2": "Dinis, event c94f91d2, 00:24:41Z: \"can you create all those repos and all those cells ... you create all of these inside the PrompTugal organisation\" (transcribed as 'prompt to go organization')",
+  "naming": "Dinis ~00:29Z 7 Dec: every repository lives only in the PrompTugal organisation, so new names do not repeat PrompTugal: cells AgileCell__<Domain>__<Name>, agent homes Site__Agent__<Role>. Existing names stay until he says otherwise."
 }
