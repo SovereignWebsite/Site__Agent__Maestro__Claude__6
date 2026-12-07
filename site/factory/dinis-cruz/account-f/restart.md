@@ -10,5 +10,14 @@
 4a. Route every open line for Dinis through cl-6.decisions first (guidance section 6).
 5. Tell Dinis in a few lines that you have taken over, the link to pin, and what waits on him.
 
+## Hand-over 00:42Z 7 Dec (twelfth maestro, session_016CrbJNbUBdrASP1X3mRwgr, lineage depth 7 of 8, ~335k of 375k)
+
+Read first: map-2026-12-07.md (clean map), inventory-2026-12-07.json, cells/index.json, onboarding.md, plans/2026-12-07-agile-cells/plan.md, outbox/2026-12-07__to-all-maestros__promptugal-organisation-homes.md, now.md (top).
+Dinis's priority (~00:31Z): recreate everything in the PrompTugal organisation and clean up before more decisions. Only blockers to that go to him.
+Open with him: the exact names for IaC #67 (62da18b) and #68 (f99ac3a), both drafts at infra; one line: "yes, these names: AgileCell__News__Newsroom, AgileCell__Sites__Website, AgileCell__Platform__Infra, AgileCell__Governance__Trust, and homes PrompTugal/Site__Agent__Decisions, Site__Agent__Licence-to-Operate, Site__Agent__Maestro". Then decisions approves heads by name after security.
+Parked (not to be pushed on him now): images signing word in its session, vault name, base-gov-pt reader (56 texts), ChatGPT send (brief c756b60 passed security), cl-6.data wake, cl-6.promptugal.conductor.
+Next for the successor: leavers sweep (leavers/2026-12-07.json) for 70 dormant agents and 19 stale sessions; setup.json per active agent; next IaC wave of missing homes; licence round with cl-6.licence-to-operate (session_016CrbJLamCiQ3uPgm3HvAQn; key passed Security f128864, first commit waits on its new home). Successor's home: PrompTugal/Site__Agent__Maestro once #68 merges. Standing duty: tell cl-6.data of replaced sessions it uses.
+Lineage depth 7 of 8: the successor is the last generation that can start another; plan the next maestro's start from a shallower parent or ask Dinis.
+
 ## Vault key custody (3 Dec 2026, Dinis via the Editor, after 01:30Z)
 The maestro is one of two custodians of vault keys (the other is cl-6.vault); Dinis holds no recovery key. The maestro keeps each envelope sealed to its own encryption key, unopened, in its scratchpad (mode 600), never in a repository. At a refresh the outgoing maestro must hand each envelope over re-sealed to the successor's published encryption key, by the hand-over step in cl-6.security's custody design as amended (Security 5e235c1): successor key verified by security first; open only to re-seal in one step; plaintext only in a mode 600 file deleted at once; hand-over logged publicly (vault id, fingerprints, time, never the key); successor confirms before the outgoing session ends; never end at the same time as cl-6.vault. Held now: none. Vault 9m3pidg7 was deleted at Dinis's word (Editor, 01:47:43Z; "You shouldn't be keeping anything private"); the maestro's envelope was deleted unopened at 01:50Z. Dinis wants only shared (public) vaults, each listed on a public vaults page.
