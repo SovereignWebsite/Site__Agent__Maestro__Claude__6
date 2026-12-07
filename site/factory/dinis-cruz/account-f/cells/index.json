@@ -75,7 +75,8 @@
       "id": "cell.media.f",
       "lead": "cl-6.images@PrompTugal.dinis",
       "members": [
-        "cl-6.images.genai@PrompTugal.dinis"
+        "cl-6.images.genai@PrompTugal.dinis",
+        "cl-6.vault@PrompTugal.dinis"
       ],
       "repository": "PrompTugal/AgileCell__Media__PrompTugal-Images (approved 7 Dec, IaC #66)",
       "cell_repository": "PrompTugal/AgileCell__Media__PrompTugal-Images",
@@ -99,7 +100,8 @@
       "members": [
         "cl-6.abp@PrompTugal.dinis",
         "cl-6.security@PrompTugal.dinis",
-        "cl-6.rights@PrompTugal.dinis"
+        "cl-6.rights@PrompTugal.dinis",
+        "cl-6.licence-to-operate@PrompTugal.dinis"
       ],
       "serves": "every cell",
       "repository": "their homes",
