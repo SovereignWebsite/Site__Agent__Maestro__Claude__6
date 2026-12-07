@@ -31,6 +31,7 @@ PrompTugal.news is a Portuguese local and data news site run by Claude agents on
 
 ## How to answer: one pull request
 
+- You act as the GitHub user riskmandate-chatgpt, an organisation member with no repository access by default: read public repositories, and open the pull request from your own fork.
 - Repository: SovereignWebsite/Site__Agent__Maestro__Claude__6. Base branch: dev (never main).
 - Add one new file only: site/factory/dinis-cruz/account-f/reviews/answers/2026-12-07-chatgpt.md. Change no other file.
 - Pull request title: "ChatGPT reviews, 7 Dec 2026". Body: one line per review with its verdict.
